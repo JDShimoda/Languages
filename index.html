@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Languages · Hub Corsi</title>
+<style>
+  :root {
+    --bg: #f5f5f7;
+    --card: #ffffff;
+    --text: #1d1d1f;
+    --muted: #6e6e73;
+    --accent: #b84a27;
+    --border: #e5e5ea;
+    --radius: 18px;
+    --shadow: 0 6px 24px rgba(0,0,0,0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 36px 16px 80px;
+  }
+  header {
+    margin-bottom: 28px;
+  }
+  h1 {
+    margin: 0;
+    font-size: 2rem;
+    letter-spacing: -0.025em;
+  }
+  .subtitle {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 1rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+    box-shadow: var(--shadow);
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+  }
+  .card.disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+  .card.disabled:hover {
+    transform: none;
+    border-color: var(--border);
+  }
+  .badge {
+    display: inline-block;
+    width: fit-content;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #fdf2ee;
+    color: var(--accent);
+  }
+  .badge.muted {
+    background: #f0f0f5;
+    color: var(--muted);
+  }
+  .card h2 {
+    margin: 0;
+    font-size: 1.25rem;
+  }
+  .card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+    flex: 1;
+  }
+  .meta {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .card.disabled .meta {
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Languages</h1>
+    <p class="subtitle">Il tuo hub personale per i corsi di lingua: scegli la lingua e apri i moduli con PDF e audio collegati.</p>
+  </header>
+
+  <div class="grid">
+    <a class="card" href="russian/a1-taina-karavana/index.html">
+      <span class="badge">Attivo · A1 → A2</span>
+      <h2>Russo · Тайна каравана</h2>
+      <p>Corso narrativo ambientato sulla Via della Seta. Moduli 1–3 pronti con PDF, traslitterazione, modalità al buio e player audio.</p>
+      <span class="meta">Apri corso →</span>
+    </a>
+
+    <div class="card disabled">
+      <span class="badge muted">Spazio pronto · A2 → B1</span>
+      <h2>Greco Moderno</h2>
+      <p>Cartella <code>greek/a2-akropolis/</code> già predisposta. Quando vuoi, puoi copiare qui il tuo modulo e il player di greco.</p>
+      <span class="meta">Da collegare</span>
+    </div>
+
+    <div class="card disabled">
+      <span class="badge muted">Spazio pronto</span>
+      <h2>Arabo Egiziano</h2>
+      <p>Cartella <code>arabic/</code> già predisposta per i futuri moduli e tracce audio.</p>
+      <span class="meta">Da collegare</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

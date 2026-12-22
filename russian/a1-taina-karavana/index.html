@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тайна каравана · Russo A1 → A2 · Player Audio</title>
+<style>
+  :root {
+    --bg: #f5f5f7;
+    --card: #ffffff;
+    --text: #1d1d1f;
+    --muted: #6e6e73;
+    --accent: #b84a27;
+    --accent-soft: #fdf2ee;
+    --border: #e5e5ea;
+    --radius: 16px;
+    --shadow: 0 4px 20px rgba(0,0,0,0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 20px 16px 80px;
+  }
+  .back-link {
+    display: inline-block;
+    margin-bottom: 14px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .brand h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    letter-spacing: -0.02em;
+  }
+  .brand p {
+    margin: 2px 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .module-picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .mod-btn {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    padding: 10px 14px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .mod-btn:hover { border-color: var(--accent); }
+  .mod-btn.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  .mod-btn.locked {
+    opacity: 0.55;
+    cursor: default;
+  }
+  .segmented {
+    display: inline-flex;
+    background: #e9e9ee;
+    padding: 4px;
+    border-radius: 12px;
+    gap: 4px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  .seg-btn {
+    border: none;
+    background: transparent;
+    padding: 8px 14px;
+    border-radius: 9px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .seg-btn.active {
+    background: var(--card);
+    color: var(--text);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  }
+  .card {
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    margin-bottom: 16px;
+  }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    padding: 9px 14px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.88rem;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  select, input[type="number"] {
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #fff;
+    font-size: 0.88rem;
+  }
+  .status {
+    margin-left: auto;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .line-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .line-item {
+    display: grid;
+    grid-template-columns: 36px 1fr auto;
+    gap: 12px;
+    align-items: start;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: #fff;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+  .line-item:hover { border-color: var(--accent); }
+  .line-item.playing {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  .num {
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    background: #f0f0f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .playing .num {
+    background: var(--accent);
+    color: #fff;
+  }
+  .ru { font-size: 1.05rem; font-weight: 600; margin-bottom: 2px; }
+  .tr { font-size: 0.86rem; color: var(--accent); margin-bottom: 2px; }
+  .it { font-size: 0.9rem; color: var(--muted); }
+  .blind .ru, .blind .tr, .blind .it {
+    filter: blur(6px);
+    user-select: none;
+  }
+  .badge {
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: #f2f2f7;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .hint-box {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+  @media (max-width: 640px) {
+    .status { width: 100%; margin-left: 0; }
+    .line-item { grid-template-columns: 32px 1fr; }
+    .badge { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <a class="back-link" href="../../index.html">← Tutte le lingue</a>
+  <header>
+    <div class="brand">
+      <h1>Тайна каравана</h1>
+      <p>Corso Russo A1 → A2 · Via della Seta · Player unico progressivo</p>
+    </div>
+    <button class="btn" id="toggleBlind">👁 Al buio: OFF</button>
+  </header>
+
+  <div class="module-picker" id="modulePicker"></div>
+
+  <div class="card">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:12px;">
+      <div>
+        <strong id="modTitle" style="font-size:1.1rem;"></strong>
+        <div id="modSubtitle" style="color:var(--muted); font-size:0.88rem;"></div>
+      </div>
+      <a id="pdfLink" class="btn" href="#" target="_blank" rel="noopener">📄 Apri PDF del modulo</a>
+    </div>
+
+    <div class="segmented" id="tabs">
+      <button class="seg-btn active" data-tab="storia">La storia</button>
+      <button class="seg-btn" data-tab="blocchi">Blocchi</button>
+      <button class="seg-btn" data-tab="automatismi">Automatismi</button>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-primary" id="playAll">▶ Ascolta tutto</button>
+      <button class="btn" id="stopBtn">⏹ Stop</button>
+      <label style="font-size:0.85rem; color:var(--muted);">Velocità:
+        <select id="rate">
+          <option value="0.75">0.75×</option>
+          <option value="0.85">0.85×</option>
+          <option value="1" selected>1.0×</option>
+          <option value="1.15">1.15×</option>
+        </select>
+      </label>
+      <label style="font-size:0.85rem; color:var(--muted);">Pausa shadowing (s):
+        <input type="number" id="pauseSec" value="0" min="0" max="10" style="width:58px;">
+      </label>
+      <span class="status" id="status">Pronto · Voce russa automatica del browser (o MP3 in /audio)</span>
+    </div>
+    <div class="hint-box">
+      Clicca una frase per ascoltarla: se in <code>audio/mX/</code> c'è il file MP3 lo riproduce, altrimenti usa automaticamente la voce russa (<strong>ru-RU</strong>) del browser.
+    </div>
+  </div>
+
+  <div class="line-list" id="contentList"></div>
+</div>
+
+<audio id="audioPlayer"></audio>
+
+<script>
+const MODULES = [
+  {
+    id: 1,
+    code: "m1",
+    label: "Modulo 1",
+    title: "Modulo 1 · Доброе утро, купец!",
+    subtitle: "Focus grammaticale: Accusativo base e pronomi oggetto (его, её, их, меня, тебя)",
+    pdf: "pdf/modulo_1_russo_a1.pdf",
+    storia: [
+      { n: 1, ru: "Меня зовут Тимур, и я купец из Самарканда.", tr: "Menyá zovút Timúr, i ya kupéts iz Samarkánda.", it: "Mi chiamo Timur e sono un mercante di Samarcanda." },
+      { n: 2, ru: "Я говорю по-русски, потому что работаю с караванами с севера.", tr: "Ya govoryú po-rússki, potomú chto rabótayu s karavánami s sévera.", it: "Parlo russo perché lavoro con le carovane del nord." },
+      { n: 3, ru: "В то утро я проснулся очень рано, когда город ещё спал.", tr: "V to útro ya prosnúlsya óchen' ráno, kogdá górod yeshchó spal.", it: "Quel mattino mi svegliai molto presto, quando la città dormiva ancora." },
+      { n: 4, ru: "У ворот караван-сарая меня ждал старый друг Ахмед.", tr: "U vorót karaván-saráya menyá zhdal stáryy drug Akhméd.", it: "Alla porta del caravanserraglio mi aspettava il vecchio amico Akhmed." },
+      { n: 5, ru: "— Доброе утро, Тимур! Хорошо, что ты пришёл. Я ждал тебя.", tr: "— Dóbroye útro, Timúr! Khoroshó, chto ty prishól. Ya zhdal tebyá.", it: "— Buongiorno, Timur! Meno male che sei venuto. Ti aspettavo." },
+      { n: 6, ru: "— Что случилось? Ты выглядишь усталым.", tr: "— Chto sluchílos'? Ty výglyadish' ustálym.", it: "— Che è successo? Sembri stanco." },
+      { n: 7, ru: "— Караван из Бухары не пришёл. Мы ждём его уже три дня.", tr: "— Karaván iz Bukharý ne prishól. My zhdyom yegó uzhé tri dnya.", it: "— La carovana da Bukhara non è arrivata. La aspettiamo già da tre giorni." },
+      { n: 8, ru: "— Где шёлк и лазурит? Кто вёз товар?", tr: "— Gde sholk i lazurít? Kto vyoz továr?", it: "— Dov'è la seta e il lapislazzuli? Chi portava la merce?" },
+      { n: 9, ru: "— Его вёз Рустам. Ты знаешь его?", tr: "— Yegó vyoz Rustám. Ty znáesh' yegó?", it: "— La portava Rustam. Lo conosci?" },
+      { n: 10, ru: "— Да, я видел его вчера вечером у ворот. Он говорил с незнакомцем.", tr: "— Da, ya vídel yegó vcherá vécherom u vorót. On govoríl s neznakómtsem.", it: "— Sì, l'ho visto ieri sera alla porta. Parlava con uno sconosciuto." },
+      { n: 11, ru: "В этот момент мальчик дал мне кусок дерева и убежал.", tr: "V étot momént mál'chik dal mne kusók déreva i ubezhál.", it: "In quel momento un ragazzino mi diede un pezzo di legno e scappò via." },
+      { n: 12, ru: "На дереве были три слова: «Не иди на базар».", tr: "Na déreve býli tri slová: «Ne idí na bazár».", it: "Sul legno c'erano tre parole: «Non andare al bazar»." }
+    ],
+    blocchi: [
+      { n: 1, ru: "Меня зовут Тимур.", tr: "Menyá zovút Timúr.", it: "Mi chiamo Timur." },
+      { n: 2, ru: "Хорошо, что ты пришёл.", tr: "Khoroshó, chto ty prishól.", it: "Meno male che sei venuto." },
+      { n: 3, ru: "Я ждал тебя.", tr: "Ya zhdal tebyá.", it: "Ti aspettavo." },
+      { n: 4, ru: "Что случилось?", tr: "Chto sluchílos'?", it: "Che è successo?" },
+      { n: 5, ru: "Ты знаешь его?", tr: "Ty znáesh' yegó?", it: "Lo conosci?" },
+      { n: 6, ru: "Я видел его вчера.", tr: "Ya vídel yegó vcherá.", it: "L'ho visto ieri." },
+      { n: 7, ru: "Не иди на базар.", tr: "Ne idí na bazár.", it: "Non andare al bazar." }
+    ],
+    automatismi: [
+      { n: 1, ru: "Я не знаю его.", tr: "Ya ne znáyu yegó.", it: "Non lo conosco." },
+      { n: 2, ru: "Я жду тебя здесь.", tr: "Ya zhdu tebyá zdes'.", it: "Ti aspetto qui." },
+      { n: 3, ru: "Мы не видим их.", tr: "My ne vídim ikh.", it: "Non li vediamo." },
+      { n: 4, ru: "Ты слышишь меня?", tr: "Ty slýshish' menyá?", it: "Mi senti?" },
+      { n: 5, ru: "Я куплю её завтра.", tr: "Ya kuplyú yeyó závtra.", it: "La comprerò domani." }
+    ]
+  },
+  {
+    id: 2,
+    code: "m2",
+    label: "Modulo 2",
+    title: "Modulo 2 · В чайхане",
+    subtitle: "Focus grammaticale: Caso Prepositivo e luoghi in città (в / на)",
+    pdf: "pdf/modulo_2_russo_a1.pdf",
+    storia: [
+      { n: 1, ru: "Я не пошёл на базар. Я пошёл прямо в чайхану.", tr: "Ya ne poshyól na bazár. Ya poshyól pryámo v chaykhanú.", it: "Non sono andato al bazar. Sono andato dritto alla casa da tè." },
+      { n: 2, ru: "В чайхане было тихо, пахло зелёным чаем и лепёшками.", tr: "V chaykhané býlo tíkho, pákhlo zelyónym cháyem i lepyóshkami.", it: "Nella casa da tè c'era silenzio, profumava di tè verde e pane caldo." },
+      { n: 3, ru: "В углу сидел старик в белой чалме.", tr: "V uglú sidél starík v béloy chalmé.", it: "Nell'angolo sedeva un vecchio con il turbante bianco." },
+      { n: 4, ru: "— Где можно найти Рустама? — спросил я тихо.", tr: "— Gde mózhno naytí Rustáma? — sprosíl ya tíkho.", it: "— Dove si può trovare Rustam? — chiesi a bassa voce." },
+      { n: 5, ru: "— Он не в Самарканде. Может быть, он в мечети или на площади.", tr: "— On ne v Samarkánde. Mózhet byt', on v mechéti íli na plóshchadi.", it: "— Non è a Samarcanda. Forse è in moschea o in piazza." },
+      { n: 6, ru: "Старик посмотрел на моё дерево и сказал: «Будь осторожен».", tr: "Starík posmotrél na moyó dérevo i skazál: «Bud' ostorózhen».", it: "Il vecchio guardò il mio pezzo di legno e disse: «Stai attento»." }
+    ],
+    blocchi: [
+      { n: 1, ru: "Я в чайхане.", tr: "Ya v chaykhané.", it: "Sono nella casa da tè." },
+      { n: 2, ru: "Он в городе.", tr: "On v górode.", it: "È in città." },
+      { n: 3, ru: "Где можно найти...?", tr: "Gde mózhno naytí...?", it: "Dove si può trovare...?" },
+      { n: 4, ru: "Будь осторожен!", tr: "Bud' ostorózhen!", it: "Stai attento!" }
+    ],
+    automatismi: [
+      { n: 1, ru: "Мы живём в Самарканде.", tr: "My zhivyóm v Samarkánde.", it: "Viviamo a Samarcanda." },
+      { n: 2, ru: "Он работает на базаре.", tr: "On rabótayet na bazáre.", it: "Lavora al bazar." },
+      { n: 3, ru: "Книга на столе.", tr: "Kníga na stolé.", it: "Il libro è sul tavolo." },
+      { n: 4, ru: "Я жду тебя на площади.", tr: "Ya zhdu tebyá na plóshchadi.", it: "Ti aspetto in piazza." }
+    ]
+  },
+  {
+    id: 3,
+    code: "m3",
+    label: "Modulo 3",
+    title: "Modulo 3 · Красная печать",
+    subtitle: "Focus grammaticale: Genitivo di possesso e negazione (у меня есть / нет)",
+    pdf: "pdf/modulo_3_russo_a1.pdf",
+    storia: [
+      { n: 1, ru: "У меня нет времени. Я иду к старому складу.", tr: "U menyá net vrémeni. Ya idú k stáromu skládu.", it: "Non ho tempo. Vado al vecchio magazzino." },
+      { n: 2, ru: "У двери склада стоит человек в красном плаще.", tr: "U dverí skláda stoít chelovék v krásnom plashché.", it: "Alla porta del magazzino c'è un uomo con un mantello rosso." },
+      { n: 3, ru: "В его руке — письмо с красной печатью.", tr: "V yegó ruké — pis'mó s krásnoy pechát'yu.", it: "Nella sua mano c'è una lettera con un sigillo rosso." },
+      { n: 4, ru: "— У тебя есть новости о караване? — спрашивает он.", tr: "— U tebyá yest' nóvosti o karaváne? — spráshivayet on.", it: "— Hai notizie della carovana? — chiede lui." },
+      { n: 5, ru: "— У меня нет ответа, пока я не увижу шёлк.", tr: "— U menyá net otvéta, poká ya ne uvízhu sholk.", it: "— Non ho una risposta finché non vedo la seta." }
+    ],
+    blocchi: [
+      { n: 1, ru: "У меня нет времени.", tr: "U menyá net vrémeni.", it: "Non ho tempo." },
+      { n: 2, ru: "У тебя есть новости?", tr: "U tebyá yest' nóvosti?", it: "Hai notizie?" },
+      { n: 3, ru: "У него есть письмо.", tr: "U negó yest' pis'mó.", it: "Lui ha una lettera." },
+      { n: 4, ru: "У нас нет ответа.", tr: "U nas net otvéta.", it: "Non abbiamo risposta." }
+    ],
+    automatismi: [
+      { n: 1, ru: "У меня есть ключ.", tr: "U menyá yest' klyuch.", it: "Ho la chiave." },
+      { n: 2, ru: "У меня нет денег.", tr: "U menyá net déneg.", it: "Non ho soldi." },
+      { n: 3, ru: "У неё нет воды.", tr: "U neyó net vodý.", it: "Lei non ha acqua." },
+      { n: 4, ru: "У нас есть план.", tr: "U nas yest' plan.", it: "Abbiamo un piano." }
+    ]
+  }
+];
+
+let currentMod = MODULES[0];
+let currentTab = "storia";
+let blind = false;
+let stopFlag = false;
+let playingIdx = -1;
+
+const modulePicker = document.getElementById("modulePicker");
+const contentList = document.getElementById("contentList");
+const modTitle = document.getElementById("modTitle");
+const modSubtitle = document.getElementById("modSubtitle");
+const pdfLink = document.getElementById("pdfLink");
+const statusEl = document.getElementById("status");
+const audioEl = document.getElementById("audioPlayer");
+const rateEl = document.getElementById("rate");
+const pauseEl = document.getElementById("pauseSec");
+
+function renderPicker() {
+  modulePicker.innerHTML = "";
+  MODULES.forEach(m => {
+    const b = document.createElement("button");
+    b.className = "mod-btn" + (m.id === currentMod.id ? " active" : "");
+    b.textContent = m.label;
+    b.onclick = () => { stopAll(); currentMod = m; render(); };
+    modulePicker.appendChild(b);
+  });
+  const soon = document.createElement("button");
+  soon.className = "mod-btn locked";
+  soon.textContent = "Moduli 4–20 (in arrivo)";
+  soon.disabled = true;
+  modulePicker.appendChild(soon);
+}
+
+function getItems() { return currentMod[currentTab] || []; }
+
+function render() {
+  renderPicker();
+  modTitle.textContent = currentMod.title;
+  modSubtitle.textContent = currentMod.subtitle;
+  pdfLink.href = currentMod.pdf;
+  contentList.className = "line-list" + (blind ? " blind" : "");
+  contentList.innerHTML = "";
+  const items = getItems();
+  items.forEach((item, idx) => {
+    const div = document.createElement("div");
+    div.className = "line-item" + (idx === playingIdx ? " playing" : "");
+    div.innerHTML = `
+      <div class="num">${item.n}</div>
+      <div>
+        <div class="ru">${item.ru}</div>
+        <div class="tr">${item.tr}</div>
+        <div class="it">${item.it}</div>
+      </div>
+      <div class="badge">▶ Ascolta</div>
+    `;
+    div.onclick = () => playSingle(idx);
+    contentList.appendChild(div);
+  });
+}
+
+function stopAll() {
+  stopFlag = true;
+  playingIdx = -1;
+  audioEl.pause();
+  audioEl.currentTime = 0;
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  statusEl.textContent = "Fermato";
+  render();
+}
+
+function speakTTS(text, rate) {
+  return new Promise(resolve => {
+    if (!("speechSynthesis" in window)) return resolve();
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "ru-RU";
+    u.rate = rate;
+    u.onend = () => resolve();
+    u.onerror = () => resolve();
+    window.speechSynthesis.speak(u);
+  });
+}
+
+function playItem(item, prefix) {
+  const rate = parseFloat(rateEl.value || "1");
+  const numStr = String(item.n).padStart(2, "0");
+  const mp3Path = `audio/${currentMod.code}/${prefix}${numStr}.mp3`;
+  return new Promise(resolve => {
+    audioEl.src = mp3Path;
+    audioEl.playbackRate = rate;
+    audioEl.onended = () => resolve("mp3");
+    audioEl.onerror = async () => {
+      await speakTTS(item.ru, rate);
+      resolve("tts");
+    };
+    audioEl.play().catch(async () => {
+      await speakTTS(item.ru, rate);
+      resolve("tts");
+    });
+  });
+}
+
+function getPrefix() {
+  if (currentTab === "storia") return "s";
+  if (currentTab === "blocchi") return "c";
+  return "d";
+}
+
+async function playSingle(idx) {
+  stopAll();
+  stopFlag = false;
+  playingIdx = idx;
+  render();
+  const item = getItems()[idx];
+  statusEl.textContent = `Riproduzione ${item.n}...`;
+  await playItem(item, getPrefix());
+  if (!stopFlag) {
+    playingIdx = -1;
+    statusEl.textContent = "Pronto";
+    render();
+  }
+}
+
+async function playAll() {
+  stopAll();
+  stopFlag = false;
+  const items = getItems();
+  const pauseMs = Math.max(0, parseInt(pauseEl.value || "0", 10)) * 1000;
+  for (let i = 0; i < items.length; i++) {
+    if (stopFlag) break;
+    playingIdx = i;
+    render();
+    statusEl.textContent = `Frase ${i + 1} di ${items.length}...`;
+    await playItem(items[i], getPrefix());
+    if (pauseMs > 0 && !stopFlag && i < items.length - 1) {
+      statusEl.textContent = `Pausa shadowing (${pauseMs / 1000}s)...`;
+      await new Promise(r => setTimeout(r, pauseMs));
+    }
+  }
+  if (!stopFlag) {
+    playingIdx = -1;
+    statusEl.textContent = "Completato";
+    render();
+  }
+}
+
+document.querySelectorAll(".seg-btn").forEach(btn => {
+  btn.onclick = () => {
+    stopAll();
+    document.querySelectorAll(".seg-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentTab = btn.dataset.tab;
+    render();
+  };
+});
+
+document.getElementById("playAll").onclick = playAll;
+document.getElementById("stopBtn").onclick = stopAll;
+document.getElementById("toggleBlind").onclick = (e) => {
+  blind = !blind;
+  e.target.textContent = blind ? "🙈 Al buio: ON" : "👁 Al buio: OFF";
+  render();
+};
+
+render();
+</script>
+</body>
+</html>
