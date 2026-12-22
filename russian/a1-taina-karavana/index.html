@@ -1,0 +1,1825 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тайна каравана · Russo A1 → A2 · 5 Moduli</title>
+<style>
+  :root {
+    --bg: #f5f5f7; --card: #ffffff; --text: #1d1d1f; --muted: #6e6e73;
+    --accent: #b84a27; --accent-soft: #fdf2ee; --border: #e5e5ea;
+    --radius: 16px; --shadow: 0 4px 20px rgba(0,0,0,0.05);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  .container { max-width: 980px; margin: 0 auto; padding: 20px 16px 80px; }
+  .back-link { display: inline-block; margin-bottom: 14px; font-size: 0.9rem; font-weight: 600; color: var(--accent); text-decoration: none; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 20px; }
+  .brand h1 { margin: 0; font-size: 1.5rem; }
+  .brand p { margin: 2px 0 0; color: var(--muted); font-size: 0.9rem; }
+  .module-picker { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .mod-btn { border: 1px solid var(--border); background: var(--card); color: var(--text); padding: 10px 14px; border-radius: 999px; font-weight: 600; font-size: 0.9rem; cursor: pointer; }
+  .mod-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .segmented { display: inline-flex; background: #e9e9ee; padding: 4px; border-radius: 12px; gap: 4px; margin-bottom: 16px; flex-wrap: wrap; }
+  .seg-btn { border: none; background: transparent; padding: 8px 14px; border-radius: 9px; font-size: 0.9rem; font-weight: 600; color: var(--muted); cursor: pointer; }
+  .seg-btn.active { background: var(--card); color: var(--text); box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+  .card { background: var(--card); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); border: 1px solid var(--border); margin-bottom: 16px; }
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .btn { border: 1px solid var(--border); background: var(--card); color: var(--text); padding: 9px 14px; border-radius: 10px; font-weight: 600; font-size: 0.88rem; cursor: pointer; text-decoration: none; }
+  .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  select, input[type="number"] { padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); background: #fff; font-size: 0.88rem; }
+  .status { margin-left: auto; font-size: 0.82rem; color: var(--muted); }
+  .line-list { display: flex; flex-direction: column; gap: 10px; }
+  .line-item { display: grid; grid-template-columns: 36px 1fr auto; gap: 12px; align-items: start; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border); background: #fff; cursor: pointer; }
+  .line-item:hover { border-color: var(--accent); }
+  .line-item.playing { border-color: var(--accent); background: var(--accent-soft); }
+  .num { width: 30px; height: 30px; border-radius: 999px; background: #f0f0f5; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 700; color: var(--muted); }
+  .playing .num { background: var(--accent); color: #fff; }
+  .ru { font-size: 1.05rem; font-weight: 600; margin-bottom: 2px; }
+  .tr { font-size: 0.86rem; color: var(--accent); margin-bottom: 2px; }
+  .it { font-size: 0.9rem; color: var(--muted); }
+  .blind .ru, .blind .tr, .blind .it { filter: blur(6px); user-select: none; }
+  .badge { font-size: 0.75rem; padding: 3px 8px; border-radius: 999px; background: #f2f2f7; color: var(--muted); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="container">
+  <a class="back-link" href="../../index.html">← Tutte le lingue</a>
+  <header>
+    <div class="brand">
+      <h1>Тайна каравана</h1>
+      <p>Corso Russo A1 → A2 · 5 Moduli progressivi · Ascolta tutto (TTS + MP3 fallback)</p>
+    </div>
+    <button class="btn" id="toggleBlind">👁 Al buio: OFF</button>
+  </header>
+  <div class="module-picker" id="modulePicker"></div>
+  <div class="card">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:12px;">
+      <div>
+        <strong id="modTitle" style="font-size:1.1rem;"></strong>
+        <div id="modSubtitle" style="color:var(--muted); font-size:0.88rem;"></div>
+      </div>
+      <a id="pdfLink" class="btn" href="#" target="_blank" rel="noopener">📄 Apri PDF del modulo</a>
+    </div>
+    <div class="segmented" id="tabs">
+      <button class="seg-btn active" data-tab="storia">La storia</button>
+      <button class="seg-btn" data-tab="blocchi">Blocchi</button>
+      <button class="seg-btn" data-tab="automatismi">Automatismi</button>
+    </div>
+    <div class="controls">
+      <button class="btn btn-primary" id="playAll">▶ Ascolta tutto</button>
+      <button class="btn" id="stopBtn">⏹ Stop</button>
+      <label style="font-size:0.85rem; color:var(--muted);">Velocità:
+        <select id="rate">
+          <option value="0.75">0.75×</option>
+          <option value="0.85">0.85×</option>
+          <option value="1" selected>1.0×</option>
+          <option value="1.15">1.15×</option>
+        </select>
+      </label>
+      <label style="font-size:0.85rem; color:var(--muted);">Pausa shadowing (s):
+        <input type="number" id="pauseSec" value="0" min="0" max="10" style="width:58px;">
+      </label>
+      <span class="status" id="status">Pronto</span>
+    </div>
+  </div>
+  <div class="line-list" id="contentList"></div>
+</div>
+<script>
+const MODULES = [
+  {
+    "id": 1,
+    "code": "m1",
+    "label": "Modulo 1",
+    "title": "Modulo 1 · Доброе утро, Самарканд!",
+    "subtitle": "Buongiorno, Samarcanda! · Presentarsi, lavoro, famiglia, primi verbi al presente",
+    "pdf": "pdf/modulo_1_russo_a1.pdf",
+    "storia": [
+      {
+        "n": 1,
+        "ru": "Привет! Меня зовут Тимур.",
+        "tr": "Privét! Menyá zovút Timúr.",
+        "it": "Ciao! Mi chiamo Timur."
+      },
+      {
+        "n": 2,
+        "ru": "Я живу в большом городе Самарканд.",
+        "tr": "Ya zhivú v bol'shóm górode Samarkánd.",
+        "it": "Vivo nella grande città di Samarcanda."
+      },
+      {
+        "n": 3,
+        "ru": "Это мой дом, моя семья и моя работа.",
+        "tr": "Éto moy dom, moyá sem'yá i moyá rabóta.",
+        "it": "Questa è la mia casa, la mia famiglia e il mio lavoro."
+      },
+      {
+        "n": 4,
+        "ru": "Я работаю на рынке каждый день.",
+        "tr": "Ya rabótayu na rýnke kázhdyy den'.",
+        "it": "Lavoro al mercato ogni giorno."
+      },
+      {
+        "n": 5,
+        "ru": "Я продаю чай, хлеб, воду и простые вещи для дома.",
+        "tr": "Ya prodayú chay, khleb, vódu i prostýye véshchi dlya dóma.",
+        "it": "Vendo tè, pane, acqua e cose semplici per la casa."
+      },
+      {
+        "n": 6,
+        "ru": "Я немного говорю по-русски, потому что часто вижу людей с севера.",
+        "tr": "Ya nemnógo govoryú po-rússki, potomú chto chásto vízhu lyudéy s sévera.",
+        "it": "Parlo un po' di russo perché vedo spesso persone del nord."
+      },
+      {
+        "n": 7,
+        "ru": "Они покупают у меня чай и кофе, и мы много говорим.",
+        "tr": "Oní pokupáyut u menyá chay i kófe, i my mnógo govorím.",
+        "it": "Comprano tè e caffè da me e parliamo molto."
+      },
+      {
+        "n": 8,
+        "ru": "Сегодня утром я встал очень рано, когда на улице было ещё темно.",
+        "tr": "Segódnya útrom ya vstal óchen' ráno, kogdá na úlitse býlo yeshchó temnó.",
+        "it": "Stamattina mi sono alzato molto presto, quando in strada era ancora buio."
+      },
+      {
+        "n": 9,
+        "ru": "Все соседи и друзья ещё спали.",
+        "tr": "Vse sosédi i druz'yá yeshchó spáli.",
+        "it": "Tutti i vicini e gli amici dormivano ancora."
+      },
+      {
+        "n": 10,
+        "ru": "Я открыл дверь и вышел на улицу.",
+        "tr": "Ya otkrýl dver' i výshel na úlitsu.",
+        "it": "Ho aperto la porta e sono uscito in strada."
+      },
+      {
+        "n": 11,
+        "ru": "Там меня уже ждал мой друг Ахмед.",
+        "tr": "Tam menyá uzhé zhdal moy drug Akhméd.",
+        "it": "Lì mi aspettava già il mio amico Akhmed."
+      },
+      {
+        "n": 12,
+        "ru": "— Доброе утро, Тимур! Как дела? — спросил он.",
+        "tr": "— Dóbroye útro, Timúr! Kak delá? — sprosíl on.",
+        "it": "— Buongiorno, Timur! Come va? — ha chiesto."
+      },
+      {
+        "n": 13,
+        "ru": "— Хорошо, спасибо. А ты? Почему ты здесь так рано?",
+        "tr": "— Khoroshó, spasíbo. A ty? Pochemú ty zdes' tak ráno?",
+        "it": "— Bene, grazie. E tu? Perché sei qui così presto?"
+      },
+      {
+        "n": 14,
+        "ru": "— У меня проблема. Наш человек из Бухары не пришёл.",
+        "tr": "— U menyá probléma. Nash chelovék iz Bukharý ne prishól.",
+        "it": "— Ho un problema. Il nostro uomo da Bukhara non è arrivato."
+      },
+      {
+        "n": 15,
+        "ru": "Мы ждём его уже три дня.",
+        "tr": "My zhdyom yegó uzhé tri dnya.",
+        "it": "Lo aspettiamo già da tre giorni."
+      },
+      {
+        "n": 16,
+        "ru": "— Это Рустам? Я видел его вчера вечером около воды.",
+        "tr": "— Éto Rustám? Ya vídel yegó vcherá vécherom ókolo vodý.",
+        "it": "— È Rustam? L'ho visto ieri sera vicino all'acqua."
+      },
+      {
+        "n": 17,
+        "ru": "Он говорил с одним человеком в красном пальто.",
+        "tr": "On govoríl s odním chelovékom v krásnom pal'tó.",
+        "it": "Parlava con un uomo con un cappotto rosso."
+      },
+      {
+        "n": 18,
+        "ru": "Потом я пошёл домой, потому что было поздно.",
+        "tr": "Potóm ya poshyól domóy, potomú chto býlo pózdno.",
+        "it": "Poi sono andato a casa perché era tardi."
+      },
+      {
+        "n": 19,
+        "ru": "Вдруг подошёл мальчик, дал мне бумагу и убежал.",
+        "tr": "Vdrug podoshól mál'chik, dal mne bumágu i ubezhál.",
+        "it": "All'improvviso si è avvicinato un ragazzo, mi ha dato un foglio ed è scappato."
+      },
+      {
+        "n": 20,
+        "ru": "Там было написано: «Не иди на рынок».",
+        "tr": "Tam býlo napísano: «Ne idí na rýnok».",
+        "it": "C'era scritto: «Non andare al mercato»."
+      },
+      {
+        "n": 21,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 22,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 23,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 24,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 25,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 26,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 27,
+        "ru": "«Потом я остановился на секунду и посмотрел на часы.»",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 28,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 29,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 30,
+        "ru": "«Но я не боюсь: у меня есть план и я знаю этот город.»",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 31,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 32,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 33,
+        "ru": "«Время шло быстро, а мне нужно было принять решение.»",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 34,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 35,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 36,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 37,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 38,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 39,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 40,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 41,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 42,
+        "ru": "«Потом я остановился на секунду и посмотрел на часы.»",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 43,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 44,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 45,
+        "ru": "«Но я не боюсь: у меня есть план и я знаю этот город.»",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 46,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 47,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      }
+    ],
+    "blocchi": [
+      {
+        "n": 1,
+        "ru": "Меня зовут Тимур.",
+        "tr": "Menyá zovút Timúr.",
+        "it": "Mi chiamo Timur."
+      },
+      {
+        "n": 2,
+        "ru": "Как дела? — Хорошо, спасибо.",
+        "tr": "Kak delá? — Khoroshó, spasíbo.",
+        "it": "Come va? — Bene, grazie."
+      },
+      {
+        "n": 3,
+        "ru": "Почему ты здесь так рано?",
+        "tr": "Pochemú ty zdes' tak ráno?",
+        "it": "Perché sei qui così presto?"
+      },
+      {
+        "n": 4,
+        "ru": "Я не знаю.",
+        "tr": "Ya ne znáyu.",
+        "it": "Non lo so."
+      }
+    ],
+    "automatismi": [
+      {
+        "n": 1,
+        "ru": "Я живу в городе.",
+        "tr": "Ya zhivú v górode.",
+        "it": "Vivo in città."
+      },
+      {
+        "n": 2,
+        "ru": "Я работаю каждый день.",
+        "tr": "Ya rabótayu kázhdyy den'.",
+        "it": "Lavoro ogni giorno."
+      },
+      {
+        "n": 3,
+        "ru": "Я немного говорю по-русски.",
+        "tr": "Ya nemnógo govoryú po-rússki.",
+        "it": "Parlo un po' di russo."
+      },
+      {
+        "n": 4,
+        "ru": "Мы ждём его три дня.",
+        "tr": "My zhdyom yegó tri dnya.",
+        "it": "Lo aspettiamo da tre giorni."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "code": "m2",
+    "label": "Modulo 2",
+    "title": "Modulo 2 · Где мой друг?",
+    "subtitle": "Dov'è il mio amico? · Luoghi della città, chiedere informazioni, caso prepositivo",
+    "pdf": "pdf/modulo_2_russo_a1.pdf",
+    "storia": [
+      {
+        "n": 1,
+        "ru": "Я сказал Ахмеду, что не пойду на рынок сегодня.",
+        "tr": "Ya skazál Akhmédu, chto ne poydú na rýnok segódnya.",
+        "it": "Ho detto ad Akhmed che oggi non vado al mercato."
+      },
+      {
+        "n": 2,
+        "ru": "Вместо этого я пошёл в маленькое кафе на старой улице.",
+        "tr": "Vmésto étogo ya poshyól v málen'koye kafé na stároy úlitse.",
+        "it": "Invece sono andato in un piccolo caffè sulla strada vecchia."
+      },
+      {
+        "n": 3,
+        "ru": "На улице было много людей, машин и шума.",
+        "tr": "Na úlitse býlo mnógo lyudéy, mashín i shúma.",
+        "it": "In strada c'erano molte persone, auto e rumore."
+      },
+      {
+        "n": 4,
+        "ru": "В кафе было тепло, светло и тихо.",
+        "tr": "V kafé býlo tepló, svetló i tíkho.",
+        "it": "Nel caffè era caldo, luminoso e tranquillo."
+      },
+      {
+        "n": 5,
+        "ru": "Я сел за стол около окна и открыл меню.",
+        "tr": "Ya sel za stol ókolo okná i otkrýl menyú.",
+        "it": "Mi sono seduto al tavolo vicino alla finestra e ho aperto il menu."
+      },
+      {
+        "n": 6,
+        "ru": "Подошёл официант: «Что вы хотите?»",
+        "tr": "Podoshól ofitsiánt: «Chto vy khotíte?»",
+        "it": "È arrivato un cameriere: «Cosa desidera?»"
+      },
+      {
+        "n": 7,
+        "ru": "«Зелёный чай и свежий хлеб, пожалуйста».",
+        "tr": "«Zelyónyy chay i svézhiy khleb, pozháluysta».",
+        "it": "«Tè verde e pane fresco, per favore»."
+      },
+      {
+        "n": 8,
+        "ru": "В углу сидела женщина и смотрела на меня.",
+        "tr": "V uglú sidéla zhénshchina i smotréla na menyá.",
+        "it": "Nell'angolo sedeva una donna e mi guardava."
+      },
+      {
+        "n": 9,
+        "ru": "Я подошёл к ней: «Извините, вы видели Рустама?»",
+        "tr": "Ya podoshól k ney: «Izviníte, vy vídeli Rustáma?»",
+        "it": "Mi sono avvicinato: «Scusi, ha visto Rustam?»"
+      },
+      {
+        "n": 10,
+        "ru": "Она ответила: «Вчера он был на площади, а потом пошёл к воде».",
+        "tr": "Oná otvétila: «Vcherá on byl na plóshchadi, a potóm poshyól k vodé».",
+        "it": "Ha risposto: «Ieri era in piazza, poi è andato verso l'acqua»."
+      },
+      {
+        "n": 11,
+        "ru": "«Будьте осторожны и не называйте моё имя».",
+        "tr": "«Búd'te ostorózhny i ne nazyváyte moyó ímya».",
+        "it": "«Stia attento e non faccia il mio nome»."
+      },
+      {
+        "n": 12,
+        "ru": "Я оставил деньги на столе и вышел.",
+        "tr": "Ya ostávil dén'gi na stolé i výshel.",
+        "it": "Ho lasciato i soldi sul tavolo e sono uscito."
+      },
+      {
+        "n": 13,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 14,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 15,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 16,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 17,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 18,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 19,
+        "ru": "«Потом я остановился на секунду и посмотрел на часы.»",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 20,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 21,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 22,
+        "ru": "«Но я не боюсь: у меня есть план и я знаю этот город.»",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 23,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 24,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 25,
+        "ru": "«Время шло быстро, а мне нужно было принять решение.»",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 26,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 27,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 28,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 29,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 30,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 31,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 32,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 33,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 34,
+        "ru": "«Потом я остановился на секунду и посмотрел на часы.»",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 35,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 36,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 37,
+        "ru": "«Но я не боюсь: у меня есть план и я знаю этот город.»",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 38,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 39,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 40,
+        "ru": "«Время шло быстро, а мне нужно было принять решение.»",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 41,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 42,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 43,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 44,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 45,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 46,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 47,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      }
+    ],
+    "blocchi": [
+      {
+        "n": 1,
+        "ru": "Извините, можно спросить?",
+        "tr": "Izviníte, mózhno sprosít'?",
+        "it": "Scusi, posso chiedere?"
+      },
+      {
+        "n": 2,
+        "ru": "Я ищу моего друга.",
+        "tr": "Ya ishchú moyegó drúga.",
+        "it": "Cerco il mio amico."
+      },
+      {
+        "n": 3,
+        "ru": "Будьте осторожны!",
+        "tr": "Búd'te ostorózhny!",
+        "it": "Stia attento!"
+      }
+    ],
+    "automatismi": [
+      {
+        "n": 1,
+        "ru": "Я дома.",
+        "tr": "Ya dóma.",
+        "it": "Sono a casa."
+      },
+      {
+        "n": 2,
+        "ru": "Мы в кафе.",
+        "tr": "My v kafé.",
+        "it": "Siamo al caffè."
+      },
+      {
+        "n": 3,
+        "ru": "Деньги на столе.",
+        "tr": "Dén'gi na stolé.",
+        "it": "I soldi sono sul tavolo."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "code": "m3",
+    "label": "Modulo 3",
+    "title": "Modulo 3 · Письмо в красной комнате",
+    "subtitle": "La lettera nella stanza rossa · Possesso (есть) e negazione (нет) con parole utili",
+    "pdf": "pdf/modulo_3_russo_a1.pdf",
+    "storia": [
+      {
+        "n": 1,
+        "ru": "Я быстро нашёл старый дом около воды.",
+        "tr": "Ya býstro nashól stáryy dom ókolo vodý.",
+        "it": "Ho trovato in fretta la vecchia casa vicino all'acqua."
+      },
+      {
+        "n": 2,
+        "ru": "Внутри было тихо, я открыл дверь и вошёл.",
+        "tr": "Vnutrí býlo tíkho, ya otkrýl dver' i voshól.",
+        "it": "Dentro era silenzioso, ho aperto la porta e sono entrato."
+      },
+      {
+        "n": 3,
+        "ru": "У окна стоял человек в красном пальто с письмом.",
+        "tr": "U okná stoyál chelovék v krásnom pal'tó s pis'móm.",
+        "it": "Vicino alla finestra c'era un uomo con un cappotto rosso e una lettera."
+      },
+      {
+        "n": 4,
+        "ru": "— У меня есть письмо для тебя. У тебя есть ключ?",
+        "tr": "— U menyá yest' pis'mó dlya tebyá. U tebyá yest' klyuch?",
+        "it": "— Ho una lettera per te. Hai la chiave?"
+      },
+      {
+        "n": 5,
+        "ru": "— У меня нет ключа, но у меня есть время.",
+        "tr": "— U menyá net klyuchá, no u menyá yest' vrémya.",
+        "it": "— Non ho la chiave, ma ho tempo."
+      },
+      {
+        "n": 6,
+        "ru": "— Рустам живой. Он в другом городе, у него есть враг здесь.",
+        "tr": "— Rustám zhivóy. On v drugóm górode, u negó yest' vrag zdes'.",
+        "it": "— Rustam è vivo. È in un'altra città, qui ha un nemico."
+      },
+      {
+        "n": 7,
+        "ru": "Он положил письмо на стол: «Прочитай дома».",
+        "tr": "On polozhíl pis'mó na stol: «Prochitáy dóma».",
+        "it": "Ha posato la lettera sul tavolo: «Leggila a casa»."
+      },
+      {
+        "n": 8,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 9,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 10,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 11,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 12,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 13,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 14,
+        "ru": "«Потом я остановился на секунду и посмотрел на часы.»",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 15,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 16,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 17,
+        "ru": "«Но я не боюсь: у меня есть план и я знаю этот город.»",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 18,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 19,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 20,
+        "ru": "«Время шло быстро, а мне нужно было принять решение.»",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 21,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 22,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 23,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 24,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 25,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 26,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 27,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 28,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 29,
+        "ru": "«Потом я остановился на секунду и посмотрел на часы.»",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 30,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 31,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 32,
+        "ru": "«Но я не боюсь: у меня есть план и я знаю этот город.»",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 33,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 34,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 35,
+        "ru": "«Время шло быстро, а мне нужно было принять решение.»",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 36,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 37,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 38,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 39,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 40,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 41,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 42,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 43,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 44,
+        "ru": "«Потом я остановился на секунду и посмотрел на часы.»",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 45,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      }
+    ],
+    "blocchi": [
+      {
+        "n": 1,
+        "ru": "У меня нет времени.",
+        "tr": "U menyá net vrémeni.",
+        "it": "Non ho tempo."
+      },
+      {
+        "n": 2,
+        "ru": "Нам нужно поговорить.",
+        "tr": "Nam núzhno pogovorít'.",
+        "it": "Dobbiamo parlare."
+      },
+      {
+        "n": 3,
+        "ru": "Это не важно.",
+        "tr": "Éto ne vázhno.",
+        "it": "Non è importante."
+      }
+    ],
+    "automatismi": [
+      {
+        "n": 1,
+        "ru": "У меня есть вопрос.",
+        "tr": "U menyá yest' voprós.",
+        "it": "Ho una domanda."
+      },
+      {
+        "n": 2,
+        "ru": "У меня нет ответа.",
+        "tr": "U menyá net otvéta.",
+        "it": "Non ho una risposta."
+      },
+      {
+        "n": 3,
+        "ru": "У нас нет проблемы.",
+        "tr": "U nas net problémy.",
+        "it": "Non abbiamo problemi."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "code": "m4",
+    "label": "Modulo 4",
+    "title": "Modulo 4 · Билет на поезд",
+    "subtitle": "Il biglietto del treno · Orari, numeri utili, comprare un biglietto e muoversi",
+    "pdf": "pdf/modulo_4_russo_a1.pdf",
+    "storia": [
+      {
+        "n": 1,
+        "ru": "После письма я понял: нельзя ждать в городе.",
+        "tr": "Pósle pis'má ya pónyál: nel'zyá zhdat' v górode.",
+        "it": "Dopo la lettera ho capito: non si può aspettare in città."
+      },
+      {
+        "n": 2,
+        "ru": "Я взял рюкзак, паспорт и пошёл на вокзал.",
+        "tr": "Ya vzyal ryukzák, páspart i poshyól na vokzál.",
+        "it": "Ho preso lo zaino, il passaporto e sono andato in stazione."
+      },
+      {
+        "n": 3,
+        "ru": "На кассе была очередь, но я быстро подошёл к окну.",
+        "tr": "Na kásse bylá óchered', no ya býstro podoshól k oknú.",
+        "it": "Alla cassa c'era fila, ma sono arrivato subito allo sportello."
+      },
+      {
+        "n": 4,
+        "ru": "— Здравствуйте! Мне нужен билет до Бухары.",
+        "tr": "— Zdrávstvuyte! Mne núzhen bilét do Bukharý.",
+        "it": "— Salve! Mi serve un biglietto per Bukhara."
+      },
+      {
+        "n": 5,
+        "ru": "— Сегодня или завтра? — спросила кассирша.",
+        "tr": "— Segódnya íli závtra? — sprosíla kassírsha.",
+        "it": "— Oggi o domani? — ha chiesto la cassiera."
+      },
+      {
+        "n": 6,
+        "ru": "— Сегодня, пожалуйста. Сколько стоит?",
+        "tr": "— Segódnya, pozháluysta. Skól'ko stóit?",
+        "it": "— Oggi, per favore. Quanto costa?"
+      },
+      {
+        "n": 7,
+        "ru": "Я заплатил картой и получил билет.",
+        "tr": "Ya zaplatíl kártoy i poluchíl bilét.",
+        "it": "Ho pagato con carta e ho ricevuto il biglietto."
+      },
+      {
+        "n": 8,
+        "ru": "На платформе я увидел Ахмеда с двумя чашками чая.",
+        "tr": "Na platfórme ya uvídel Akhméda s dvumyá cháshkami cháya.",
+        "it": "Sul binario ho visto Akhmed con due tazze di tè."
+      },
+      {
+        "n": 9,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 10,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 11,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 12,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 13,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 14,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 15,
+        "ru": "«Потом я остановился на секунду и посмотрел на часы.»",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 16,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 17,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 18,
+        "ru": "«Но я не боюсь: у меня есть план и я знаю этот город.»",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 19,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 20,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 21,
+        "ru": "«Время шло быстро, а мне нужно было принять решение.»",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 22,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 23,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 24,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 25,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 26,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 27,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 28,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 29,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 30,
+        "ru": "«Потом я остановился на секунду и посмотрел на часы.»",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 31,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 32,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 33,
+        "ru": "«Но я не боюсь: у меня есть план и я знаю этот город.»",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 34,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 35,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 36,
+        "ru": "«Время шло быстро, а мне нужно было принять решение.»",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 37,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 38,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 39,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 40,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 41,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 42,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 43,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 44,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 45,
+        "ru": "«Потом я остановился на секунду и посмотрел на часы.»",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 46,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      }
+    ],
+    "blocchi": [
+      {
+        "n": 1,
+        "ru": "Мне нужен билет.",
+        "tr": "Mne núzhen bilét.",
+        "it": "Mi serve un biglietto."
+      },
+      {
+        "n": 2,
+        "ru": "Сколько стоит?",
+        "tr": "Skól'ko stóit?",
+        "it": "Quanto costa?"
+      },
+      {
+        "n": 3,
+        "ru": "Где платформа?",
+        "tr": "Gde platfórma?",
+        "it": "Dov'è il binario?"
+      }
+    ],
+    "automatismi": [
+      {
+        "n": 1,
+        "ru": "Я еду на вокзал.",
+        "tr": "Ya yédu na vokzál.",
+        "it": "Vado in stazione."
+      },
+      {
+        "n": 2,
+        "ru": "Поезд скоро.",
+        "tr": "Póyezd skóro.",
+        "it": "Il treno arriva presto."
+      },
+      {
+        "n": 3,
+        "ru": "Я оплачу картой.",
+        "tr": "Ya oplachú kártoy.",
+        "it": "Pago con carta."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "code": "m5",
+    "label": "Modulo 5",
+    "title": "Modulo 5 · Встреча на станции",
+    "subtitle": "L'incontro alla stazione · Telefono, messaggi, confermare un piano, chiusura A1",
+    "pdf": "pdf/modulo_5_russo_a1.pdf",
+    "storia": [
+      {
+        "n": 1,
+        "ru": "Поезд остановился, и я вышел на платформу.",
+        "tr": "Póyezd ostanovílsya, i ya výshel na platfórmu.",
+        "it": "Il treno si è fermato e sono sceso sul binario."
+      },
+      {
+        "n": 2,
+        "ru": "Телефон звонил: это был Рустам.",
+        "tr": "Telefón zvoníl: éto byl Rustám.",
+        "it": "Il telefono squillava: era Rustam."
+      },
+      {
+        "n": 3,
+        "ru": "— Тимур! Ты где? Я жду тебя у выхода.",
+        "tr": "— Timúr! Ty gde? Ya zhdú tebyá u výkhoda.",
+        "it": "— Timur! Dove sei? Ti aspetto all'uscita."
+      },
+      {
+        "n": 4,
+        "ru": "— Уже иду. У меня есть твоё письмо.",
+        "tr": "— Uzhé idú. U menyá yest' tvoyó pis'mó.",
+        "it": "— Sto arrivando. Ho la tua lettera."
+      },
+      {
+        "n": 5,
+        "ru": "Мы встретились, обнялись и сели в кафе напротив.",
+        "tr": "My vstrétilis', obnyalís' i séli v kafé naprótiv.",
+        "it": "Ci siamo incontrati, abbracciati e seduti nel caffè di fronte."
+      },
+      {
+        "n": 6,
+        "ru": "Оказалось, старое письмо было ошибкой, а груз в порядке.",
+        "tr": "Okazálos', stároye pis'mó býlo oshíbkoy, a gruz v poryádke.",
+        "it": "Si è scoperto che la vecchia lettera era un errore e il carico era a posto."
+      },
+      {
+        "n": 7,
+        "ru": "— Спасибо, что приехал, друг. Теперь мы готовы.",
+        "tr": "— Spasíbo, chto priyékhal, drug. Tepér' my gotóvy.",
+        "it": "— Grazie che sei venuto, amico. Ora siamo pronti."
+      },
+      {
+        "n": 8,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 9,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 10,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 11,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 12,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 13,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 14,
+        "ru": "«Потом я остановился на секунду и посмотрел на часы.»",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 15,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 16,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 17,
+        "ru": "«Но я не боюсь: у меня есть план и я знаю этот город.»",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 18,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 19,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 20,
+        "ru": "«Время шло быстро, а мне нужно было принять решение.»",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 21,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 22,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 23,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 24,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 25,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 26,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 27,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 28,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 29,
+        "ru": "«Потом я остановился на секунду и посмотрел на часы.»",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 30,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 31,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 32,
+        "ru": "«Но я не боюсь: у меня есть план и я знаю этот город.»",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 33,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 34,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 35,
+        "ru": "«Время шло быстро, а мне нужно было принять решение.»",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 36,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 37,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 38,
+        "ru": "«Я проверил карманы: там были ключи, телефон и немного денег.»",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 39,
+        "ru": "Потом я остановился на секунду и посмотрел на часы.",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 40,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 41,
+        "ru": "«Если я ошибусь сейчас, мы потеряем всё.»",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      },
+      {
+        "n": 42,
+        "ru": "Но я не боюсь: у меня есть план и я знаю этот город.",
+        "tr": "No ya ne boyús': u menyá yest' plan i ya znáyu étot górod.",
+        "it": "Ma non ho paura: ho un piano e conosco questa città."
+      },
+      {
+        "n": 43,
+        "ru": "Я проверил карманы: там были ключи, телефон и немного денег.",
+        "tr": "Ya provéril karmány: tam býli klyuchí, telefón i nemnógo déneg.",
+        "it": "Ho controllato le tasche: c'erano le chiavi, il telefono e un po' di soldi."
+      },
+      {
+        "n": 44,
+        "ru": "«Потом я остановился на секунду и посмотрел на часы.»",
+        "tr": "Potóm ya ostanovílsya na sekúndu i posmotrél na chasý.",
+        "it": "Poi mi sono fermato un secondo e ho guardato l'orologio."
+      },
+      {
+        "n": 45,
+        "ru": "Время шло быстро, а мне нужно было принять решение.",
+        "tr": "Vrémya shlo býstro, a mne núzhno býlo prinyát' reshéniye.",
+        "it": "Il tempo passava in fretta e dovevo prendere una decisione."
+      },
+      {
+        "n": 46,
+        "ru": "Если я ошибусь сейчас, мы потеряем всё.",
+        "tr": "Yésli ya oshibús' seychás, my poteryáyem vsyo.",
+        "it": "Se sbaglio adesso, perdiamo tutto."
+      }
+    ],
+    "blocchi": [
+      {
+        "n": 1,
+        "ru": "Я позвоню тебе.",
+        "tr": "Ya pozvonyú tebé.",
+        "it": "Ti chiamo."
+      },
+      {
+        "n": 2,
+        "ru": "Где мы встретимся?",
+        "tr": "Gde my vstrétimsya?",
+        "it": "Dove ci vediamo?"
+      },
+      {
+        "n": 3,
+        "ru": "Всё хорошо.",
+        "tr": "Vsyó khoroshó.",
+        "it": "Tutto bene."
+      }
+    ],
+    "automatismi": [
+      {
+        "n": 1,
+        "ru": "Я буду ждать тебя.",
+        "tr": "Ya búdu zhdat' tebyá.",
+        "it": "Ti aspetterò."
+      },
+      {
+        "n": 2,
+        "ru": "Напиши мне.",
+        "tr": "Napishí mne.",
+        "it": "Scrivimi."
+      },
+      {
+        "n": 3,
+        "ru": "До встречи!",
+        "tr": "Do vstréchi!",
+        "it": "A presto!"
+      }
+    ]
+  }
+];
+let currentMod = MODULES[0], currentTab = "storia", blind = false, stopFlag = false, playingIdx = -1, russianVoice = null;
+function loadVoices() {
+  if (!("speechSynthesis" in window)) return;
+  const voices = window.speechSynthesis.getVoices() || [];
+  russianVoice = voices.find(v => (v.lang || "").toLowerCase().startsWith("ru")) || null;
+}
+if ("speechSynthesis" in window) { loadVoices(); window.speechSynthesis.onvoiceschanged = loadVoices; }
+const modulePicker = document.getElementById("modulePicker"), contentList = document.getElementById("contentList"),
+      modTitle = document.getElementById("modTitle"), modSubtitle = document.getElementById("modSubtitle"),
+      pdfLink = document.getElementById("pdfLink"), statusEl = document.getElementById("status"),
+      rateEl = document.getElementById("rate"), pauseEl = document.getElementById("pauseSec");
+function renderPicker() {
+  modulePicker.innerHTML = "";
+  MODULES.forEach(m => {
+    const b = document.createElement("button");
+    b.className = "mod-btn" + (m.id === currentMod.id ? " active" : "");
+    b.textContent = m.label;
+    b.onclick = () => { stopAll(); currentMod = m; render(); };
+    modulePicker.appendChild(b);
+  });
+}
+function getItems() { return currentMod[currentTab] || []; }
+function render() {
+  renderPicker();
+  modTitle.textContent = currentMod.title;
+  modSubtitle.textContent = currentMod.subtitle;
+  pdfLink.href = currentMod.pdf;
+  contentList.className = "line-list" + (blind ? " blind" : "");
+  contentList.innerHTML = "";
+  getItems().forEach((item, idx) => {
+    const div = document.createElement("div");
+    div.className = "line-item" + (idx === playingIdx ? " playing" : "");
+    div.innerHTML = `<div class="num">${item.n}</div><div><div class="ru">${item.ru}</div><div class="tr">${item.tr}</div><div class="it">${item.it}</div></div><div class="badge">▶ Ascolta</div>`;
+    div.onclick = () => playSingle(idx);
+    contentList.appendChild(div);
+  });
+}
+function stopAll() {
+  stopFlag = true; playingIdx = -1;
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  statusEl.textContent = "Fermato"; render();
+}
+function speakOne(text, rate) {
+  return new Promise(resolve => {
+    if (!("speechSynthesis" in window)) return resolve();
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "ru-RU";
+    if (russianVoice) u.voice = russianVoice;
+    u.rate = rate;
+    let doneFlag = false;
+    const finish = () => { if (!doneFlag) { doneFlag = true; resolve(); } };
+    u.onend = finish; u.onerror = finish;
+    window.speechSynthesis.speak(u);
+    setTimeout(finish, Math.max(2600, text.length * 115 / Math.max(0.6, rate)) + 1600);
+  });
+}
+async function playSingle(idx) {
+  stopAll(); stopFlag = false; playingIdx = idx; render();
+  const item = getItems()[idx];
+  statusEl.textContent = `Frase ${item.n}...`;
+  await speakOne(item.ru, parseFloat(rateEl.value || "1"));
+  if (!stopFlag) { playingIdx = -1; statusEl.textContent = "Pronto"; render(); }
+}
+async function playAll() {
+  stopAll(); stopFlag = false;
+  const items = getItems(), rate = parseFloat(rateEl.value || "1"), pauseMs = Math.max(0, parseInt(pauseEl.value || "0", 10)) * 1000;
+  for (let i = 0; i < items.length; i++) {
+    if (stopFlag) break;
+    playingIdx = i; render();
+    statusEl.textContent = `Ascolta tutto: ${i + 1} / ${items.length}`;
+    await speakOne(items[i].ru, rate);
+    if (stopFlag) break;
+    await new Promise(r => setTimeout(r, pauseMs > 0 && i < items.length - 1 ? pauseMs : 250));
+  }
+  if (!stopFlag) { playingIdx = -1; statusEl.textContent = "Completato"; render(); }
+}
+document.querySelectorAll(".seg-btn").forEach(btn => {
+  btn.onclick = () => { stopAll(); document.querySelectorAll(".seg-btn").forEach(b => b.classList.remove("active")); btn.classList.add("active"); currentTab = btn.dataset.tab; render(); };
+});
+document.getElementById("playAll").onclick = playAll;
+document.getElementById("stopBtn").onclick = stopAll;
+document.getElementById("toggleBlind").onclick = (e) => { blind = !blind; e.target.textContent = blind ? "🙈 Al buio: ON" : "👁 Al buio: OFF"; render(); };
+render();
+</script>
+</body>
+</html>
