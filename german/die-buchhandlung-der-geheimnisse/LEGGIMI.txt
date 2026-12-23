@@ -1,0 +1,7 @@
+DIE BUCHHANDLUNG DER GEHEIMNISSE · TEDESCO A1
+Apri index.html. 50 moduli in due fasi, più modulo 51, romanzo integrale. Utilizza un browser moderno. Non serve connessione né API dopo aver estratto l'intero pacchetto.
+Per integrare in Languages, copia la cartella die-buchhandlung-der-geheimnisse in languages/german/ senza sovrascrivere l'hub. Il corso non è pubblicato automaticamente.
+Ogni modulo: MP3 Storia (racconto con voci distinte), Blocchi, Palestra (6 scelte e 2 aperte), Missione. Il player mantiene il progresso locale e sincronizza per battuta, non per parola. Il romanzo M51 riusa le tracce Storia, segue le battute e consente seek globale.
+Motore Piper, modello de_DE MLS medium (236 speaker disponibili, usati 6 speaker ID 204,60,12,36,132,84). Dataset Multilingual LibriSpeech, CC BY 4.0: https://www.openslr.org/94/ ; model card: https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/mls/medium/MODEL_CARD
+Audio sintetico, nessuna distribuzione del modello. Verifica la pronuncia con interlocutori reali; la sintesi non costituisce revisione madrelingua.
+Metodo: ripetizione distribuita, recupero attivo, input comprensibile e produzione, Four Strands (Nation) e CEFR A1. I risultati non sono una certificazione ufficiale.
