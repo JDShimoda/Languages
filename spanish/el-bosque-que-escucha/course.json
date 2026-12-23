@@ -2,5 +2,11 @@
   "title": "El Bosque Que Escucha",
   "level": "A1",
   "modules": 50,
+  "bonus": {
+    "module": 51,
+    "kind": "novel",
+    "title": "El libro completo",
+    "path": "modulo-51/index.html"
+  },
   "description": "Un viaggio narrativo a Monteverde, Costa Rica, per un adulto italiano che inizia a parlare spagnolo. 50 moduli in due fasi. Lettura, audio, grammatica, ripetizioni, missioni orali e taccuino."
 }

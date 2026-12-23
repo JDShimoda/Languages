@@ -8,3 +8,6 @@ Piper model card: https://huggingface.co/rhasspy/piper-voices/blob/main/es/es_ES
 Dataset Spanish Sharvard: University of Edinburgh, Creative Commons Attribution 3.0 Unported (CC BY 3.0), https://datashare.ed.ac.uk/handle/10283/574
 Voce sintetica generata per queste lezioni; nessun file modello redistribuito.
 Le località della storia sono reali, i personaggi sono immaginari. Il corso orienta verso il livello A1 e non garantisce una certificazione.
+
+AGGIORNAMENTO 2.0
+Sovrascrivi i file del ZIP di aggiornamento nella cartella el-bosque-que-escucha esistente, mantenendo tutte le sottocartelle audio originali. I 50 moduli accolgono copertine specifiche e impaginazione dal master russo; le lezioni, gli audio e il progresso del player restano invariati. Nuove attività di percezione fonetica e di automatismi. Il modulo 51 è il romanzo completo senza traduzione né esercizi, con riproduzione continua degli MP3 Storia già inclusi. Il PDF 51 è A4 orizzontale, 26 doppie pagine (copertina + 25 coppie di pagine), indice dei 50 capitoli. Non è una lezione aggiuntiva.
