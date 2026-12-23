@@ -5,7 +5,7 @@ from html import escape, unescape
 from html.parser import HTMLParser
 from urllib.parse import quote, unquote, urlsplit
 import argparse, json, re, shutil, tarfile, os, hashlib
-VERSION='2.3'
+VERSION='2.5'
 LANGS={
  'russian':('Russo','RU','Русский','Pietroburgo','#314d58','#9e5d47','#e5b975'),
  'greek':('Greco','EL','Ελληνικά','Atene','#1d4b68','#4391a3','#e5c78b'),
@@ -260,21 +260,36 @@ def native_titles(text,page,course,k):
   result=re.sub(r'<h1\b[^>]*>[^<]+</h1>',lambda m:f'<h1 class="lh-native-title" lang="{code}">{escape(native)}</h1><p class="lh-italian-title" lang="it">{escape(italian)}</p>',text,count=1,flags=re.I)
  return result
 
+def protect_audio_attacks(text):
+ # Patch only the established synchronized course player, leaving unrelated author HTML untouched.
+ # Male Piper voice can begin a few milliseconds BEFORE the cue in encoded MP3. Safari may
+ # also lose part of the onset after a repeated pause/seek. Use contiguous playback for adjacent
+ # phrases and a short pre-roll bounded to the silence between them for explicit jumps/loops.
+ old_begin="function beginLine(){clearWait();let k=queue[pos];mark(k);let x=items()[k];A.currentTime=x.cue[0];status('Giro '+round+' · frase '+(k+1)+(twice?' · ascolto '+(reps+1):''));go()}"
+ new_begin="""/* Languages 2.4: protect first syllables during exact jumps. */
+function beginLine(){clearWait();let k=queue[pos];mark(k);let x=items()[k],prev=items()[k-1];const start=Math.max(0,prev?prev.cue[1]+.025:0,x.cue[0]-.30);if(Math.abs(A.currentTime-start)>.015||A.seeking)A.currentTime=start;status('Giro '+round+' · frase '+(k+1)+(twice?' · ascolto '+(reps+1):''));go()}
+function advanceContinuous(){pos++;reps=0;let k=queue[pos];mark(k);status('Giro '+round+' · frase '+(k+1))}"""
+ old_tick="if(playing&&!pending){if((mode==='queue'||mode==='single')&&queue.length){const x=items()[queue[pos]];const next=items()[queue[pos]+1];const end=next?Math.min(next.cue[0]-.08,x.cue[1]+.25):x.cue[1]+.15;if(A.currentTime>=end)endLine()}else if(mode==='free')sync(A.currentTime)}"
+ new_tick="""if(playing&&!pending&&!A.seeking){if((mode==='queue'||mode==='single')&&queue.length){const k=queue[pos],x=items()[k],next=items()[k+1];const contiguous=mode==='queue'&&!shadow&&!twice&&pos+1<queue.length&&queue[pos+1]===k+1&&next;if(contiguous){while(pos+1<queue.length&&queue[pos+1]===queue[pos]+1&&A.currentTime>=items()[queue[pos+1]].cue[0])advanceContinuous()}else{const end=next?Math.min(next.cue[0]-.08,x.cue[1]+.25):x.cue[1]+.15;if(A.currentTime>=end)endLine()}}else if(mode==='free')sync(A.currentTime)}"""
+ if old_begin in text and old_tick in text:
+  return text.replace(old_begin,new_begin,1).replace(old_tick,new_tick,1)
+ return text
+
 def add_navigation(out,course,k):
  index=course/'index.html'
  for page in sorted(course.rglob('*.html'))+sorted(course.rglob('*.htm')):
   text,doc=read_html(page)
   if 'data-languages-shell=' in text:continue
-  text=native_titles(text,page,course,k)
+  text=protect_audio_attacks(native_titles(text,page,course,k))
   pdfs=pdf_candidates(page,course,doc,text,page==index)
   opts=[{'href':relurl(page,p),'label':p.stem.replace('_',' ')} for p in pdfs]
-  cfg={'home':relurl(page,out/'index.html'),'lang':relurl(page,out/k/'index.html'),'langLabel':langinfo(k)[0],'course':relurl(page,index),'isCourse':page==index,'pdfs':opts,'reader':relurl(page,out/'_hub/reader.html')+'?v=2.3','sw':relurl(page,out/'sw.js'),'pdfOnly':'data-lh-pdf-only="true"' in text}
+  cfg={'home':relurl(page,out/'index.html'),'lang':relurl(page,out/k/'index.html'),'langLabel':langinfo(k)[0],'course':relurl(page,index),'isCourse':page==index,'pdfs':opts,'reader':relurl(page,out/'_hub/reader.html')+'?v=2.5','sw':relurl(page,out/'sw.js'),'pdfOnly':'data-lh-pdf-only="true"' in text}
   # Inline the small responsive shell in generated module pages: one coherent HTML version.
   css=(out/'_hub'/'shell.css').read_text();js=(out/'_hub'/'shell.js').read_text()
   # Remove conflicting author favicons while retaining all unrelated head metadata.
   text=re.sub(r'<link\b[^>]*\brel=["\'](?:shortcut icon|icon|apple-touch-icon|manifest)["\'][^>]*>', '',text,flags=re.I)
-  assets=f'<style data-languages-css="2.3">{css}</style><meta name="theme-color" content="#203940"><link rel="manifest" href="{relurl(page,out/"manifest.webmanifest")}?v=2.3"><link rel="icon" type="image/png" sizes="192x192" href="{relurl(page,out/"_hub/icon-192.png")}?v=2.3"><link rel="apple-touch-icon" href="{relurl(page,out/"_hub/icon-180.png")}?v=2.3">'
-  script=f'<script data-languages-shell="2.3" data-config="{escape(json.dumps(cfg,ensure_ascii=False),quote=True)}">{js}</script>'
+  assets=f'<style data-languages-css="2.5">{css}</style><meta name="theme-color" content="#203940"><link rel="manifest" href="{relurl(page,out/"manifest.webmanifest")}?v=2.5"><link rel="icon" type="image/png" sizes="192x192" href="{relurl(page,out/"_hub/icon-192.png")}?v=2.5"><link rel="apple-touch-icon" href="{relurl(page,out/"_hub/icon-180.png")}?v=2.5">'
+  script=f'<script data-languages-shell="2.5" data-config="{escape(json.dumps(cfg,ensure_ascii=False),quote=True)}">{js}</script>'
   if re.search(r'</head\s*>',text,re.I):text=re.sub(r'</head\s*>',lambda m:assets+m.group(0),text,count=1,flags=re.I)
   else:text=assets+text
   if re.search(r'</body\s*>',text,re.I):text=re.sub(r'</body\s*>',lambda m:script+m.group(0),text,count=1,flags=re.I)
@@ -293,6 +308,6 @@ def build(root,out):
   d=out/k;d.mkdir(exist_ok=True);(d/'index.html').write_text(render_language(out,k,cs,covers[k]),encoding='utf-8')
  (out/'index.html').write_text(render_home(out,groups,covers),encoding='utf-8')
  print(f'Languages {VERSION}: {len(groups)} lingue, {sum(map(len,groups.values()))} corsi')
-BUNDLE_SHA='8d939904052f8ff1cc4c7f302663bd8da122503a6d73f1abd60c098579bad8fe'
+BUNDLE_SHA='4b2006e97cbf1c134d06d321f329cd7232e9ef754ffcf3b57fef7c595ef48405'
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--source',default='.');p.add_argument('--output',default='_site');args=p.parse_args();build(Path(args.source).resolve(),Path(args.output).resolve())
