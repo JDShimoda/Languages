@@ -2,5 +2,10 @@
   "title": "La partitura dell’inverno",
   "level": "A1",
   "modules": 50,
-  "description": "Un mistero musicale nella Russia del XIX secolo. Due fasi, romanzo da ascoltare, lettura, esercizi e missioni orali."
+  "description": "Un mistero musicale nella Russia del XIX secolo. Due fasi, romanzo da ascoltare, lettura, esercizi e missioni orali.",
+  "novel": {
+    "module": 51,
+    "title": "Il Romanzo Completo",
+    "path": "modulo-51/index.html"
+  }
 }
