@@ -5,7 +5,7 @@ from html import escape, unescape
 from html.parser import HTMLParser
 from urllib.parse import quote, unquote, urlsplit
 import argparse, json, re, shutil, tarfile, os, hashlib
-VERSION='2.0'
+VERSION='2.2'
 LANGS={
  'russian':('Russo','RU','Русский','Pietroburgo','#314d58','#9e5d47','#e5b975'),
  'greek':('Greco','EL','Ελληνικά','Atene','#1d4b68','#4391a3','#e5c78b'),
@@ -159,8 +159,21 @@ def render_language(out,k,cs,cover):
  return head(page,out,f'{name} · Languages')+f'<main class="hub-main"><a class="hub-breadcrumb" href="../index.html">← Tutta la biblioteca</a><header class="lang-hero"><img src="{relurl(page,cover)}" alt="{escape(place)}"><div><div class="hub-brand">{escape(native)} · {escape(code)}</div><h1>{escape(name)}</h1><p>{len(cs)} {"corso disponibile" if len(cs)==1 else "corsi disponibili"}</p></div></header><div class="hub-controls"><label>Cerca<input type="search" id="search" placeholder="Titolo, livello, argomento"></label><label>Livello o focus<select id="level"><option value="">Tutti</option>{opt}</select></label></div>{"".join(chunks)}{empty}<p id="none" class="hub-empty" hidden>Nessun risultato.</p></main>'+install(page,out)+'''<script>const q=document.querySelector('#search'),l=document.querySelector('#level');function filter(){let any=false;for(const s of document.querySelectorAll('.level-section')){for(const a of s.querySelectorAll('.course-card'))a.hidden=!a.dataset.q.includes(q.value.trim().toLowerCase());s.hidden=(l.value&&l.value!==s.dataset.level)||!s.querySelector('.course-card:not([hidden])');if(!s.hidden)any=true}document.querySelector('#none').hidden=any||!document.querySelector('.level-section')}q.oninput=filter;l.onchange=filter;</script></body></html>'''
 def title_from_filename(p):
  return re.sub(r'[_-]+',' ',p.stem).strip()
+def module_meta(d):
+ try:
+  m=json.loads((d/'module.json').read_text(encoding='utf-8-sig'))
+  if isinstance(m,dict):return m
+ except (OSError,ValueError):pass
+ return parse_metadata(d)
+def module_names(d):
+ m=module_meta(d)
+ return textval(m,'title_native',textval(m,'native_title')),textval(m,'title_it',textval(m,'title_italian',textval(m,'title')))
+def visual_label(page,label):
+ native,italian=module_names(page.parent)
+ if native and italian:return f'<strong class="lh-native-title">{escape(native)}</strong><small class="lh-italian-title" style="display:block">{escape(italian)}</small>'
+ return escape(label)
 def module_label(d):
- m=parse_metadata(d);fallback=d.name.replace('-', ' ').replace('_',' ').title()
+ m=module_meta(d);fallback=d.name.replace('-', ' ').replace('_',' ').title()
  pdf=next(iter(sorted(d.glob('*.pdf'))),None)
  return textval(m,'title',title_from_filename(pdf) if pdf else fallback)
 def pdf_page(page,title,pdfs,audios):
@@ -174,7 +187,7 @@ def module_entry(course, d):
  if page.exists():
   _,doc=read_html(page)
   # Use original title if explicit metadata exists, otherwise obtain module number and avoid generic repeated title.
-  m=parse_metadata(d);label=textval(m,'title',d.name.replace('-',' ').replace('_',' ').title())
+  m=module_meta(d);label=textval(m,'title',d.name.replace('-',' ').replace('_',' ').title())
  else:
   pdfs=list(sorted(d.glob('*.pdf')))
   audios=sorted(p for p in d.rglob('*') if p.is_file() and p.suffix.lower() in {'.mp3','.m4a','.ogg','.wav','.opus','.aac'})
@@ -196,7 +209,7 @@ def ensure_modules(out,course,c):
    page=d/'index.html';label=title_from_filename(p);page.write_text(pdf_page(page,label,[p],[]),encoding='utf-8');entries.append((page,label))
  if not index.exists():
   if not entries:return
-  items=''.join(f'<a href="{relurl(index,p)}" style="display:block;padding:18px;border-bottom:1px solid #d5c9b9;color:inherit;text-decoration:none;text-transform:capitalize"> {escape(label)} →</a>' for p,label in entries)
+  items=''.join(f'<a href="{relurl(index,p)}" style="display:block;padding:18px;border-bottom:1px solid #d5c9b9;color:inherit;text-decoration:none;text-transform:capitalize"> {visual_label(p,label)} →</a>' for p,label in entries)
   index.write_text(f'<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(c["title"])}</title><style>body{{background:#f6f1e7;color:#203940;font:16px system-ui;margin:0}}main{{max-width:800px;margin:auto;padding:24px}}h1{{font:38px Georgia,serif;text-transform:capitalize}}@media(prefers-color-scheme:dark){{body{{background:#182c30;color:#f8ebd9}}}}</style></head><body><main><h1>{escape(c["title"])}</h1><p>{len(entries)} moduli disponibili</p>{items}</main></body></html>',encoding='utf-8')
   return
  # New numbered modules may arrive later; keep curated existing navigation and append only missing entries.
@@ -206,7 +219,7 @@ def ensure_modules(out,course,c):
   if not u.scheme and not u.netloc: existing.add((index.parent/unquote(u.path)).resolve())
  missing=[(p,label) for p,label in entries if p.resolve() not in existing and p.parent.resolve() not in existing]
  if missing:
-  items=''.join(f'<li><a href="{relurl(index,p)}">{escape(label)}</a></li>' for p,label in missing)
+  items=''.join(f'<li><a href="{relurl(index,p)}">{visual_label(p,label)}</a></li>' for p,label in missing)
   section=f'<section style="max-width:900px;margin:12px auto;padding:16px 20px"><h2>Nuovi Moduli</h2><ul>{items}</ul></section>'
   index.write_text(re.sub(r'</body\s*>',lambda m:section+m.group(0),text,count=1,flags=re.I) if re.search(r'</body\s*>',text,re.I) else text+section,encoding='utf-8')
 def pdf_candidates(page,course,doc,text,is_course):
@@ -224,16 +237,44 @@ def pdf_candidates(page,course,doc,text,is_course):
  if not local and player:
   for p in sorted(course.rglob('*.pdf')):add(p)
  return local
+def native_titles(text,page,course,k):
+ codes={'russian':'ru','greek':'el','arabic':'ar','portuguese':'pt','spanish':'es','german':'de','french':'fr','chinese':'zh','english':'en'}
+ code=codes.get(k,''); native,italian=module_names(page.parent)
+ # The established course template has <h2>Italian</h2> followed by <p lang=...>Native</p>.
+ def swap(m):
+  it,lang,nat=m.groups()
+  if lang.lower().split('-')[0]!=code or not nat.strip() or not it.strip():return m.group(0)
+  return f'<h2 lang="{lang}" class="lh-native-title">{nat}</h2><p class="lh-italian-title" lang="it">{it}</p>'
+ if page==course/'index.html':
+  return re.sub(r'<h2\b[^>]*>([^<]+)</h2>\s*<p\b[^>]*\blang=["\']([^"\']+)["\'][^>]*>([^<]+)</p>',swap,text,flags=re.I)
+ # Module header with native/Italian pair, explicit metadata preferred. For unrelated templates leave markup intact.
+ pat=r'(<div class="mast">.*?)(<h1[^>]*>)([^<]+)(</h1>)\s*<p class="sub">([^<]+)</p>'
+ def mast(m):
+  pref,h,t,end,sub=m.groups();parts=sub.split(' · ',1)
+  if native and italian:nat,it=escape(native),escape(italian)
+  elif len(parts)==2:nat,it=parts
+  else:return m.group(0)
+  return f'{pref}<h1 class="lh-native-title" lang="{code}">{nat}</h1><p class="sub lh-italian-title" lang="it">{it}</p><p class="lh-course-label">{t}</p>'
+ result=re.sub(pat,mast,text,count=1,flags=re.S|re.I)
+ if result==text and native and italian:
+  result=re.sub(r'<h1\b[^>]*>[^<]+</h1>',lambda m:f'<h1 class="lh-native-title" lang="{code}">{escape(native)}</h1><p class="lh-italian-title" lang="it">{escape(italian)}</p>',text,count=1,flags=re.I)
+ return result
+
 def add_navigation(out,course,k):
  index=course/'index.html'
  for page in sorted(course.rglob('*.html'))+sorted(course.rglob('*.htm')):
   text,doc=read_html(page)
   if 'data-languages-shell=' in text:continue
+  text=native_titles(text,page,course,k)
   pdfs=pdf_candidates(page,course,doc,text,page==index)
   opts=[{'href':relurl(page,p),'label':p.stem.replace('_',' ')} for p in pdfs]
-  cfg={'home':relurl(page,out/'index.html'),'lang':relurl(page,out/k/'index.html'),'langLabel':langinfo(k)[0],'course':relurl(page,index),'isCourse':page==index,'pdfs':opts,'reader':relurl(page,out/'_hub/reader.html'),'sw':relurl(page,out/'sw.js'),'pdfOnly':'data-lh-pdf-only="true"' in text}
-  assets=f'<link rel="stylesheet" href="{relurl(page,out/"_hub/shell.css")}"><meta name="theme-color" content="#203940"><link rel="manifest" href="{relurl(page,out/"manifest.webmanifest")}"><link rel="icon" href="{relurl(page,out/"_hub/icon-192.png")}"><link rel="apple-touch-icon" href="{relurl(page,out/"_hub/icon-180.png")}">'
-  script=f'<script data-languages-shell="2" data-config="{escape(json.dumps(cfg,ensure_ascii=False),quote=True)}" src="{relurl(page,out/"_hub/shell.js")}"></script>'
+  cfg={'home':relurl(page,out/'index.html'),'lang':relurl(page,out/k/'index.html'),'langLabel':langinfo(k)[0],'course':relurl(page,index),'isCourse':page==index,'pdfs':opts,'reader':relurl(page,out/'_hub/reader.html')+'?v=2.2','sw':relurl(page,out/'sw.js'),'pdfOnly':'data-lh-pdf-only="true"' in text}
+  # Inline the small responsive shell in generated module pages: one coherent HTML version.
+  css=(out/'_hub'/'shell.css').read_text();js=(out/'_hub'/'shell.js').read_text()
+  # Remove conflicting author favicons while retaining all unrelated head metadata.
+  text=re.sub(r'<link\b[^>]*\brel=["\'](?:shortcut icon|icon|apple-touch-icon|manifest)["\'][^>]*>', '',text,flags=re.I)
+  assets=f'<style data-languages-css="2.2">{css}</style><meta name="theme-color" content="#203940"><link rel="manifest" href="{relurl(page,out/"manifest.webmanifest")}?v=2.2"><link rel="icon" type="image/png" sizes="192x192" href="{relurl(page,out/"_hub/icon-192.png")}?v=2.2"><link rel="apple-touch-icon" href="{relurl(page,out/"_hub/icon-180.png")}?v=2.2">'
+  script=f'<script data-languages-shell="2.2" data-config="{escape(json.dumps(cfg,ensure_ascii=False),quote=True)}">{js}</script>'
   if re.search(r'</head\s*>',text,re.I):text=re.sub(r'</head\s*>',lambda m:assets+m.group(0),text,count=1,flags=re.I)
   else:text=assets+text
   if re.search(r'</body\s*>',text,re.I):text=re.sub(r'</body\s*>',lambda m:script+m.group(0),text,count=1,flags=re.I)
@@ -252,6 +293,6 @@ def build(root,out):
   d=out/k;d.mkdir(exist_ok=True);(d/'index.html').write_text(render_language(out,k,cs,covers[k]),encoding='utf-8')
  (out/'index.html').write_text(render_home(out,groups,covers),encoding='utf-8')
  print(f'Languages {VERSION}: {len(groups)} lingue, {sum(map(len,groups.values()))} corsi')
-BUNDLE_SHA='5fcde48556709fa81bd3239dd668a20d8ce44c92b6aef577f38436f609bf80da'
+BUNDLE_SHA='566da4f71349340af0ded718016fcc1735bba5efdc94525911c4d9539bf3afcf'
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--source',default='.');p.add_argument('--output',default='_site');args=p.parse_args();build(Path(args.source).resolve(),Path(args.output).resolve())
