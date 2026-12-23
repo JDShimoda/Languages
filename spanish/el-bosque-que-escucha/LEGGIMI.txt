@@ -1,13 +1,15 @@
-EL BOSQUE QUE ESCUCHA · Español A1
-Apri index.html, seleziona il modulo e avvia Storia / Blocchi / Palestra / Missione.
-Usa un browser moderno. Non sono necessarie API o connessione per ascoltare dopo aver scaricato il pacchetto completo.
-Per installazione sul proprio GitHub Pages già esistente, copia il contenuto della cartella del corso sotto languages/spanish/el-bosque-que-escucha/ e aggiungi il corso all'indice di lingua senza sostituire l'hub esistente. Corso e PDF sono statici; nessun upload pubblico viene eseguito automaticamente.
-Le selezioni riproducono soltanto le battute selezionate; Loop ripete la selezione secondo il numero scelto, Shadowing aggiunge una pausa. I progressi sono locali nel browser, non sincronizzati fra dispositivi.
-Audio: Piper Sharvard es_ES medium, due voci sintetiche, 22.05 kHz. Non sono voci costaricane.
-Piper model card: https://huggingface.co/rhasspy/piper-voices/blob/main/es/es_ES/sharvard/medium/MODEL_CARD
-Dataset Spanish Sharvard: University of Edinburgh, Creative Commons Attribution 3.0 Unported (CC BY 3.0), https://datashare.ed.ac.uk/handle/10283/574
-Voce sintetica generata per queste lezioni; nessun file modello redistribuito.
-Le località della storia sono reali, i personaggi sono immaginari. Il corso orienta verso il livello A1 e non garantisce una certificazione.
+EL BOSQUE QUE ESCUCHA – VERSIONE 4.0 COMPLETA
 
-AGGIORNAMENTO 2.0
-Sovrascrivi i file del ZIP di aggiornamento nella cartella el-bosque-que-escucha esistente, mantenendo tutte le sottocartelle audio originali. I 50 moduli accolgono copertine specifiche e impaginazione dal master russo; le lezioni, gli audio e il progresso del player restano invariati. Nuove attività di percezione fonetica e di automatismi. Il modulo 51 è il romanzo completo senza traduzione né esercizi, con riproduzione continua degli MP3 Storia già inclusi. Il PDF 51 è A4 orizzontale, 26 doppie pagine (copertina + 25 coppie di pagine), indice dei 50 capitoli. Non è una lezione aggiuntiva.
+Archivio autonomo: contiene tutti i moduli 01–50 con PDF, copertina, player e 4 MP3 ciascuno, più Modulo 51 romanzo originale e audiolibro (riuso dei 50 audio esistenti). Sono presenti i due PDF cumulativi.
+
+1. Estrai lo ZIP.
+2. Copia la cartella el-bosque-que-escucha dentro spanish del repository Languages. Se è già presente, conferma la sostituzione di tutti gli omonimi. Non è necessario copiare separatamente gli audio. Non eliminare nessun altro corso.
+3. GitHub Desktop: Commit to main, Push origin. Aspetta pubblicazione Actions.
+
+Versione 4.0: 50 schede grammaticali operative (p. 7 di ciascun modulo) prima degli esercizi, con sei persone, desinenze evidenziate, verbi irregolari, 80 lemmi e regole specifiche per le 200 trasformazioni. Nel player trovi anche «Grammatica del Modulo». Le 200 tracce e il codice del player rimangono identici. Le eventuali annotazioni già salvate nei PDF 3.0 sono legate ai PDF precedenti: non vengono eliminate; usa la copia precedente per conservarle.
+
+Versione 3.0: la storia dei singoli moduli inizia direttamente con lo spagnolo a fronte dell’italiano (pagina 5), senza la pagina duplicata in sola lingua originale. Il modulo 51 conserva il romanzo integrale soltanto in spagnolo. Le copertine mantengono le 50 illustrazioni originali, con sfondo forestale integrato e la stessa gerarchia del master russo. Titoli con iniziali maiuscole; progressi e 200 MP3 originali invariati, player non modificato.
+
+Audio: Piper Sharvard es_ES medium, due voci sintetiche, 22.05 kHz. Non sono voci costaricane. Model card: https://huggingface.co/rhasspy/piper-voices/blob/main/es/es_ES/sharvard/medium/MODEL_CARD
+Dataset Spanish Sharvard: University of Edinburgh, Creative Commons Attribution 3.0 Unported (CC BY 3.0), https://datashare.ed.ac.uk/handle/10283/574
+Personaggi immaginari in luoghi reali; corso personale, non certificazione CEFR.
