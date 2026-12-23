@@ -5,7 +5,7 @@ from html import escape, unescape
 from html.parser import HTMLParser
 from urllib.parse import quote, unquote, urlsplit
 import argparse, json, re, shutil, tarfile, os, hashlib
-VERSION='2.5'
+VERSION='2.6'
 LANGS={
  'russian':('Russo','RU','Русский','Pietroburgo','#314d58','#9e5d47','#e5b975'),
  'greek':('Greco','EL','Ελληνικά','Atene','#1d4b68','#4391a3','#e5c78b'),
@@ -119,12 +119,12 @@ def save_cover(out,k):
  shape=SHAPES.get(k,'<path d="M158 174Q210 139 262 179Q314 139 366 174V220Q314 193 262 234Q210 193 158 220Z"/>')
  svg=f'''<svg xmlns="http://www.w3.org/2000/svg" width="420" height="270" viewBox="0 0 420 270"><defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="{ink}"/><stop offset="1" stop-color="{mid}"/></linearGradient><radialGradient id="glow"><stop stop-color="{gold}" stop-opacity=".7"/><stop offset="1" stop-color="{gold}" stop-opacity="0"/></radialGradient></defs><rect width="420" height="270" fill="url(#sky)"/><circle cx="291" cy="114" r="116" fill="url(#glow)"/><circle cx="291" cy="113" r="56" fill="{gold}" opacity=".72"/><path d="M0 193Q104 163 156 185T420 169V270H0Z" fill="{ink}" opacity=".50"/><g fill="{gold}" opacity=".88" transform="translate(24 9)">{shape}</g><path fill="{ink}" opacity=".78" d="M0 225Q90 204 179 226T420 225V270H0Z"/><g stroke="{gold}" stroke-opacity=".35" fill="none"><path d="M0 236Q85 216 163 236T420 235"/><path d="M0 244Q85 224 163 244T420 243"/><rect x="9" y="9" width="402" height="252" rx="4"/></g><rect width="150" height="270" fill="{ink}" opacity=".28"/></svg>'''
  p=out/'_hub'/'covers'/f'{k}.svg';p.parent.mkdir(parents=True,exist_ok=True);p.write_text(svg);return p
-PWA_SCRIPT="""<script>if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register(SW).catch(()=>{});let pendingInstall;const b=document.getElementById('install-app');window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();pendingInstall=e;if(b)b.hidden=false});if(b)b.addEventListener('click',async()=>{if(pendingInstall){pendingInstall.prompt();await pendingInstall.userChoice;pendingInstall=null;b.hidden=true}});window.addEventListener('appinstalled',()=>{if(b)b.hidden=true});</script>"""
+PWA_SCRIPT="""<script>if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register(SW,{updateViaCache:'none'}).catch(()=>{});let pendingInstall;const b=document.getElementById('install-app');window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();pendingInstall=e;if(b)b.hidden=false});if(b)b.addEventListener('click',async()=>{if(pendingInstall){pendingInstall.prompt();await pendingInstall.userChoice;pendingInstall=null;b.hidden=true}});window.addEventListener('appinstalled',()=>{if(b)b.hidden=true});</script>"""
 def head(page,out,title):
  u=lambda p:relurl(page,p)
  return f'<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#203940"><meta name="apple-mobile-web-app-capable" content="yes"><title>{escape(title)}</title><link rel="stylesheet" href="{u(out/"_hub/hub.css")}"><link rel="manifest" href="{u(out/"manifest.webmanifest")}"><link rel="icon" href="{u(out/"_hub/icon-192.png")}"><link rel="apple-touch-icon" href="{u(out/"_hub/icon-180.png")}"></head><body>'
 def install(page,out):
- return PWA_SCRIPT.replace('SW',json.dumps(relurl(page,out/'sw.js')))
+ return PWA_SCRIPT.replace('SW',json.dumps(relurl(page,out/'sw.js')+'?v=2.6'))
 def render_home(out,groups,covers):
  page=out/'index.html';n=sum(map(len,groups.values()))
  cards=[]
@@ -279,17 +279,23 @@ def add_navigation(out,course,k):
  index=course/'index.html'
  for page in sorted(course.rglob('*.html'))+sorted(course.rglob('*.htm')):
   text,doc=read_html(page)
-  if 'data-languages-shell=' in text:continue
-  text=protect_audio_attacks(native_titles(text,page,course,k))
+  already_patched='data-languages-shell=' in text
+  if already_patched:
+   # Upgrade the generated shell only; preserve author player, title, notes keys, scripts, content.
+   text=re.sub(r'<script\b[^>]*\bdata-languages-shell=["\'][^"\']+["\'][^>]*>.*?</script\s*>','',text,flags=re.I|re.S)
+   text=re.sub(r'<style\b[^>]*\bdata-languages-css=["\'][^"\']+["\'][^>]*>.*?</style\s*>','',text,flags=re.I|re.S)
+   text=text.replace('<meta name="theme-color" content="#203940">','')
+   doc=Document();doc.feed(text)
+  text=protect_audio_attacks(text if already_patched else native_titles(text,page,course,k))
   pdfs=pdf_candidates(page,course,doc,text,page==index)
   opts=[{'href':relurl(page,p),'label':p.stem.replace('_',' ')} for p in pdfs]
-  cfg={'home':relurl(page,out/'index.html'),'lang':relurl(page,out/k/'index.html'),'langLabel':langinfo(k)[0],'course':relurl(page,index),'isCourse':page==index,'pdfs':opts,'reader':relurl(page,out/'_hub/reader.html')+'?v=2.5','sw':relurl(page,out/'sw.js'),'pdfOnly':'data-lh-pdf-only="true"' in text}
+  cfg={'home':relurl(page,out/'index.html'),'lang':relurl(page,out/k/'index.html'),'langLabel':langinfo(k)[0],'course':relurl(page,index),'isCourse':page==index,'pdfs':opts,'reader':relurl(page,out/'_hub/reader.html')+'?v=2.6','sw':relurl(page,out/'sw.js')+'?v=2.6','pdfOnly':'data-lh-pdf-only="true"' in text}
   # Inline the small responsive shell in generated module pages: one coherent HTML version.
   css=(out/'_hub'/'shell.css').read_text();js=(out/'_hub'/'shell.js').read_text()
   # Remove conflicting author favicons while retaining all unrelated head metadata.
   text=re.sub(r'<link\b[^>]*\brel=["\'](?:shortcut icon|icon|apple-touch-icon|manifest)["\'][^>]*>', '',text,flags=re.I)
-  assets=f'<style data-languages-css="2.5">{css}</style><meta name="theme-color" content="#203940"><link rel="manifest" href="{relurl(page,out/"manifest.webmanifest")}?v=2.5"><link rel="icon" type="image/png" sizes="192x192" href="{relurl(page,out/"_hub/icon-192.png")}?v=2.5"><link rel="apple-touch-icon" href="{relurl(page,out/"_hub/icon-180.png")}?v=2.5">'
-  script=f'<script data-languages-shell="2.5" data-config="{escape(json.dumps(cfg,ensure_ascii=False),quote=True)}">{js}</script>'
+  assets=f'<style data-languages-css="2.6">{css}</style><meta name="theme-color" content="#203940"><link rel="manifest" href="{relurl(page,out/"manifest.webmanifest")}?v=2.6"><link rel="icon" type="image/png" sizes="192x192" href="{relurl(page,out/"_hub/icon-192.png")}?v=2.6"><link rel="apple-touch-icon" href="{relurl(page,out/"_hub/icon-180.png")}?v=2.6">'
+  script=f'<script data-languages-shell="2.6" data-config="{escape(json.dumps(cfg,ensure_ascii=False),quote=True)}">{js}</script>'
   if re.search(r'</head\s*>',text,re.I):text=re.sub(r'</head\s*>',lambda m:assets+m.group(0),text,count=1,flags=re.I)
   else:text=assets+text
   if re.search(r'</body\s*>',text,re.I):text=re.sub(r'</body\s*>',lambda m:script+m.group(0),text,count=1,flags=re.I)
@@ -308,6 +314,6 @@ def build(root,out):
   d=out/k;d.mkdir(exist_ok=True);(d/'index.html').write_text(render_language(out,k,cs,covers[k]),encoding='utf-8')
  (out/'index.html').write_text(render_home(out,groups,covers),encoding='utf-8')
  print(f'Languages {VERSION}: {len(groups)} lingue, {sum(map(len,groups.values()))} corsi')
-BUNDLE_SHA='4b2006e97cbf1c134d06d321f329cd7232e9ef754ffcf3b57fef7c595ef48405'
+BUNDLE_SHA='d9b4ec1b02447ee0fd04dd45fbf7f36cd8b008e434afe69d0ad85a07f91ef98d'
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--source',default='.');p.add_argument('--output',default='_site');args=p.parse_args();build(Path(args.source).resolve(),Path(args.output).resolve())
