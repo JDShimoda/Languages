@@ -1,0 +1,10 @@
+EL BOSQUE QUE ESCUCHA · Español A1
+Apri index.html, seleziona il modulo e avvia Storia / Blocchi / Palestra / Missione.
+Usa un browser moderno. Non sono necessarie API o connessione per ascoltare dopo aver scaricato il pacchetto completo.
+Per installazione sul proprio GitHub Pages già esistente, copia il contenuto della cartella del corso sotto languages/spanish/el-bosque-que-escucha/ e aggiungi il corso all'indice di lingua senza sostituire l'hub esistente. Corso e PDF sono statici; nessun upload pubblico viene eseguito automaticamente.
+Le selezioni riproducono soltanto le battute selezionate; Loop ripete la selezione secondo il numero scelto, Shadowing aggiunge una pausa. I progressi sono locali nel browser, non sincronizzati fra dispositivi.
+Audio: Piper Sharvard es_ES medium, due voci sintetiche, 22.05 kHz. Non sono voci costaricane.
+Piper model card: https://huggingface.co/rhasspy/piper-voices/blob/main/es/es_ES/sharvard/medium/MODEL_CARD
+Dataset Spanish Sharvard: University of Edinburgh, Creative Commons Attribution 3.0 Unported (CC BY 3.0), https://datashare.ed.ac.uk/handle/10283/574
+Voce sintetica generata per queste lezioni; nessun file modello redistribuito.
+Le località della storia sono reali, i personaggi sono immaginari. Il corso orienta verso il livello A1 e non garantisce una certificazione.
