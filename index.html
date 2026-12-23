@@ -1,140 +1,15 @@
-<!DOCTYPE html>
-<html lang="it">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Languages · Hub Corsi</title>
-<style>
-  :root {
-    --bg: #f5f5f7;
-    --card: #ffffff;
-    --text: #1d1d1f;
-    --muted: #6e6e73;
-    --accent: #b84a27;
-    --border: #e5e5ea;
-    --radius: 18px;
-    --shadow: 0 6px 24px rgba(0,0,0,0.05);
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.5;
-    -webkit-font-smoothing: antialiased;
-  }
-  .container {
-    max-width: 980px;
-    margin: 0 auto;
-    padding: 36px 16px 80px;
-  }
-  header {
-    margin-bottom: 28px;
-  }
-  h1 {
-    margin: 0;
-    font-size: 2rem;
-    letter-spacing: -0.025em;
-  }
-  .subtitle {
-    margin: 6px 0 0;
-    color: var(--muted);
-    font-size: 1rem;
-  }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 16px;
-  }
-  .card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 22px;
-    box-shadow: var(--shadow);
-    text-decoration: none;
-    color: inherit;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    transition: transform 0.15s ease, border-color 0.15s ease;
-  }
-  .card:hover {
-    transform: translateY(-2px);
-    border-color: var(--accent);
-  }
-  .card.disabled {
-    opacity: 0.6;
-    cursor: default;
-  }
-  .card.disabled:hover {
-    transform: none;
-    border-color: var(--border);
-  }
-  .badge {
-    display: inline-block;
-    width: fit-content;
-    font-size: 0.75rem;
-    font-weight: 700;
-    padding: 4px 10px;
-    border-radius: 999px;
-    background: #fdf2ee;
-    color: var(--accent);
-  }
-  .badge.muted {
-    background: #f0f0f5;
-    color: var(--muted);
-  }
-  .card h2 {
-    margin: 0;
-    font-size: 1.25rem;
-  }
-  .card p {
-    margin: 0;
-    color: var(--muted);
-    font-size: 0.92rem;
-    flex: 1;
-  }
-  .meta {
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--accent);
-  }
-  .card.disabled .meta {
-    color: var(--muted);
-  }
-</style>
-</head>
-<body>
-<div class="container">
-  <header>
-    <h1>Languages</h1>
-    <p class="subtitle">Il tuo hub personale per i corsi di lingua: scegli la lingua e apri i moduli con PDF e audio collegati.</p>
-  </header>
-
-  <div class="grid">
-    <a class="card" href="russian/a1-taina-karavana/index.html">
-      <span class="badge">Attivo · A1 → A2</span>
-      <h2>Russo · Тайна каравана</h2>
-      <p>Corso narrativo ambientato sulla Via della Seta. Moduli 1–3 pronti con PDF, traslitterazione, modalità al buio e player audio.</p>
-      <span class="meta">Apri corso →</span>
-    </a>
-
-    <div class="card disabled">
-      <span class="badge muted">Spazio pronto · A2 → B1</span>
-      <h2>Greco Moderno</h2>
-      <p>Cartella <code>greek/a2-akropolis/</code> già predisposta. Quando vuoi, puoi copiare qui il tuo modulo e il player di greco.</p>
-      <span class="meta">Da collegare</span>
-    </div>
-
-    <div class="card disabled">
-      <span class="badge muted">Spazio pronto</span>
-      <h2>Arabo Egiziano</h2>
-      <p>Cartella <code>arabic/</code> già predisposta per i futuri moduli e tracce audio.</p>
-      <span class="meta">Da collegare</span>
-    </div>
-  </div>
-</div>
-</body>
-</html>
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Languages · Biblioteca</title><style>
+:root{color-scheme:light dark;--paper:#f4efe6;--ink:#263733;--muted:#665f56;--line:#d5c9b9;--panel:#fffaf1;--accent:#a1492e}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1120px;padding:48px 24px 80px;margin:auto}header{border-bottom:1px solid var(--line);padding-bottom:26px;margin-bottom:26px}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--accent)}
+h1{font:clamp(2.6rem,6vw,5rem)/1.05 Georgia,serif;letter-spacing:-.04em;margin:12px 0}
+p{margin:.5em 0;color:var(--muted)}.controls{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 32px}.controls label{flex:1;min-width:180px}
+input,select{width:100%;font:inherit;min-height:44px;background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:10px 12px;border-radius:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
+section{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:20px;align-self:start;min-width:0}section[hidden],a[hidden]{display:none}
+section header{display:flex;align-items:center;justify-content:space-between;margin:0 0 12px;padding:0 0 10px}.lang{font:24px/1.1 Georgia,serif;margin:0}.tag{font-weight:700;font-size:13px;letter-spacing:.08em;color:var(--accent)}
+a.course{display:block;color:inherit;text-decoration:none;padding:14px 0;border-bottom:1px solid var(--line)}a.course:last-child{border:0}a.course:hover .title,a.course:focus-visible .title{color:var(--accent);text-decoration:underline}
+.title{display:block;font-weight:650;font-size:18px}.details{font-size:13px;color:var(--accent);margin-top:5px}.desc{font-size:14px;color:var(--muted);margin:7px 0 0}.empty{font-size:14px;color:var(--muted)}footer{margin-top:30px;font-size:13px;color:var(--muted)}
+@media(prefers-color-scheme:dark){:root{--paper:#1e2725;--ink:#f2e9db;--muted:#c0b9ac;--line:#4e5650;--panel:#2a3531;--accent:#efad84}}
+</style><main><header><div class="eyebrow">Studio personale / Biblioteca</div><h1>Languages.</h1><p>0 corsi disponibili · Apri un corso, ascolta e studia dove vuoi.</p></header><div class="controls"><label>Cerca<input id="search" type="search" placeholder="Titolo o livello"></label><label>Lingua<select id="lang"><option value="">Tutte le lingue</option><option value="russian">Russo</option><option value="greek">Greco</option><option value="arabic">Arabo</option><option value="portuguese">Portoghese</option><option value="spanish">Spagnolo</option><option value="german">Tedesco</option><option value="french">Francese</option><option value="chinese">Cinese</option><option value="english">Inglese</option></select></label></div><div class="grid"><section data-lang="russian"><header><h2 class="lang">Russo</h2><span class="tag">RU · 0</span></header><p class="empty">Nessun corso per ora.</p></section><section data-lang="greek"><header><h2 class="lang">Greco</h2><span class="tag">EL · 0</span></header><p class="empty">Nessun corso per ora.</p></section><section data-lang="arabic"><header><h2 class="lang">Arabo</h2><span class="tag">AR · 0</span></header><p class="empty">Nessun corso per ora.</p></section><section data-lang="portuguese"><header><h2 class="lang">Portoghese</h2><span class="tag">PT · 0</span></header><p class="empty">Nessun corso per ora.</p></section><section data-lang="spanish"><header><h2 class="lang">Spagnolo</h2><span class="tag">ES · 0</span></header><p class="empty">Nessun corso per ora.</p></section><section data-lang="german"><header><h2 class="lang">Tedesco</h2><span class="tag">DE · 0</span></header><p class="empty">Nessun corso per ora.</p></section><section data-lang="french"><header><h2 class="lang">Francese</h2><span class="tag">FR · 0</span></header><p class="empty">Nessun corso per ora.</p></section><section data-lang="chinese"><header><h2 class="lang">Cinese</h2><span class="tag">ZH · 0</span></header><p class="empty">Nessun corso per ora.</p></section><section data-lang="english"><header><h2 class="lang">Inglese</h2><span class="tag">EN · 0</span></header><p class="empty">Nessun corso per ora.</p></section></div><p id="none" hidden>Nessun risultato.</p><footer>Catalogo aggiornato automaticamente a ogni nuova pubblicazione.</footer></main><script>const q=document.querySelector("#search"),l=document.querySelector("#lang"),sections=[...document.querySelectorAll("section[data-lang]")];function filter(){let any=false;for(const s of sections){const cards=[...s.querySelectorAll("a.course")],query=q.value.trim().toLowerCase();for(const a of cards)a.hidden=!!query&&!a.textContent.toLowerCase().includes(query);s.hidden=(l.value&&l.value!==s.dataset.lang)||(query&&!cards.some(a=>!a.hidden));if(!s.hidden)any=true;}document.querySelector("#none").hidden=any;}q.addEventListener("input",filter);l.addEventListener("change",filter);</script></html>
