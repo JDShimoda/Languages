@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="794" height="1123" viewBox="0 0 794 1123">
+<defs>
+<linearGradient id="sky" x1="0%" x2="0%" y1="0%" y2="100%"><stop stop-color="#111e36"/><stop offset=".48" stop-color="#354e65"/><stop offset=".83" stop-color="#c5a6a0"/><stop offset="1" stop-color="#dfc19f"/></linearGradient>
+<linearGradient id="river" x1="0%" x2="0%" y1="0%" y2="100%"><stop stop-color="#567681"/><stop offset="1" stop-color="#1b374b"/></linearGradient>
+<pattern id="orn" width="46" height="24" patternUnits="userSpaceOnUse"><path d="M0 12L12 3 23 12 34 3 46 12 34 21 23 12 12 21Z" fill="none" stroke="#dfb96f" stroke-width="1.5"/><circle cx="23" cy="12" r="2" fill="#dfb96f"/></pattern>
+<pattern id="win" width="38" height="48" patternUnits="userSpaceOnUse"><rect x="11" y="6" width="14" height="25" fill="#eac88a"/><path d="M18 7V31M11 18H25" stroke="#6b4b42" stroke-width="1.4"/><rect x="7" y="3" width="22" height="2" fill="#e8e0cb"/></pattern>
+</defs>
+<rect width="794" height="1123" fill="#243b54"/><rect width="794" height="1123" fill="url(#sky)"/>
+<g fill="#efe9e2" opacity=".8"><circle cx="70" cy="93" r="2"/><circle cx="210" cy="38" r="1.4"/><circle cx="611" cy="132" r="2"/><circle cx="700" cy="70" r="2.6"/><circle cx="740" cy="230" r="1.7"/><circle cx="92" cy="289" r="2"/><circle cx="52" cy="411" r="2"/><circle cx="428" cy="343" r="1.2"/><circle cx="580" cy="392" r="1.6"/><circle cx="274" cy="322" r="1.3"/><circle cx="660" cy="310" r="1.8"/></g>
+<!-- quiet rehearsal room, anonymous paper under an empty bench -->
+<rect x="0" y="350" width="794" height="773" fill="#435561"/>
+<path d="M0 350H794V720H0Z" fill="#637b80"/>
+<path d="M0 718H794V1123H0Z" fill="#897f72"/>
+<g stroke="#c4b498" opacity=".52" fill="none" stroke-width="2">
+<path d="M0 774H794M0 839H794M0 925H794M0 1030H794M112 718L0 925M232 718L155 1123M356 718L326 1123M489 718L536 1123M628 718L773 1123"/>
+</g>
+<rect x="482" y="388" width="205" height="302" rx="98" fill="#203849" stroke="#dac8a6" stroke-width="9"/>
+<rect x="495" y="447" width="179" height="231" fill="#a8b7b2"/>
+<path d="M584 399V676M491 531H679" stroke="#425c6c" stroke-width="9"/>
+<path d="M502 604L534 568 574 596 613 559 670 599V676H502Z" fill="#718f95"/>
+<g stroke="#e9ddbd" opacity=".65" stroke-width="2"><path d="M498 488L579 409M511 523L578 438M591 502L646 449"/></g>
+<path d="M0 708H794" stroke="#e0cba0" stroke-width="6"/>
+<!-- plain wooden table -->
+<g transform="translate(96 625)">
+<path d="M0 21L307 21 355 65 34 65Z" fill="#af9071" stroke="#483f39" stroke-width="4"/>
+<path d="M34 65H355V86H34Z" fill="#66534c"/>
+<path d="M40 86H58V232H40ZM329 86H346V232H329Z" fill="#554448"/>
+<path d="M95 50L140 42" stroke="#d7a552" stroke-width="4"/>
+</g>
+<!-- foreground bench -->
+<g transform="translate(468 760)">
+<path d="M0 43L250 43 283 77H28Z" fill="#bd946d" stroke="#53483e" stroke-width="4"/>
+<path d="M28 77H283V94H28ZM38 94H52V208H38ZM258 94H271V208H258Z" fill="#5c4644"/>
+<path d="M52 160H258" stroke="#5c4644" stroke-width="11"/>
+</g>
+<g transform="translate(565 955) rotate(-13)">
+<rect width="89" height="52" rx="2" fill="#a6444a" stroke="#663640" stroke-width="3"/>
+<path d="M14 15H70M15 24H55M14 34H68" stroke="#daba93" stroke-width="2" opacity=".8"/>
+</g>
+<rect y="1098" width="794" height="25" fill="#17283c"/><rect y="1098" width="794" height="24" fill="url(#orn)"/>
+</svg>

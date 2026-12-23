@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="794" height="1123" viewBox="0 0 794 1123">
+<defs>
+<linearGradient id="wall" x1="0%" x2="0%" y1="0%" y2="100%"><stop stop-color="#14213a"/><stop offset=".48" stop-color="#324b61"/><stop offset="1" stop-color="#a08b82"/></linearGradient>
+<linearGradient id="window" x1="0%" x2="0%" y1="0%" y2="100%"><stop stop-color="#638095"/><stop offset="1" stop-color="#d8c4ac"/></linearGradient>
+<pattern id="orn" width="46" height="24" patternUnits="userSpaceOnUse"><path d="M0 12L12 3 23 12 34 3 46 12 34 21 23 12 12 21Z" fill="none" stroke="#dfb96f" stroke-width="1.5"/><circle cx="23" cy="12" r="2" fill="#dfb96f"/></pattern>
+</defs>
+<rect width="794" height="1123" fill="#243b54"/><rect width="794" height="1123" fill="url(#wall)"/>
+<!-- Georgian music room architectural panels -->
+<path d="M25 350H769V762H25Z" fill="#536674" stroke="#ad9d85" stroke-width="3"/><path d="M52 379H200V735H52ZM594 379H742V735H594Z" fill="#3c5264" stroke="#b09a7a" stroke-width="2"/>
+<path d="M0 738H794V795H0Z" fill="#293d4b"/><path d="M0 738H794" stroke="#b1976f" stroke-width="4"/>
+<!-- arched winter window -->
+<path d="M236 724V505a160 160 0 0 1 320 0V724Z" fill="#b9b29f" stroke="#2a3d4d" stroke-width="10"/>
+<path d="M254 705V505a142 142 0 0 1 284 0V705Z" fill="#6a8292"/><path d="M254 705V505a142 142 0 0 1 284 0V705Z" fill="url(#window)"/>
+<path d="M254 648H279V622H298V648H316V611H349V648H380V620H391V648H423V583H439V648H465V602H486V648H514V631H538V705H254Z" fill="#657f88"/>
+<path d="M395 363V706M254 538H538M254 632H538" stroke="#d8d1bd" stroke-width="9"/>
+<path d="M232 725H560" stroke="#738896" stroke-width="14"/>
+<path d="M0 795H794V1123H0Z" fill="#ac9680"/><path d="M397 794L0 1080M397 794L794 1080M397 794L159 1123M397 794L635 1123M0 895H794M0 1000H794" stroke="#81786e" stroke-width="1.3"/>
+<!-- library shelves and manuscript -->
+<g transform="translate(69 478)"><rect width="113" height="229" fill="#453e3b" stroke="#b49972" stroke-width="5"/><path d="M0 75H113M0 150H113" stroke="#b49972" stroke-width="5"/><g fill="#97715e"><rect x="10" y="12" width="11" height="57"/><rect x="43" y="18" width="15" height="51"/><rect x="77" y="8" width="20" height="61"/><rect x="12" y="92" width="19" height="52"/><rect x="72" y="101" width="23" height="44"/><rect x="47" y="173" width="19" height="50"/></g><g fill="#59717a"><rect x="23" y="5" width="18" height="64"/><rect x="60" y="13" width="15" height="56"/><rect x="34" y="84" width="24" height="61"/><rect x="15" y="163" width="30" height="60"/><rect x="67" y="164" width="23" height="59"/></g></g>
+<!-- upright piano -->
+<g transform="translate(600 600)"><path d="M0 0H142V109H0Z" fill="#453d3b" stroke="#b1976f" stroke-width="3"/><path d="M0 82H142V106H0Z" fill="#e5dec7"/><path d="M8 83v23m11-23v23m11-23v23m11-23v23m11-23v23m11-23v23m11-23v23m11-23v23m11-23v23m11-23v23m11-23v23m11-23v23" stroke="#55545a" stroke-width="2"/><path d="M12 109v66m119-66v66" stroke="#4c3b39" stroke-width="12"/><path d="M40 -38H74V-5H40ZM76 -38H110V-5H76Z" fill="#e4d8b8" stroke="#6d6152" stroke-width="1"/></g>
+<!-- Nikolaj seated behind desk -->
+<g transform="translate(402 630)"><path d="M-65 77Q0 24 65 77L75 170H-75Z" fill="#34485b"/><path d="M-20 62L0 104 22 62" fill="#d5c6a9"/><circle cy="36" r="31" fill="#c6a182"/><path d="M-31 31Q-33 -5 0 -7Q22 -8 34 28L22 21Q10 10 -12 17L-31 34Z" fill="#64605c"/><path d="M-21 45Q0 70 21 45Q20 78 0 80Q-19 76 -21 45Z" fill="#948275"/><path d="M-52 90L-105 143 -86 158 -12 117" fill="#3c5063"/><path d="M52 90L95 136 77 153 15 118" fill="#34485b"/><circle cx="-88" cy="150" r="11" fill="#cba684"/><circle cx="78" cy="149" r="10" fill="#cba684"/></g>
+<!-- teacher's desk with notebook and pencil -->
+<g><path d="M252 766H557L594 800H221Z" fill="#b09067" stroke="#544a42" stroke-width="3"/><path d="M221 800H594V825H221Z" fill="#6c5549"/><path d="M245 825V946M570 825V946" stroke="#614f44" stroke-width="20"/><path d="M282 777L358 769 389 786 312 796Z" fill="#d9d4bf" stroke="#837767" stroke-width="1.8"/><path d="M328 775L349 793" stroke="#85765f" stroke-width="1.3"/><path d="M428 783L488 772" stroke="#8d7055" stroke-width="4"/><path d="M507 771L553 769 571 785 524 788Z" fill="#657d7e" stroke="#4c5f64" stroke-width="1.8"/></g>
+<!-- two young musicians, seen from rear -->
+<g transform="translate(138 791)"><ellipse cx="22" cy="234" rx="60" ry="12" fill="#827b71"/><path d="M-5 159H18L10 226H-9ZM24 160H42L48 226H29Z" fill="#273547"/><path d="M-15 76Q21 55 54 77L66 180H-28Z" fill="#354a5c"/><path d="M-10 83L-43 142 -26 161 12 123" fill="#435a6c"/><circle cx="23" cy="60" r="25" fill="#cda884"/><path d="M-2 53Q-5 14 24 14Q54 18 51 51Z" fill="#2b3846"/><path d="M-5 46H55V56H-5Z" fill="#263346"/></g>
+<g transform="translate(617 797)"><ellipse cx="12" cy="228" rx="64" ry="11" fill="#81796e"/><path d="M-20 74Q12 56 41 74L49 116 73 216H-52L-30 118Z" fill="#854d56"/><path d="M-19 78L-45 120 -31 139 -3 103M37 78L60 126 41 139 18 102" fill="#9b6267"/><circle cx="11" cy="54" r="24" fill="#c6a182"/><path d="M-16 51Q-23 13 10 14Q43 18 38 53L20 72 -14 69Z" fill="#4a3f40"/><path d="M-19 76Q15 99 44 76" stroke="#d9bc8f" stroke-width="4" fill="none"/></g>
+<rect y="1098" width="794" height="25" fill="#17283c"/><rect y="1098" width="794" height="24" fill="url(#orn)"/>
+</svg>
