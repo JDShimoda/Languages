@@ -5,7 +5,7 @@ from html import escape, unescape
 from html.parser import HTMLParser
 from urllib.parse import quote, unquote, urlsplit
 import argparse, json, re, shutil, tarfile, os, hashlib
-VERSION='2.6'
+VERSION='2.7'
 LANGS={
  'russian':('Russo','RU','Русский','Pietroburgo','#314d58','#9e5d47','#e5b975'),
  'greek':('Greco','EL','Ελληνικά','Atene','#1d4b68','#4391a3','#e5c78b'),
@@ -124,7 +124,7 @@ def head(page,out,title):
  u=lambda p:relurl(page,p)
  return f'<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#203940"><meta name="apple-mobile-web-app-capable" content="yes"><title>{escape(title)}</title><link rel="stylesheet" href="{u(out/"_hub/hub.css")}"><link rel="manifest" href="{u(out/"manifest.webmanifest")}"><link rel="icon" href="{u(out/"_hub/icon-192.png")}"><link rel="apple-touch-icon" href="{u(out/"_hub/icon-180.png")}"></head><body>'
 def install(page,out):
- return PWA_SCRIPT.replace('SW',json.dumps(relurl(page,out/'sw.js')+'?v=2.6'))
+ return PWA_SCRIPT.replace('SW',json.dumps(relurl(page,out/'sw.js')+'?v=2.7'))
 def render_home(out,groups,covers):
  page=out/'index.html';n=sum(map(len,groups.values()))
  cards=[]
@@ -232,7 +232,7 @@ def pdf_candidates(page,course,doc,text,is_course):
   if not u.scheme and not u.netloc:add(page.parent/unquote(u.path))
  for p in sorted(page.parent.glob('*.pdf')):add(p)
  player=doc.audio or 'new Audio(' in text or 'new Audio (' in text or 'audio/' in text or 'audio.src' in text or 'id="play"' in text or "id='play'" in text
- if is_course and not player:return []
+ if is_course and not player:return local
  if not player and not local:return []
  if not local and player:
   for p in sorted(course.rglob('*.pdf')):add(p)
@@ -289,13 +289,19 @@ def add_navigation(out,course,k):
   text=protect_audio_attacks(text if already_patched else native_titles(text,page,course,k))
   pdfs=pdf_candidates(page,course,doc,text,page==index)
   opts=[{'href':relurl(page,p),'label':p.stem.replace('_',' ')} for p in pdfs]
-  cfg={'home':relurl(page,out/'index.html'),'lang':relurl(page,out/k/'index.html'),'langLabel':langinfo(k)[0],'course':relurl(page,index),'isCourse':page==index,'pdfs':opts,'reader':relurl(page,out/'_hub/reader.html')+'?v=2.6','sw':relurl(page,out/'sw.js')+'?v=2.6','pdfOnly':'data-lh-pdf-only="true"' in text}
+  missing_pdf=[]
+  for href in doc.hrefs:
+   u=urlsplit(href)
+   if u.scheme or u.netloc:continue
+   p=(page.parent/unquote(u.path)).resolve()
+   if p.suffix.lower()=='.pdf' and p.is_relative_to(course.resolve()) and not safe_file(course,p):missing_pdf.append(href)
+  cfg={'home':relurl(page,out/'index.html'),'lang':relurl(page,out/k/'index.html'),'langLabel':langinfo(k)[0],'course':relurl(page,index),'isCourse':page==index,'pdfs':opts,'missingPDFs':list(dict.fromkeys(missing_pdf)),'reader':relurl(page,out/'_hub/reader.html')+'?v=2.7','sw':relurl(page,out/'sw.js')+'?v=2.7','pdfOnly':'data-lh-pdf-only="true"' in text}
   # Inline the small responsive shell in generated module pages: one coherent HTML version.
   css=(out/'_hub'/'shell.css').read_text();js=(out/'_hub'/'shell.js').read_text()
   # Remove conflicting author favicons while retaining all unrelated head metadata.
   text=re.sub(r'<link\b[^>]*\brel=["\'](?:shortcut icon|icon|apple-touch-icon|manifest)["\'][^>]*>', '',text,flags=re.I)
-  assets=f'<style data-languages-css="2.6">{css}</style><meta name="theme-color" content="#203940"><link rel="manifest" href="{relurl(page,out/"manifest.webmanifest")}?v=2.6"><link rel="icon" type="image/png" sizes="192x192" href="{relurl(page,out/"_hub/icon-192.png")}?v=2.6"><link rel="apple-touch-icon" href="{relurl(page,out/"_hub/icon-180.png")}?v=2.6">'
-  script=f'<script data-languages-shell="2.6" data-config="{escape(json.dumps(cfg,ensure_ascii=False),quote=True)}">{js}</script>'
+  assets=f'<style data-languages-css="2.7">{css}</style><meta name="theme-color" content="#203940"><link rel="manifest" href="{relurl(page,out/"manifest.webmanifest")}?v=2.7"><link rel="icon" type="image/png" sizes="192x192" href="{relurl(page,out/"_hub/icon-192.png")}?v=2.7"><link rel="apple-touch-icon" href="{relurl(page,out/"_hub/icon-180.png")}?v=2.7">'
+  script=f'<script data-languages-shell="2.7" data-config="{escape(json.dumps(cfg,ensure_ascii=False),quote=True)}">{js}</script>'
   if re.search(r'</head\s*>',text,re.I):text=re.sub(r'</head\s*>',lambda m:assets+m.group(0),text,count=1,flags=re.I)
   else:text=assets+text
   if re.search(r'</body\s*>',text,re.I):text=re.sub(r'</body\s*>',lambda m:script+m.group(0),text,count=1,flags=re.I)
@@ -314,6 +320,6 @@ def build(root,out):
   d=out/k;d.mkdir(exist_ok=True);(d/'index.html').write_text(render_language(out,k,cs,covers[k]),encoding='utf-8')
  (out/'index.html').write_text(render_home(out,groups,covers),encoding='utf-8')
  print(f'Languages {VERSION}: {len(groups)} lingue, {sum(map(len,groups.values()))} corsi')
-BUNDLE_SHA='d9b4ec1b02447ee0fd04dd45fbf7f36cd8b008e434afe69d0ad85a07f91ef98d'
+BUNDLE_SHA='c03d7f91b7db1fbd8b463900182f31f7d6bb77fd7bb4640af400082a6c8cbf88'
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--source',default='.');p.add_argument('--output',default='_site');args=p.parse_args();build(Path(args.source).resolve(),Path(args.output).resolve())
