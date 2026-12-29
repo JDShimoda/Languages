@@ -1,0 +1,12 @@
+{
+  "title_native": "Слова Владимира",
+  "title_it": "Le parole di Vladimir",
+  "level": "B1",
+  "module": 3,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

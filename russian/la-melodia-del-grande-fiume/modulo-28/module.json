@@ -1,0 +1,12 @@
+{
+  "title_native": "У каждого своя задача",
+  "title_it": "A ciascuno il suo compito",
+  "level": "B1",
+  "module": 28,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

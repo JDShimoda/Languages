@@ -1,0 +1,12 @@
+{
+  "title_native": "Прежде чем мы приехали",
+  "title_it": "Prima del nostro arrivo",
+  "level": "B1",
+  "module": 31,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

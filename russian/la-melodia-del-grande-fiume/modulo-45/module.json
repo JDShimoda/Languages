@@ -1,0 +1,12 @@
+{
+  "title_native": "В один и тот же момент",
+  "title_it": "Nello stesso istante",
+  "level": "B1",
+  "module": 45,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

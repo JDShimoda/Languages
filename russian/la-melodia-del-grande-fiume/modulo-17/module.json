@@ -1,0 +1,12 @@
+{
+  "title_native": "Женщина у реки",
+  "title_it": "La donna sul fiume",
+  "level": "B1",
+  "module": 17,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

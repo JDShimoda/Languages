@@ -1,0 +1,12 @@
+{
+  "title_native": "История, которую нельзя повторять",
+  "title_it": "La storia da non ripetere",
+  "level": "B1",
+  "module": 29,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

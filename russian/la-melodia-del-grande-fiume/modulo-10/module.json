@@ -1,0 +1,12 @@
+{
+  "title_native": "Ошибка в списке",
+  "title_it": "L'errore nella lista",
+  "level": "B1",
+  "module": 10,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

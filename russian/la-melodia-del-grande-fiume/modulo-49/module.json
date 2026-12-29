@@ -1,0 +1,12 @@
+{
+  "title_native": "Слова после последней ноты",
+  "title_it": "Le parole dopo l'ultima nota",
+  "level": "B1",
+  "module": 49,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

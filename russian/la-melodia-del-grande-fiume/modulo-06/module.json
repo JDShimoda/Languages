@@ -1,0 +1,12 @@
+{
+  "title_native": "Другая привычка",
+  "title_it": "Un'altra abitudine",
+  "level": "B1",
+  "module": 6,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

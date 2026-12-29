@@ -1,0 +1,12 @@
+{
+  "title_native": "Знакомый голос",
+  "title_it": "Una voce familiare",
+  "level": "B1",
+  "module": 9,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

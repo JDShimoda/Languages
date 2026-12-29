@@ -1,0 +1,12 @@
+{
+  "title_native": "Два пути",
+  "title_it": "Due strade",
+  "level": "B1",
+  "module": 33,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

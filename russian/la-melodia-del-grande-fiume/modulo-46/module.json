@@ -1,0 +1,12 @@
+{
+  "title_native": "Договор на будущее",
+  "title_it": "L'accordo per il futuro",
+  "level": "B1",
+  "module": 46,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

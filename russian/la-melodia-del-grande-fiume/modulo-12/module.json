@@ -1,0 +1,12 @@
+{
+  "title_native": "Не по плану",
+  "title_it": "Non secondo i piani",
+  "level": "B1",
+  "module": 12,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

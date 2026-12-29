@@ -1,0 +1,12 @@
+{
+  "title_native": "Чего я действительно хочу",
+  "title_it": "Che cosa desidero davvero",
+  "level": "B1",
+  "module": 47,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

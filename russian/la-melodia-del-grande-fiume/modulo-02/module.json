@@ -1,0 +1,12 @@
+{
+  "title_native": "За одним столом",
+  "title_it": "Attorno allo stesso tavolo",
+  "level": "B1",
+  "module": 2,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

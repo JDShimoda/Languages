@@ -1,0 +1,12 @@
+{
+  "title_native": "Первый результат",
+  "title_it": "Il primo risultato",
+  "level": "B1",
+  "module": 5,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

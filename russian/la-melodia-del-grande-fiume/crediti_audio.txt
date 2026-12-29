@@ -1,0 +1,6 @@
+Русский B1 — La Melodia Del Grande Fiume.
+Audio originale sintetizzato offline, velocità di generazione 1.0 per tutte le tracce.
+Voci: Aleksej (narrazione e dialoghi) Piper ruslan; Anna Piper irina; Nikolaj Piper dmitri; Vladimir Supertonic 3 sid 2; Irina Supertonic sid 6; Pavel Supertonic sid 1; Lidia Supertonic sid 5; impiegato locanda sid 3; addetto imbarco sid 0. Istruttore per blocchi/palestra/missioni Piper denis.
+Provider Piper: https://huggingface.co/rhasspy/piper-voices ; dataset Ruslan https://ruslan-corpus.github.io/ (CC BY-NC-SA 4.0), Irina RHVoice (licenza dataset non dichiarata nella card), Denis/Dmitri NabuCasa voice-datasets (CC0). Pesi dei modelli non redistribuiti.
+Supertonic 3: https://huggingface.co/Supertone/supertonic-3 e pacchetto sherpa-onnx Supertonic 3 INT8 2026-05-11, MIT.
+Gli MP3 sono stati generati e validati tecnicamente per questo corso; nessuna certificazione di pronuncia nativa.

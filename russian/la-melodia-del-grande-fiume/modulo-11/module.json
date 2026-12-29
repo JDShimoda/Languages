@@ -1,0 +1,12 @@
+{
+  "title_native": "Билеты на восток",
+  "title_it": "Biglietti verso est",
+  "level": "B1",
+  "module": 11,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

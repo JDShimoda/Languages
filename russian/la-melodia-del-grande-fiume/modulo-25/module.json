@@ -1,0 +1,12 @@
+{
+  "title_native": "Просьба о зале",
+  "title_it": "La richiesta di una sala",
+  "level": "B1",
+  "module": 25,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "Если мы согласимся",
+  "title_it": "Se accettiamo",
+  "level": "B1",
+  "module": 34,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

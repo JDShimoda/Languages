@@ -1,0 +1,12 @@
+{
+  "title_native": "Я понял тебя неправильно",
+  "title_it": "Ti ho capito male",
+  "level": "B1",
+  "module": 40,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

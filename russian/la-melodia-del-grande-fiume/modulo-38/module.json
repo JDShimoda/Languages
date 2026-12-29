@@ -1,0 +1,12 @@
+{
+  "title_native": "Детали имеют значение",
+  "title_it": "I dettagli contano",
+  "level": "B1",
+  "module": 38,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

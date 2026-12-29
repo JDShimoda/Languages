@@ -1,0 +1,12 @@
+{
+  "title_native": "Новое предложение",
+  "title_it": "Una nuova proposta",
+  "level": "B1",
+  "module": 1,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

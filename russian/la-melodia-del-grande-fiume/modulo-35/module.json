@@ -1,0 +1,12 @@
+{
+  "title_native": "Разговор без ссоры",
+  "title_it": "Una conversazione senza litigio",
+  "level": "B1",
+  "module": 35,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

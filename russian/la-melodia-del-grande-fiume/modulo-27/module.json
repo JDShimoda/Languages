@@ -1,0 +1,12 @@
+{
+  "title_native": "Сколько нам нужно?",
+  "title_it": "Quanto ci serve?",
+  "level": "B1",
+  "module": 27,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

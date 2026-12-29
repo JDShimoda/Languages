@@ -1,0 +1,12 @@
+{
+  "title_native": "Час отдыха",
+  "title_it": "Un'ora di riposo",
+  "level": "B1",
+  "module": 15,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

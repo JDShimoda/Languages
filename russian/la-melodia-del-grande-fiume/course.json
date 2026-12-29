@@ -1,0 +1,37 @@
+{
+  "title": "La Melodia Del Grande Fiume",
+  "language": "Russo",
+  "level": "B1",
+  "modules": 50,
+  "modulesPlanned": 50,
+  "description": "Russo B1 attraverso un romanzo di viaggio: PDF illustrati, quattro audio sincronizzati, automatismi, ascolto contrastivo, produzione e ripasso dilazionato.",
+  "layout": "Languages 2.7",
+  "phases": [
+    {
+      "modules": [
+        1,
+        20
+      ]
+    },
+    {
+      "modules": [
+        21,
+        50
+      ]
+    }
+  ],
+  "finalAssessment": {
+    "path": "verifica-finale/index.html",
+    "type": "B1 orientativo"
+  },
+  "bonus": {
+    "module": 51,
+    "title": "Il romanzo completo",
+    "path": "modulo-51/index.html"
+  },
+  "novel": {
+    "module": 51,
+    "title": "Il romanzo completo",
+    "path": "modulo-51/index.html"
+  }
+}

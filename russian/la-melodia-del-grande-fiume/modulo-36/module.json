@@ -1,0 +1,12 @@
+{
+  "title_native": "Те, кто делает город живым",
+  "title_it": "Chi fa vivere la città",
+  "level": "B1",
+  "module": 36,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

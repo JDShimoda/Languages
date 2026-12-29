@@ -1,0 +1,12 @@
+{
+  "title_native": "Что разрешено?",
+  "title_it": "Che cosa è permesso?",
+  "level": "B1",
+  "module": 24,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

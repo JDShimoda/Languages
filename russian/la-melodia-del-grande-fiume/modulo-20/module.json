@@ -1,0 +1,12 @@
+{
+  "title_native": "Зачем мы играем?",
+  "title_it": "Perché suoniamo?",
+  "level": "B1",
+  "module": 20,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

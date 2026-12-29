@@ -1,0 +1,12 @@
+{
+  "title_native": "Что значит держать слово",
+  "title_it": "Che cosa significa mantenere la parola",
+  "level": "B1",
+  "module": 42,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -5,6 +5,7 @@ from html import escape, unescape
 from html.parser import HTMLParser
 from urllib.parse import quote, unquote, urlsplit
 import argparse, json, re, shutil, tarfile, os, hashlib
+import media_mapping as media
 VERSION='2.7'
 LANGS={
  'russian':('Russo','RU','Русский','Pietroburgo','#314d58','#9e5d47','#e5b975'),
@@ -63,7 +64,7 @@ def course_cover(c,doc):
  for x in doc.images:
   u=urlsplit(x)
   if not u.scheme and not u.netloc:candidates.append(c/unquote(u.path))
- return next((p for p in candidates if safe_file(c,p) and p.suffix.lower() in {'.svg','.png','.jpg','.jpeg','.webp','.avif'}),None)
+ return next((p for p in candidates if (safe_file(c,p) or media.is_mapped(p)) and p.suffix.lower() in {'.svg','.png','.jpg','.jpeg','.webp','.avif'}),None)
 def module_dirs(c):
  return [p for p in sorted(c.iterdir()) if p.is_dir() and not p.is_symlink() and re.fullmatch(r'(?:modulo|module|m)[-_ ]?\d+',p.name,re.I) and ((p/'index.html').is_file() or any(p.glob('*.pdf')))]
 def loose_pdfs(c):
@@ -96,7 +97,7 @@ def copy_course(src,dst):
   if not p.is_file() or p.is_symlink() or not p.resolve().is_relative_to(src.resolve()):continue
   r=p.relative_to(src)
   if any(k.startswith('.') or k in {'sorgenti','author','qc','archivio-originale','__pycache__','node_modules'} for k in r.parts):continue
-  if p.suffix.lower() not in SAFE_ASSET_SUFFIXES:continue
+  if p.suffix.lower() not in SAFE_ASSET_SUFFIXES or media.is_mapped(p):continue
   target=dst/r;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
 def install_assets(out):
  bundle=Path(__file__).with_name('hub-ui.tar.gz')
@@ -124,7 +125,7 @@ def head(page,out,title):
  u=lambda p:relurl(page,p)
  return f'<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#203940"><meta name="apple-mobile-web-app-capable" content="yes"><title>{escape(title)}</title><link rel="stylesheet" href="{u(out/"_hub/hub.css")}"><link rel="manifest" href="{u(out/"manifest.webmanifest")}"><link rel="icon" href="{u(out/"_hub/icon-192.png")}"><link rel="apple-touch-icon" href="{u(out/"_hub/icon-180.png")}"></head><body>'
 def install(page,out):
- return PWA_SCRIPT.replace('SW',json.dumps(relurl(page,out/'sw.js')+'?v=2.7'))
+ return PWA_SCRIPT.replace('SW',json.dumps(relurl(page,out/'sw.js')+'?v=2.7-media2'))
 def render_home(out,groups,covers):
  page=out/'index.html';n=sum(map(len,groups.values()))
  cards=[]
@@ -150,9 +151,9 @@ def render_language(out,k,cs,cover):
    target=out/c['path'].relative_to(ROOT)
    # Covers resolved to runtime copy, with generic language cover fallback.
    cv=out/c['cover'].resolve().relative_to(ROOT) if c['cover'] and c['cover'].resolve().is_relative_to(ROOT) else cover
-   if not cv.is_file():cv=cover
+   if not cv.is_file() and not media.is_mapped(cv):cv=cover
    meta=' · '.join(x for x in (c['level'],f"{c['modules']} moduli" if c['modules'] else '', 'Focus' if level=='Focus ed esercizi' else '') if x)
-   cards.append(f'<a class="course-card" href="{relurl(page,target/"index.html")}" data-q="{escape((c["title"]+" "+c["description"]+" "+meta).lower(),quote=True)}"><img src="{relurl(page,cv)}" alt="" loading="lazy"><div class="course-body"><span class="course-kicker">{escape(meta or "Percorso")}</span><span class="course-title">{escape(c["title"])}</span><p class="course-desc">{escape(c["description"])}</p><span class="course-go">Apri il corso →</span></div></a>')
+   cards.append(f'<a class="course-card" href="{relurl(page,target/"index.html")}" data-q="{escape((c["title"]+" "+c["description"]+" "+meta).lower(),quote=True)}"><img src="{media.url(cv) or relurl(page,cv)}" alt="" loading="lazy"><div class="course-body"><span class="course-kicker">{escape(meta or "Percorso")}</span><span class="course-title">{escape(c["title"])}</span><p class="course-desc">{escape(c["description"])}</p><span class="course-go">Apri il corso →</span></div></a>')
   chunks.append(f'<section class="level-section" data-level="{escape(level,quote=True)}"><h2>{escape(level)}</h2><div class="course-grid">{"".join(cards)}</div></section>')
  empty='<p class="hub-empty">Nessun corso per questa lingua. Quando ne aggiungerai uno, comparirà qui automaticamente.</p>' if not cs else ''
  opt=''.join(f'<option>{escape(x)}</option>' for x in sorted(sections,key=sortkey))
@@ -226,16 +227,19 @@ def pdf_candidates(page,course,doc,text,is_course):
  # Detect real local PDFs; root course menu receives only navigation unless it is a player itself.
  local=[]
  def add(p):
-  if p.suffix.lower()=='.pdf' and safe_file(course,p) and p.resolve() not in local:local.append(p.resolve())
+  if p.suffix.lower()=='.pdf' and (safe_file(course,p) or media.is_mapped(p)) and p.resolve() not in local:local.append(p.resolve())
  for href in doc.hrefs:
   u=urlsplit(href)
   if not u.scheme and not u.netloc:add(page.parent/unquote(u.path))
  for p in sorted(page.parent.glob('*.pdf')):add(p)
+ for p in media.virtual_paths(page.parent,'.pdf'):
+  if p.parent==page.parent:add(p)
  player=doc.audio or 'new Audio(' in text or 'new Audio (' in text or 'audio/' in text or 'audio.src' in text or 'id="play"' in text or "id='play'" in text
  if is_course and not player:return local
  if not player and not local:return []
  if not local and player:
   for p in sorted(course.rglob('*.pdf')):add(p)
+  for p in media.virtual_paths(course,'.pdf'):add(p)
  return local
 def native_titles(text,page,course,k):
  codes={'russian':'ru','greek':'el','arabic':'ar','portuguese':'pt','spanish':'es','german':'de','french':'fr','chinese':'zh','english':'en'}
@@ -247,6 +251,13 @@ def native_titles(text,page,course,k):
   return f'<h2 lang="{lang}" class="lh-native-title">{nat}</h2><p class="lh-italian-title" lang="it">{it}</p>'
  if page==course/'index.html':
   return re.sub(r'<h2\b[^>]*>([^<]+)</h2>\s*<p\b[^>]*\blang=["\']([^"\']+)["\'][^>]*>([^<]+)</p>',swap,text,flags=re.I)
+ # Explicitly native-first author markup is already correct; do not duplicate or replace it.
+ pair=re.search(r'<h1\b([^>]*)>.*?</h1>\s*<p\b([^>]*)>',text,flags=re.S|re.I)
+ if pair:
+  def classes(attrs):
+   match=re.search(r'\bclass\s*=\s*["\']([^"\']*)["\']',attrs,flags=re.I)
+   return set(match.group(1).split()) if match else set()
+  if 'lh-native-title' in classes(pair.group(1)) and 'lh-italian-title' in classes(pair.group(2)):return text
  # Module header with native/Italian pair, explicit metadata preferred. For unrelated templates leave markup intact.
  pat=r'(<div class="mast">.*?)(<h1[^>]*>)([^<]+)(</h1>)\s*<p class="sub">([^<]+)</p>'
  def mast(m):
@@ -288,14 +299,15 @@ def add_navigation(out,course,k):
    doc=Document();doc.feed(text)
   text=protect_audio_attacks(text if already_patched else native_titles(text,page,course,k))
   pdfs=pdf_candidates(page,course,doc,text,page==index)
-  opts=[{'href':relurl(page,p),'label':p.stem.replace('_',' ')} for p in pdfs]
+  opts=[{'href':media.url(p) or relurl(page,p),'label':p.stem.replace('_',' ')} for p in pdfs]
   missing_pdf=[]
   for href in doc.hrefs:
    u=urlsplit(href)
    if u.scheme or u.netloc:continue
    p=(page.parent/unquote(u.path)).resolve()
-   if p.suffix.lower()=='.pdf' and p.is_relative_to(course.resolve()) and not safe_file(course,p):missing_pdf.append(href)
-  cfg={'home':relurl(page,out/'index.html'),'lang':relurl(page,out/k/'index.html'),'langLabel':langinfo(k)[0],'course':relurl(page,index),'isCourse':page==index,'pdfs':opts,'missingPDFs':list(dict.fromkeys(missing_pdf)),'reader':relurl(page,out/'_hub/reader.html')+'?v=2.7','sw':relurl(page,out/'sw.js')+'?v=2.7','pdfOnly':'data-lh-pdf-only="true"' in text}
+   if p.suffix.lower()=='.pdf' and p.is_relative_to(course.resolve()) and not safe_file(course,p) and not media.is_mapped(p):missing_pdf.append(href)
+  cfg={'home':relurl(page,out/'index.html'),'lang':relurl(page,out/k/'index.html'),'langLabel':langinfo(k)[0],'course':relurl(page,index),'isCourse':page==index,'pdfs':opts,'missingPDFs':list(dict.fromkeys(missing_pdf)),'reader':relurl(page,out/'_hub/reader.html')+'?v=2.7-media2','sw':relurl(page,out/'sw.js')+'?v=2.7-media2','pdfOnly':'data-lh-pdf-only="true"' in text}
+  text=media.rewrite_page(text,page)
   # Inline the small responsive shell in generated module pages: one coherent HTML version.
   css=(out/'_hub'/'shell.css').read_text();js=(out/'_hub'/'shell.js').read_text()
   # Remove conflicting author favicons while retaining all unrelated head metadata.
@@ -311,8 +323,8 @@ def build(root,out):
  global ROOT;ROOT=root
  if out.resolve()==root.resolve() or out.resolve() in root.resolve().parents:raise ValueError('Output must not overwrite repository')
  if out.exists():raise ValueError('Output already exists; choose an empty new output path')
- groups=discover(root);out.mkdir(parents=True)
- install_assets(out)
+ media.load(root,out);groups=discover(root);out.mkdir(parents=True)
+ install_assets(out);media.write_inventory(out)
  covers={k:save_cover(out,k) for k in groups}
  for k,cs in groups.items():
   for c in cs:
@@ -320,6 +332,6 @@ def build(root,out):
   d=out/k;d.mkdir(exist_ok=True);(d/'index.html').write_text(render_language(out,k,cs,covers[k]),encoding='utf-8')
  (out/'index.html').write_text(render_home(out,groups,covers),encoding='utf-8')
  print(f'Languages {VERSION}: {len(groups)} lingue, {sum(map(len,groups.values()))} corsi')
-BUNDLE_SHA='c03d7f91b7db1fbd8b463900182f31f7d6bb77fd7bb4640af400082a6c8cbf88'
+BUNDLE_SHA='c4edc9372217efb46416ba10401bd780336d572932fad5c6a67b010ac336c47d'
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--source',default='.');p.add_argument('--output',default='_site');args=p.parse_args();build(Path(args.source).resolve(),Path(args.output).resolve())

@@ -1,0 +1,12 @@
+{
+  "title_native": "Не готовая музыка",
+  "title_it": "Musica non ancora pronta",
+  "level": "B1",
+  "module": 23,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "Перед первым вечером",
+  "title_it": "Prima della prima serata",
+  "level": "B1",
+  "module": 19,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

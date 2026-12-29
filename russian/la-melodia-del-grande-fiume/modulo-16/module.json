@@ -1,0 +1,12 @@
+{
+  "title_native": "Цена тетради",
+  "title_it": "Il prezzo del quaderno",
+  "level": "B1",
+  "module": 16,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

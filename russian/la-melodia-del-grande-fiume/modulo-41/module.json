@@ -1,0 +1,12 @@
+{
+  "title_native": "Не только для музыкантов",
+  "title_it": "Non solo per i musicisti",
+  "level": "B1",
+  "module": 41,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

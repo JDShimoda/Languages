@@ -1,0 +1,1587 @@
+{
+  "/Languages/russian/la-melodia-del-grande-fiume/La_Melodia_Del_Grande_Fiume_Moduli_01-20.pdf": {
+    "bytes": 2278629,
+    "sha256": "6b5a70df9b4ce2afe458ca37937da470407d346ea251dfd7c6bf2b21a46f8ca3",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/La_Melodia_Del_Grande_Fiume_Moduli_01-20.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/La_Melodia_Del_Grande_Fiume_Moduli_21-50.pdf": {
+    "bytes": 3328693,
+    "sha256": "411eb8fa03553c5f583174bbaa16b31296e9dbb5b324c11bf6c2fbc424a8bfe7",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/La_Melodia_Del_Grande_Fiume_Moduli_21-50.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-01/audio/blocchi.mp3": {
+    "bytes": 567946,
+    "sha256": "2c4040cd57f4ecd27469cbe3f2ed95927ffaa6a5478f6a0b4527ffe15680bedb",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-01/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-01/audio/missione.mp3": {
+    "bytes": 148158,
+    "sha256": "9015fafab939fdbf2f77b0ffba32e81716668bb3c5cbf56b2326767ee197dbae",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-01/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-01/audio/palestra.mp3": {
+    "bytes": 231750,
+    "sha256": "75a17e5689c3a6faa745fd47f45b5239c88bd511ebcea70fe5f2296d41fdd4cf",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-01/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-01/audio/storia.mp3": {
+    "bytes": 1225448,
+    "sha256": "bd4e0e66c1cb876971836736c0eeb5c2490b0556de89cfc01396e81a79418afb",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-01/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-01/cover.png": {
+    "bytes": 39167,
+    "sha256": "7fc6a7872f02a2e267cbeacac8bd8bceb975657fbc717125963fed0c831ee44e",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-01/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-01/modulo-01.pdf": {
+    "bytes": 147212,
+    "sha256": "9c7d55053ae310f47fda77585bea8d1f5f5890ebf48b4c7299c4742e961eefb2",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-01/modulo-01.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-02/audio/blocchi.mp3": {
+    "bytes": 555146,
+    "sha256": "2988af5d1d54821fc2bbb43542f416f4b762b5034e8b093bf58030313382cf08",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-02/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-02/audio/missione.mp3": {
+    "bytes": 146852,
+    "sha256": "f038db8cb12ce39e80d6aa144aa0c81c632665223613c93ecee2caf6888b1236",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-02/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-02/audio/palestra.mp3": {
+    "bytes": 229660,
+    "sha256": "128de5b62b6967281b7850e85a63dca75fefebf753e818aa8cf265883ebdf8a6",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-02/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-02/audio/storia.mp3": {
+    "bytes": 1082558,
+    "sha256": "5aa095785959ab3836d2397c63946a3e9bc04a93d3118b6fd62bab94181f2e24",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-02/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-02/cover.png": {
+    "bytes": 34779,
+    "sha256": "85b6ab041e6642ab7f09a4d6dab35bc73ae89e9abf2112f8981339c76cada956",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-02/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-02/modulo-02.pdf": {
+    "bytes": 150205,
+    "sha256": "eb48eb2c069b463ab3beab7f86664b5bdd2b5c064e21dd8c5dd54b135d1f15f9",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-02/modulo-02.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-03/audio/blocchi.mp3": {
+    "bytes": 608175,
+    "sha256": "044f7eea006d5bd6bbf1ed3e1c9165e2d48ed3c0773e71bdf68b457acdac70fd",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-03/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-03/audio/missione.mp3": {
+    "bytes": 139277,
+    "sha256": "57a60168d27b84614c1af1d146095a2879c5010ede6e81d9b689ea1bef61d4dd",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-03/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-03/audio/palestra.mp3": {
+    "bytes": 241677,
+    "sha256": "18aceebb6d7b77c25160f06b6a6178828c4c0853cb1ee4e9814c4527be3c6459",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-03/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-03/audio/storia.mp3": {
+    "bytes": 1206901,
+    "sha256": "37f1e35a3c2e7baa5ae806bdcc71394d4870df7cfe5767309b8c3b417bdd4274",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-03/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-03/cover.png": {
+    "bytes": 28858,
+    "sha256": "4af95faf97a98b83c44b7453787900043db12282235b0891a8c37b8ea9e889de",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-03/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-03/modulo-03.pdf": {
+    "bytes": 146551,
+    "sha256": "84fb045d97b2ce2ebc1c68f776f4fdd353b75cb592edb0a0e392db5089ca1a37",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-03/modulo-03.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-04/audio/blocchi.mp3": {
+    "bytes": 588060,
+    "sha256": "7d2c618345de8a5ca3ab2882d6faa615aea9a910d7b9a6490395f4620f79da95",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-04/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-04/audio/missione.mp3": {
+    "bytes": 142411,
+    "sha256": "8b87d4deed597ed70d2334250a058579a332734e5899c2082f017f2b5c4aef3c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-04/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-04/audio/palestra.mp3": {
+    "bytes": 257089,
+    "sha256": "2ca7ffe4e0995f031f4163bc4dda2c7f4ae96e78db555c8fdb76ca1745d744ab",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-04/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-04/audio/storia.mp3": {
+    "bytes": 1127750,
+    "sha256": "91cfa284a9b9133b7ba617d64803d9e4efec81940af2b56e69d67ce9d97e5070",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-04/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-04/cover.png": {
+    "bytes": 32857,
+    "sha256": "e20d640462e306b152ae57fe2ce59aed08d35dbaf68a64eb1c74f6fdeadb8179",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-04/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-04/modulo-04.pdf": {
+    "bytes": 145325,
+    "sha256": "c48a931ff683f46ef8a2cd5ce3e9c115ca3d8b815c86ad781cd1e1ecc381d739",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-04/modulo-04.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-05/audio/blocchi.mp3": {
+    "bytes": 572387,
+    "sha256": "d67e13ed36619c5c7b0b1087ac6364ca6060d4ce1e4f42ca540f8bf96969e581",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-05/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-05/audio/missione.mp3": {
+    "bytes": 132224,
+    "sha256": "f459b9c407bd1702dc1edbb01f471b2b46078233b5dbc42a67716e92c86e4817",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-05/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-05/audio/palestra.mp3": {
+    "bytes": 239326,
+    "sha256": "2144ff9e306c47a935405abff14299f9ebbe802b6aa57e5a115a84575498283d",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-05/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-05/audio/storia.mp3": {
+    "bytes": 1178166,
+    "sha256": "f5eb59230b5482094308bd9bc72f12ceaf10a96f2304f7ab0f9646c3720f9698",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-05/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-05/cover.png": {
+    "bytes": 24535,
+    "sha256": "84c4dc0fbc26662af8149b713967daf5e14d61c34a72baccd0b5aac2fcb170ad",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-05/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-05/modulo-05.pdf": {
+    "bytes": 145190,
+    "sha256": "aa731623599b312db964de1455cd5a74f3f671154ffba3a8cb7b438d05181fb9",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-05/modulo-05.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-06/audio/blocchi.mp3": {
+    "bytes": 607652,
+    "sha256": "13b930e13ddbc0a6b78c475e093860c1eb6c9f3f167044cc7f3099aa73758d86",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-06/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-06/audio/missione.mp3": {
+    "bytes": 149464,
+    "sha256": "95eb65ba5e6d39f9612a3615441f3663ee1ef7a99a14e8a760822ba287c283c8",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-06/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-06/audio/palestra.mp3": {
+    "bytes": 220518,
+    "sha256": "52c068027cc2ddc225379183d353b04ac8f8da923726c4001d95a7680f6303a4",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-06/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-06/audio/storia.mp3": {
+    "bytes": 1119913,
+    "sha256": "f8d89d494db5cce159d6dda1d24ba37460450ec07243eda9d403b2d71a4e73ca",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-06/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-06/cover.png": {
+    "bytes": 27619,
+    "sha256": "eee0f9b84c1b9893bfcb198971a375f664d2887662683ea87135a392ce494a91",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-06/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-06/modulo-06.pdf": {
+    "bytes": 146201,
+    "sha256": "e3b20075f87de9528d4e83847be38a89e7f638c011304d83439d30c4bba2449d",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-06/modulo-06.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-07/audio/blocchi.mp3": {
+    "bytes": 705611,
+    "sha256": "009e8b3de3b3d9efb4f431eb8938cc7f0260200cc27ce2fc1128916a0ca5e2e3",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-07/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-07/audio/missione.mp3": {
+    "bytes": 156779,
+    "sha256": "b8ca943e4c0949ce0c1844dd8af20cf8f94e678f35ba2b004b1afe0c50abe1ed",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-07/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-07/audio/palestra.mp3": {
+    "bytes": 242460,
+    "sha256": "ebc57808d462cc5f2f91802b349f401e02e688a32e2f488fdecbe386a3e88b5c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-07/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-07/audio/storia.mp3": {
+    "bytes": 1134020,
+    "sha256": "09e179e8d6db83148bdca9f7a76c1bfa4eefadce2901b7f98426af7e79782c2a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-07/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-07/cover.png": {
+    "bytes": 37811,
+    "sha256": "fa4c02c6ff7e97be68159ac456c502861a308c27d272d8cc9844268bff2d4428",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-07/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-07/modulo-07.pdf": {
+    "bytes": 147476,
+    "sha256": "c872cab1a54b607d2d50284e06f78404705fcdde091240f8fbe362866521c556",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-07/modulo-07.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-08/audio/blocchi.mp3": {
+    "bytes": 567424,
+    "sha256": "3dacdd4045f3f619985c77e0375dbb2eeca6451404b02d6866c558ad60ff5ac4",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-08/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-08/audio/missione.mp3": {
+    "bytes": 156779,
+    "sha256": "ee0142daf25d7f023695effcb1e209872747b3ec280e7be312a23a03cb5f9cb9",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-08/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-08/audio/palestra.mp3": {
+    "bytes": 246118,
+    "sha256": "25116baf202496c0d8d16a1a2ba9d22bcc986b327571dfc3e52d26c182626cf9",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-08/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-08/audio/storia.mp3": {
+    "bytes": 1096926,
+    "sha256": "c199e324111889d55eb66da5bcba3e0d3a262c26f132080d5cd5a8393db2f080",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-08/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-08/cover.png": {
+    "bytes": 23902,
+    "sha256": "af5074e5b591184018a4574073b21828d3112a2f8e4034931c43a77244a8a82a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-08/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-08/modulo-08.pdf": {
+    "bytes": 144545,
+    "sha256": "311e093d92eb1df60fbb2139565b07f0fc17f200170d588b81db2842234d7f55",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-08/modulo-08.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-09/audio/blocchi.mp3": {
+    "bytes": 582836,
+    "sha256": "76e73c51c2a1e3c46452889de7c44998a21ecd9261ece8b093fefa5c0545ebc5",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-09/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-09/audio/missione.mp3": {
+    "bytes": 135881,
+    "sha256": "2b025dba60f46fd13d9e580f9400ebce9fbd3281aa310703c4f676687d840aea",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-09/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-09/audio/palestra.mp3": {
+    "bytes": 237236,
+    "sha256": "e1fef333e0f030cbf6432f1d77dfbc845066b7c906fbcb2213b3b59bc9949572",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-09/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-09/audio/storia.mp3": {
+    "bytes": 1016207,
+    "sha256": "bff4b194cf2bd6e780c394ade5e656b839921d29c979edd0e78058725412a9ad",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-09/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-09/cover.png": {
+    "bytes": 29103,
+    "sha256": "7332eef586da223b7ca737020dc0782385f09d944d450f5ec3dfc158302701ee",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-09/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-09/modulo-09.pdf": {
+    "bytes": 146361,
+    "sha256": "97d800ab822edae1cbcdb155cf4fbf94b7f5ca9a44f8b8bcd9cfecc3bb5f2eae",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-09/modulo-09.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-10/audio/blocchi.mp3": {
+    "bytes": 602689,
+    "sha256": "223df7e7257e7ec3c13508781435651b038815cb8123a5b37d0971d786b56f89",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-10/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-10/audio/missione.mp3": {
+    "bytes": 142411,
+    "sha256": "ec5595dff73da7cc8a04643b100990147f2ce90ab82e03cde0c6ce65daeeb333",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-10/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-10/audio/palestra.mp3": {
+    "bytes": 222085,
+    "sha256": "91999c359ae7b5ab38ee26f9d706d00a81a1c2fb1f78900da00dfad66b884a45",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-10/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-10/audio/storia.mp3": {
+    "bytes": 1091179,
+    "sha256": "ea8a0ddd24158c8fbcf9a033b09497a84db2e59ae44ccca9925803e0375d704e",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-10/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-10/cover.png": {
+    "bytes": 42169,
+    "sha256": "4562a74389f3838a66ea05bd5038ac2a437700523ddd2f6f33bb1afbc10f3ae5",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-10/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-10/modulo-10.pdf": {
+    "bytes": 146230,
+    "sha256": "3d6834b5fb3a4b9498bc441350253095c5a8b440de6b26ff3af11cd91e9331ae",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-10/modulo-10.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-11/audio/blocchi.mp3": {
+    "bytes": 613138,
+    "sha256": "432b6b72c8104749f1fd5efd6e7c02d7e426f0e1fbd3d9c9754de15b90326dc6",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-11/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-11/audio/missione.mp3": {
+    "bytes": 139277,
+    "sha256": "66ac9150f6e6c77ec96f2bfd9eea79a8415a5d4b02d786f6b2685eaecfe08b62",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-11/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-11/audio/palestra.mp3": {
+    "bytes": 241938,
+    "sha256": "981517dbe72027d04ab9eb294e3c31c939cc182e1c152cb89a5ae1ab11713725",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-11/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-11/audio/storia.mp3": {
+    "bytes": 1080207,
+    "sha256": "c119673cbd8054decefa66a36a14854246d56e4f9c573a753947ecc468adfb02",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-11/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-11/cover.png": {
+    "bytes": 30334,
+    "sha256": "54323b30238ebcab32a3bb2374fe69941a3f60081caa98faf14dab2e310d0901",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-11/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-11/modulo-11.pdf": {
+    "bytes": 156305,
+    "sha256": "3dbcd06288a1b139d76f49c9f7ff0b4a2c7cf7d8401840f4e9fc53cf127bf8a8",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-11/modulo-11.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-12/audio/blocchi.mp3": {
+    "bytes": 609220,
+    "sha256": "685f9209bac1ff2148efbfeb2d1e8fc93b9435f12977683a201965d3dfca5311",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-12/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-12/audio/missione.mp3": {
+    "bytes": 142673,
+    "sha256": "de57fc1af575b4cd9c172fe15b32d32bfb6ba5fdc1204c2b1c468992ef2fffab",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-12/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-12/audio/palestra.mp3": {
+    "bytes": 247685,
+    "sha256": "5c2a2ce402dbf455dfcbf265e873a74ae4b1fc3165a739604c56df7d2882e2f4",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-12/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-12/audio/storia.mp3": {
+    "bytes": 1077856,
+    "sha256": "557aa3ae85172f6ad52922afc08a8ee0495e45afc3f2f39e6573d308e74a672a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-12/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-12/cover.png": {
+    "bytes": 25476,
+    "sha256": "0a5987a2abd428e76c3f84603e48672b5d30dd772ab08eac0f1caed83c783ef6",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-12/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-12/modulo-12.pdf": {
+    "bytes": 146515,
+    "sha256": "2bc2deab78875718b17c0e5298576ba0ad56ddec2cb782608db830f725ddb662",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-12/modulo-12.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-13/audio/blocchi.mp3": {
+    "bytes": 581791,
+    "sha256": "7f43431d9a4afeaed02b9a9dbfdb02a7266918e8d1296e8e99d0947191bbab82",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-13/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-13/audio/missione.mp3": {
+    "bytes": 133791,
+    "sha256": "f35aa2ba4af45d0b8e56fe38ba12ebe2e6bf150f6ddbf0a9c79bac4e3621c442",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-13/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-13/audio/palestra.mp3": {
+    "bytes": 247424,
+    "sha256": "99ecdee5d0d65607537ba428f73adc326bd72dc8673e26ab48a6d348f925eaab",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-13/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-13/audio/storia.mp3": {
+    "bytes": 1063489,
+    "sha256": "a3d1fc9a78deecb1ad6621d2c0b3a16ed233af12b703a9279e96bc53d5abc417",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-13/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-13/cover.png": {
+    "bytes": 37667,
+    "sha256": "8233f5995fdbb2507bafae2e81f39d022572c01daa4ddefc3e2b324344bee845",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-13/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-13/modulo-13.pdf": {
+    "bytes": 145894,
+    "sha256": "bc4b2c86adf2d20e43b91cf0993685bec49d51d19cc1d8b9b8bae03d46ad6b2f",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-13/modulo-13.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-14/audio/blocchi.mp3": {
+    "bytes": 635342,
+    "sha256": "992ed9eda24ddcdf3cf55f4fc51176c5d132681961fe298323f565ea557b962c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-14/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-14/audio/missione.mp3": {
+    "bytes": 135881,
+    "sha256": "211bcfda0d6f7e1657c816bcae06bd51c191abc83df370350162c90c7e4d876d",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-14/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-14/audio/palestra.mp3": {
+    "bytes": 249252,
+    "sha256": "196976fe3a3d710fb83fdb2ac255ff3ffeba3de6de5be6d00d2bb999623eaaa3",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-14/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-14/audio/storia.mp3": {
+    "bytes": 1119391,
+    "sha256": "9d4474cdc117e26c9891f30a57f6440d4374bdb0e89c0449104d44cf43a7f963",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-14/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-14/cover.png": {
+    "bytes": 16028,
+    "sha256": "3186e7005396757f3a86f31d8bc7e0fb1daff1cfe898a11e248ceab890cc70d9",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-14/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-14/modulo-14.pdf": {
+    "bytes": 144620,
+    "sha256": "11689240857428c2436c7149f06105f3b542f2dad02fb666ee51bef3a24da97e",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-14/modulo-14.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-15/audio/blocchi.mp3": {
+    "bytes": 593024,
+    "sha256": "a1c4db076e36e601e854c74e38f6d21489ff445ff6953f928bec0e2f2fca27f1",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-15/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-15/audio/missione.mp3": {
+    "bytes": 142150,
+    "sha256": "0e286881e06f67f3b4427c2111b28bbace7f14cd87a8c82431d7b781e6d7871c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-15/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-15/audio/palestra.mp3": {
+    "bytes": 215815,
+    "sha256": "4467516379d6365a0395b2fb9e2acdeaf642d02e2ca54a19081876955d4e6fc4",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-15/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-15/audio/storia.mp3": {
+    "bytes": 1102411,
+    "sha256": "62d78d94d6f91b810223b6a443f88a62c6bd7014312dd21168c05223468c6981",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-15/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-15/cover.png": {
+    "bytes": 21699,
+    "sha256": "0a825e77b6684316e3d56631c6882f2eae886946cb4f1121886b1e03b244c010",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-15/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-15/modulo-15.pdf": {
+    "bytes": 145209,
+    "sha256": "55b539a4f3596bf508605d0d75cd08d7cd2ddff8014b2d97e40163ffe6cd560b",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-15/modulo-15.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-16/audio/blocchi.mp3": {
+    "bytes": 606607,
+    "sha256": "9b204350b9dd6dcea4210766a8a18129a450e7f7cd981bbdd46b9e5b80d87985",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-16/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-16/audio/missione.mp3": {
+    "bytes": 125432,
+    "sha256": "5c1497bd8b2afe51a740682e41abe55e289672326685b86076ae74a40181ffe8",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-16/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-16/audio/palestra.mp3": {
+    "bytes": 261530,
+    "sha256": "d960cb3606f45fc534fe9b91d3e0a322e84712fd7be6d656650188fcaabddc06",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-16/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-16/audio/storia.mp3": {
+    "bytes": 1111554,
+    "sha256": "dc56bd851af76f995fbb2741742ffad65de80b35bc48135a0dfce5dcf372fe34",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-16/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-16/cover.png": {
+    "bytes": 30237,
+    "sha256": "c5a83e575d2482a9dc84a1b171daee6bba5f3764a4f627e3e1a19a5eca2b4e1c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-16/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-16/modulo-16.pdf": {
+    "bytes": 156568,
+    "sha256": "50983c8279417b8b1e2b9a7e44f3805a6476195f6f540d05b103783a731465e1",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-16/modulo-16.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-17/audio/blocchi.mp3": {
+    "bytes": 608697,
+    "sha256": "b14b147ac1dd2447610fab05af3bd8707d58e036cdc50922f2131367818bdfa1",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-17/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-17/audio/missione.mp3": {
+    "bytes": 138493,
+    "sha256": "6646f5f355e839c87831bf057999ef5fc220b9f7b4d2c4a79470b34ad5d37998",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-17/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-17/audio/palestra.mp3": {
+    "bytes": 242983,
+    "sha256": "08daa43179f4248cc10a55c4cff4d2b48f283080068bc7df207dda6e312215b2",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-17/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-17/audio/storia.mp3": {
+    "bytes": 1212648,
+    "sha256": "4fade04ec41f60a05093538fb83cf605e4328d6ba1b26c09f8ced180e3ca6d8d",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-17/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-17/cover.png": {
+    "bytes": 28566,
+    "sha256": "39da0e5fb70b54e5f1f5279c2db22773eae28dd8d9a70845e59a147df01cbb83",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-17/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-17/modulo-17.pdf": {
+    "bytes": 152767,
+    "sha256": "ce6a5cb99c398bf34e76a1e08122a8c0110bc690325a7fde8b482476bbde6b76",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-17/modulo-17.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-18/audio/blocchi.mp3": {
+    "bytes": 676093,
+    "sha256": "f12da345ae9e0bf7185c2f8dfff807b8ade97f68b3d94ab87df2d486c78505e2",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-18/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-18/audio/missione.mp3": {
+    "bytes": 146591,
+    "sha256": "2aedde9775351d0327e7c35c1887652ef8e345e42f36991295275a5aadaa55d6",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-18/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-18/audio/palestra.mp3": {
+    "bytes": 237497,
+    "sha256": "ef823dc5097b456bea584ed140099b3254d004edbbe1292b1ce3f0d4fdcb0cd6",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-18/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-18/audio/storia.mp3": {
+    "bytes": 1201154,
+    "sha256": "a6f5ee4a46100a8413df7ab292d209d35db79df6ac139372cb8d47d34006b99a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-18/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-18/cover.png": {
+    "bytes": 32494,
+    "sha256": "9fb1209c37225d0ec18662fb6fa73405aa387b58119754e53004bbefcc047771",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-18/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-18/modulo-18.pdf": {
+    "bytes": 147597,
+    "sha256": "9b28176111dbe5af586d7b970b0dc1de1c8e7ae49838de0763c8ea72ff85c52c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-18/modulo-18.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-19/audio/blocchi.mp3": {
+    "bytes": 556713,
+    "sha256": "df4d5a0ff3d91118a4dfb3fa70c96833034db1cf29737f3bc56c87074b6ac9f1",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-19/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-19/audio/missione.mp3": {
+    "bytes": 135358,
+    "sha256": "d256142df22f69decb611533994378cb2452dc0e564d7047a54abe2af8c4e2ed",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-19/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-19/audio/palestra.mp3": {
+    "bytes": 238803,
+    "sha256": "39cbae218bdc94ffeb41cfdf189c342899d72def280f7ce70d37fc6e7101c105",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-19/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-19/audio/storia.mp3": {
+    "bytes": 1099015,
+    "sha256": "5567cac45d925af04c123476e974b8e63141ed8aaee33b7eebe0fc1e52070d48",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-19/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-19/cover.png": {
+    "bytes": 33342,
+    "sha256": "f2a77eb21fa4f82ea01f5f8af1647f205dfdaa54fac9ae89244d86d1d0b8ab5e",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-19/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-19/modulo-19.pdf": {
+    "bytes": 148687,
+    "sha256": "f92c5d40e9a59ebb635892837df8438b6a4a7e3d05f6de33d7edbced0aa3e8f5",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-19/modulo-19.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-20/audio/blocchi.mp3": {
+    "bytes": 658591,
+    "sha256": "f1a194e0d1f28ff4bf4b77e3cdb6424752bf19bd551601f016c2ae899c91bc95",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-20/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-20/audio/missione.mp3": {
+    "bytes": 158346,
+    "sha256": "641a84926c07c1b7ae37f16eec9daafdfaf8637cdfd0909023290c4dc62a0a67",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-20/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-20/audio/palestra.mp3": {
+    "bytes": 251864,
+    "sha256": "5b6b0e6e3a6344c376da48e321e102780513f5b42f1f7ccd2f2f3c0a4d6106db",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-20/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-20/audio/storia.mp3": {
+    "bytes": 1211603,
+    "sha256": "5ce0a63eccc61660de02f02f7d01265ccac8c35ebeb72578b6a3ac320bbbe7eb",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-20/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-20/cover.png": {
+    "bytes": 35424,
+    "sha256": "34d1dc406105d070562b2958208a65f2f38419d16d27e8976ec50436b75adf1b",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-20/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-20/modulo-20.pdf": {
+    "bytes": 150720,
+    "sha256": "260ff6ed7e0445abe57cc57db3374f53fe02856d38962bc801337d7a1df6c887",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-20/modulo-20.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-21/audio/blocchi.mp3": {
+    "bytes": 764126,
+    "sha256": "f9928137a5748afaa359a39adf747ea81be945d873fd9595de42498b915cc550",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-21/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-21/audio/missione.mp3": {
+    "bytes": 137187,
+    "sha256": "f5ee90fb37175ec0bcd553093520baefa8802039b7c5fd7e20aee07292842408",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-21/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-21/audio/palestra.mp3": {
+    "bytes": 242722,
+    "sha256": "5828b4c6eee5a8ba7baddc82b1367be586153e70078a11e8ee428a08fc37389c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-21/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-21/audio/storia.mp3": {
+    "bytes": 1242166,
+    "sha256": "2494e15981bae531732356430ff968a4ece9d0da8defdd51399599bcb2b9eab2",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-21/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-21/cover.png": {
+    "bytes": 28160,
+    "sha256": "948bf28e5076af9961096a3fb652922968780ac641cd4bcabac09a00e147b678",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-21/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-21/modulo-21.pdf": {
+    "bytes": 153457,
+    "sha256": "ffd9a0d370570cea0f2ad74239453dc8e2d4bf0c61785961e5603d325fdf30c0",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-21/modulo-21.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-22/audio/blocchi.mp3": {
+    "bytes": 671652,
+    "sha256": "2da90e2017e58a82cd1b55fde0e08bd347958f5c365a3c97e758e9c0d2d4e50f",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-22/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-22/audio/missione.mp3": {
+    "bytes": 127783,
+    "sha256": "3f2e90407cb22f4c4d4cd70776b2c42bbe32444b0e3c40548200138fa0f4b5ff",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-22/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-22/audio/palestra.mp3": {
+    "bytes": 243244,
+    "sha256": "2ab5eda8abeb175cf400afddaebd76db2fc7da79b85633ce3198a084e7a6c21f",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-22/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-22/audio/storia.mp3": {
+    "bytes": 1239815,
+    "sha256": "2b9dad5da5f96c13d13ad563e423b41535a58e29d3c601a00af86c1a3dc9ad5a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-22/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-22/cover.png": {
+    "bytes": 43048,
+    "sha256": "1304c7b43a452c3bd25ff26e3f6782a3d78149543a45c047ba322a5dab294776",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-22/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-22/modulo-22.pdf": {
+    "bytes": 147697,
+    "sha256": "d14f1f7624e204c24dde9cffd9186916b57f8f8f47be80811f69daa927a077e7",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-22/modulo-22.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-23/audio/blocchi.mp3": {
+    "bytes": 667211,
+    "sha256": "462e7ae1f8a58c38aa0d41b83ce0cd338595d815b173c8a833f1973812b81bf1",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-23/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-23/audio/missione.mp3": {
+    "bytes": 135358,
+    "sha256": "0b6acad2de5b031904613d0efea9ee17d99bca1cb833d9f974a8f75dfe713d45",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-23/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-23/audio/palestra.mp3": {
+    "bytes": 226264,
+    "sha256": "7e7c48b6f6f949663c167d76f9083a28a6c83b4564c24039c64967aa456326e0",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-23/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-23/audio/storia.mp3": {
+    "bytes": 1247130,
+    "sha256": "9aa5909bb0ddb07683e9210c478d0fe628758ddd814a66f7ec6327b9be2de529",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-23/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-23/cover.png": {
+    "bytes": 34678,
+    "sha256": "189e72295dcf5a2e8fd5cbc4c11f3219e4cc32c0274830150f7706aef200ddab",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-23/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-23/modulo-23.pdf": {
+    "bytes": 149218,
+    "sha256": "b958bd2c9f6f30b4cefe91ceab557be5b6c1122ea693cfc5fda37a123f3749ee",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-23/modulo-23.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-24/audio/blocchi.mp3": {
+    "bytes": 643179,
+    "sha256": "1022a8b9a03bcfaded59ec85c6e599ec2d81d27359a3450ee6d5a063e9ed4d1d",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-24/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-24/audio/missione.mp3": {
+    "bytes": 142411,
+    "sha256": "6b1ad0a09ecf321a1989429c36eeda709e9bf0a2e919b00a627702afa407da83",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-24/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-24/audio/palestra.mp3": {
+    "bytes": 227048,
+    "sha256": "f5a1dfe9b5d1b794791b261f0a5218acda4288d48ed49c731de28c2a8b1efb45",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-24/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-24/audio/storia.mp3": {
+    "bytes": 1159620,
+    "sha256": "7713dc3755aae74d8a74e53c25b4c835eab11a2318cfff4f56abb1d420bcb502",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-24/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-24/cover.png": {
+    "bytes": 30090,
+    "sha256": "059d1074aeaab82ee1de999cbdce5d6bcee9199e5e45661390979da3dbe66a4b",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-24/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-24/modulo-24.pdf": {
+    "bytes": 153725,
+    "sha256": "15036b0352438a8baff2b3773972d85bdb127e689dbeefe72d6ca6e29431c59b",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-24/modulo-24.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-25/audio/blocchi.mp3": {
+    "bytes": 757073,
+    "sha256": "97e1543fec67d4b88f92c219b6e0cd41608b9dda54b963a8c97e08188743bec9",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-25/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-25/audio/missione.mp3": {
+    "bytes": 149726,
+    "sha256": "9cc221a1425a7729a632e1026c8d227082bc65e125cb8c537f81fd7b1a47c46a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-25/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-25/audio/palestra.mp3": {
+    "bytes": 244289,
+    "sha256": "3cd757267acfa33772955ccd39f0a47d77f798d65fa380e02442bb5f46c3636c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-25/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-25/audio/storia.mp3": {
+    "bytes": 1189138,
+    "sha256": "c65670d43e13c26a9809aeb6959e6b4776cede7389d9ff20053ad50b133bc94a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-25/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-25/cover.png": {
+    "bytes": 29440,
+    "sha256": "abd9528258e7af23c0b178757c1b64d7b706ab19eb2a9d83dcaa495481ff6d6c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-25/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-25/modulo-25.pdf": {
+    "bytes": 147139,
+    "sha256": "f3276d486712b51ee2ddd03fbf9bc7a200a24fbeda99dfb9d5b4e7f6695085a9",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-25/modulo-25.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-26/audio/blocchi.mp3": {
+    "bytes": 596681,
+    "sha256": "5faef8a8d72134c37ed10eed1b732f24100ae30f080331824b731ad86d3ccd3b",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-26/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-26/audio/missione.mp3": {
+    "bytes": 153644,
+    "sha256": "560be6813c01ade4a592af45e68df17254fbcbd6619d0c6926664c3e02ed0ec8",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-26/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-26/audio/palestra.mp3": {
+    "bytes": 230705,
+    "sha256": "66620130e3b81633ff52aa6c129566baa322cb5cd3cab8b60cd8cdec13ecfbb3",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-26/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-26/audio/storia.mp3": {
+    "bytes": 974934,
+    "sha256": "e7dbd7e4b27ecf56265716486776cd0011ea3b9a99b7abcfd1e5db675d8e4a27",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-26/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-26/cover.png": {
+    "bytes": 21886,
+    "sha256": "f9d7a103bf48d1ebd26dfb5dcae127316fc5e4ba63dbf90ddd245eff04e472f8",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-26/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-26/modulo-26.pdf": {
+    "bytes": 146993,
+    "sha256": "64c2fc67570006b08870e9ce15fdcaa4d16da922f6f7ea959b90aeaae6deaf30",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-26/modulo-26.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-27/audio/blocchi.mp3": {
+    "bytes": 683669,
+    "sha256": "5131ff2b628ccea4b83dd04c0fa0ad5dd26ebee073d45f4b3552a681eb3120c4",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-27/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-27/audio/missione.mp3": {
+    "bytes": 156518,
+    "sha256": "b941841322f41a929c4f0e670bf13ba3f78cd92805c5578ea89c037d69250cf2",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-27/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-27/audio/palestra.mp3": {
+    "bytes": 236713,
+    "sha256": "7c59316a8b7d8feb48b6d3455160dfce1e58d9930a7faa2b318dca1b4adf5b13",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-27/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-27/audio/storia.mp3": {
+    "bytes": 958215,
+    "sha256": "3100c866a009fd20954ea4e92c42f22f6b376f886994295292e449def2746f8f",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-27/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-27/cover.png": {
+    "bytes": 40929,
+    "sha256": "f3a827659f2b4994188c108f1fd1ef47a99a88d08aaebbb20a0cf6ec6c90c3dd",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-27/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-27/modulo-27.pdf": {
+    "bytes": 147352,
+    "sha256": "bcda36c223970237eca380a8aebccf7c25d1f5575f1cc9887b66ed1245dc92a4",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-27/modulo-27.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-28/audio/blocchi.mp3": {
+    "bytes": 626722,
+    "sha256": "6e63389b6d38bd3a220458a3e89e19b6ee2568c0934005c1897337eb76930918",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-28/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-28/audio/missione.mp3": {
+    "bytes": 147375,
+    "sha256": "6985dbddff6235eb4511a1418322cc7c306edfed90d90e0e2aa8d8ecf8e9a8d0",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-28/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-28/audio/palestra.mp3": {
+    "bytes": 216860,
+    "sha256": "d6ebca85378c85df1bed32ab35d2245fdc26ea1a4f6adfd61f762f4789351048",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-28/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-28/audio/storia.mp3": {
+    "bytes": 1005497,
+    "sha256": "23838815ed66eebea886c814df9374640091a42c492e0c677a7ab0e98d10dcc2",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-28/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-28/cover.png": {
+    "bytes": 30550,
+    "sha256": "dc3506680b2dbedaff8c0de0b4b677579e73567561510977328384d870629a43",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-28/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-28/modulo-28.pdf": {
+    "bytes": 146296,
+    "sha256": "856e0a128b5606333e0cebab056a57d48f1f991908a9b9b06e7c164e0fdc23a9",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-28/modulo-28.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-29/audio/blocchi.mp3": {
+    "bytes": 648142,
+    "sha256": "638c37447ef13c110394a7b32b9cfa3ddadfde76926f999722113ca1016a377d",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-29/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-29/audio/missione.mp3": {
+    "bytes": 154428,
+    "sha256": "ad48a82002417a06299ed2668fdc9e93f45e3cc7951a92e94b6964ae70ec7d3c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-29/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-29/audio/palestra.mp3": {
+    "bytes": 218689,
+    "sha256": "46954e4ebb1f7489e1ed54730786476aecab0f0ca04827a29bd55d772edec137",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-29/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-29/audio/storia.mp3": {
+    "bytes": 990869,
+    "sha256": "35ef8a88307143053f424d2ed99b22e5bc92f9e1e55109a892252eb259530593",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-29/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-29/cover.png": {
+    "bytes": 27195,
+    "sha256": "768ae4f821521291d8d8976dad440859fe8336d50cbd1d0a3b70e4a5ec52ed47",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-29/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-29/modulo-29.pdf": {
+    "bytes": 144866,
+    "sha256": "6d9ebd348b361b1bf0243db7ac0783443779e21e5773a55d17fcc02ebe5f7802",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-29/modulo-29.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-30/audio/blocchi.mp3": {
+    "bytes": 674526,
+    "sha256": "023d93db479078c0e5fa495fac123eccfef582c04664dd5666e3320330ca3ac2",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-30/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-30/audio/missione.mp3": {
+    "bytes": 148420,
+    "sha256": "7a6e1bac0fd2cb61f04d902164cd0d5cf9e686b62434c63cb06e45e985361538",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-30/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-30/audio/palestra.mp3": {
+    "bytes": 241154,
+    "sha256": "dce38ab2c0fc63f17803da80ef1e4ec5c57109fe1df1999a7a4ae3cec05509d3",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-30/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-30/audio/storia.mp3": {
+    "bytes": 1054607,
+    "sha256": "245b3ce41c66cb41ab01f3525c7008b2eac4524d15743307fe935610f4bd10eb",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-30/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-30/cover.png": {
+    "bytes": 32886,
+    "sha256": "f29b4555128a2d74c96c314202dff9cab10421dd1865c7d20cceeef013ed8503",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-30/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-30/modulo-30.pdf": {
+    "bytes": 147529,
+    "sha256": "b0785fa07d092f99da4984b4fc4d7209644f0ea10d20889a3916e82f15d37bf7",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-30/modulo-30.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-31/audio/blocchi.mp3": {
+    "bytes": 665383,
+    "sha256": "dbde028a120cf23c88f1c8a3f143e869ad7887f85125662fc85613cdb25e3201",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-31/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-31/audio/missione.mp3": {
+    "bytes": 136664,
+    "sha256": "4f8d3f34e32f495cd299c579c9e0ceff08b6f469cb7ef6ae9a1e94762945829b",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-31/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-31/audio/palestra.mp3": {
+    "bytes": 254999,
+    "sha256": "1815cf7dc67694770582fcd8d71ea89f3f83a1df56b2fdbb6617faa981a1f574",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-31/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-31/audio/storia.mp3": {
+    "bytes": 947505,
+    "sha256": "ed60060d032e39406017ff53149194e8530bf5084b439160d4b759b023469ae8",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-31/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-31/cover.png": {
+    "bytes": 30682,
+    "sha256": "4f48fc1c1e21c0f6e890c55d857ce56a89a21330e085a36a180d522bcd9c9624",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-31/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-31/modulo-31.pdf": {
+    "bytes": 150584,
+    "sha256": "3bc29f145248fd9023216678e7c8bebffd8454123d46d91efa016287129c726d",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-31/modulo-31.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-32/audio/blocchi.mp3": {
+    "bytes": 627244,
+    "sha256": "37a09bf397768f12a6d89492ba0cda3a77ffc58e81726c69d4dd7772023bc06b",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-32/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-32/audio/missione.mp3": {
+    "bytes": 155995,
+    "sha256": "bb245c8c572c7b272bc44b0cdb1fbfedd7c3923acf8c5efa694c8906801ceb41",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-32/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-32/audio/palestra.mp3": {
+    "bytes": 223913,
+    "sha256": "c631d7a9d78f5c4938f153ccaeb4bfbe9308561a8b333d4c4be7598c2954cd6c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-32/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-32/audio/storia.mp3": {
+    "bytes": 1009415,
+    "sha256": "f9fc3f569e0a9ce52d65a36dd901a299127db2ac5bb0ed59b6dc378006482fdf",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-32/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-32/cover.png": {
+    "bytes": 36373,
+    "sha256": "78cfd0f4ed217d9e0c40257b5710bedc2be99eece9e8905c947842ffff1bff91",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-32/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-32/modulo-32.pdf": {
+    "bytes": 145052,
+    "sha256": "447b632ad6dc0f653b9b579e738c7bc990d974ba566d2c50c4a6e689b4843704",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-32/modulo-32.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-33/audio/blocchi.mp3": {
+    "bytes": 637954,
+    "sha256": "fd73b508a1a059ae6a7f7d5bb64a39c237b5b56e0907b93dd8814c6bbc4de913",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-33/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-33/audio/missione.mp3": {
+    "bytes": 157824,
+    "sha256": "428ce86baa141a9fcc4144a22374f9363a7e78c1742a8e447b3c1e62fa3d9960",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-33/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-33/audio/palestra.mp3": {
+    "bytes": 250820,
+    "sha256": "370d0ece96493bf6d06b62c4b6558aaa5f29b838142df165c5895b9877153f6e",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-33/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-33/audio/storia.mp3": {
+    "bytes": 1060615,
+    "sha256": "002fe6bd726099ab1866aac561ebd7c9531148a75bcd8ea4d4ce203f9d481abf",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-33/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-33/cover.png": {
+    "bytes": 22887,
+    "sha256": "c74785c1fb9cb6f341c9571f9cdb71750c099c75d5ee6eb55006446c20de4f7a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-33/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-33/modulo-33.pdf": {
+    "bytes": 145902,
+    "sha256": "37d3ca147681c4191fe930525823132275c50a54a8b2a2a4f6f2cabe4801517d",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-33/modulo-33.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-34/audio/blocchi.mp3": {
+    "bytes": 674003,
+    "sha256": "8f713291efe2e40649d350ac59eb1db99976f751ad3dbda2434e7b0054f29524",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-34/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-34/audio/missione.mp3": {
+    "bytes": 171146,
+    "sha256": "9f046dd66b71b15dd86f8a172a0f103bdcd43db3134d203b750d43b5f603d422",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-34/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-34/audio/palestra.mp3": {
+    "bytes": 254999,
+    "sha256": "dcaa5db6619c53daf28179f767e748687059f0d622085a3c6b878decfb723a5a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-34/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-34/audio/storia.mp3": {
+    "bytes": 1049383,
+    "sha256": "69f8eef2e36bb3b6c6ea73258ec6dcc442857b5b6003dba90466fa5aaf1b337b",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-34/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-34/cover.png": {
+    "bytes": 35617,
+    "sha256": "5534a2f35650d30d5d4a7bc6418c6e8b7e40e91ee928e447b94b8ba516448531",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-34/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-34/modulo-34.pdf": {
+    "bytes": 146035,
+    "sha256": "4d75bd40fb3345151af5400ee92deffd329fe3f607aef27e38de4d649fcc0af8",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-34/modulo-34.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-35/audio/blocchi.mp3": {
+    "bytes": 770395,
+    "sha256": "fb8f435f9b5e64dc4f2e6870d4f04564af751b8b3755c18d32b2bd5ea73297c0",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-35/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-35/audio/missione.mp3": {
+    "bytes": 140322,
+    "sha256": "e5b74ae69d883e94afad0f93a3fad63e1a2f12efc606871c462d35ed98062391",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-35/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-35/audio/palestra.mp3": {
+    "bytes": 236713,
+    "sha256": "e66650f1a46bce9c2221e2996f4a8458b4c5f37127f626df5b86b3573964d287",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-35/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-35/audio/storia.mp3": {
+    "bytes": 1107636,
+    "sha256": "13fd8a0092d6a653bb2c0df261f61d598a744aaad2f0c89688a89cee77b8fd94",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-35/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-35/cover.png": {
+    "bytes": 30771,
+    "sha256": "3ae53c7611027f66b2098fa5d8e41fb7c028cda774fceb7deda1c08aff010f33",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-35/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-35/modulo-35.pdf": {
+    "bytes": 148327,
+    "sha256": "322750d318ebfffc98331f8de4c1eedc5fe50f2e3c6b905ec8009ed4bcfce66d",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-35/modulo-35.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-36/audio/blocchi.mp3": {
+    "bytes": 813236,
+    "sha256": "0e616367ff66f6d518ccd93ac930798b7f078dde81a1d552ddcefb73daa95dfc",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-36/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-36/audio/missione.mp3": {
+    "bytes": 158607,
+    "sha256": "8280f44311ed0eac9ebe5c28c185e07576d6cd8e4d6a4aa9a873c1d97bcc32a0",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-36/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-36/audio/palestra.mp3": {
+    "bytes": 249513,
+    "sha256": "e36a6a5cf7892622a31a562af2877cde57f65f530c3ada65038facd2fcfe2da5",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-36/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-36/audio/storia.mp3": {
+    "bytes": 1048599,
+    "sha256": "522683e8cd57125fad905e8740575ad7708bc642d022ad5fdab966e23781fab5",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-36/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-36/cover.png": {
+    "bytes": 31825,
+    "sha256": "523211530d7d8ba518f307da7670429a8cda22d7547e7e770a99d9355532bacd",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-36/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-36/modulo-36.pdf": {
+    "bytes": 153063,
+    "sha256": "56cf69b70b418bb5cfac375bef6954a8bb028a423c6c86476284e0154adb3957",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-36/modulo-36.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-37/audio/blocchi.mp3": {
+    "bytes": 808011,
+    "sha256": "e593eb2d00ced7a13d483f0f517a4981a4324861cd4ad678bb3241a224f0f45c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-37/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-37/audio/missione.mp3": {
+    "bytes": 156518,
+    "sha256": "89b5ec2e56c943169130e29991d3764a36d6038e82b45830acb3d91cb06f4789",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-37/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-37/audio/palestra.mp3": {
+    "bytes": 250297,
+    "sha256": "d9985882fb8e1c67c3e3d931da747cf33278a80d999f8c59b2299f0b9b3b4f43",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-37/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-37/audio/storia.mp3": {
+    "bytes": 1073938,
+    "sha256": "1ef658accd4d2d8a8714d3897e99a98d3d2160dd9e3e45f167648795835a8406",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-37/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-37/cover.png": {
+    "bytes": 29026,
+    "sha256": "c87f88ddc692a7f25c8637e80d3a83deeb644530cf6e12d9ad84649854f03ecb",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-37/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-37/modulo-37.pdf": {
+    "bytes": 147273,
+    "sha256": "0e6c2b7b7a19f8e63189af252474edfdcb95afadb082f674d90d188315736129",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-37/modulo-37.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-38/audio/blocchi.mp3": {
+    "bytes": 733562,
+    "sha256": "6658df632bc8422d685aa58c986ca8d30e35f2dda22a7e616369bb45ee4782de",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-38/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-38/audio/missione.mp3": {
+    "bytes": 146069,
+    "sha256": "8ef8d8fa0ac29af4e26e0326fa6a1500f6ae6ad43d0c8e7d07c2d12c4e2a3885",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-38/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-38/audio/palestra.mp3": {
+    "bytes": 249252,
+    "sha256": "022c0ad086e35c582e69127606dea0dba57cd37a565eacf255c0bd3bb9ebd478",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-38/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-38/audio/storia.mp3": {
+    "bytes": 1086215,
+    "sha256": "751c1489ccbacabb27ee154d31f2e58ac8984257d43572a547e948bcd84288bc",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-38/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-38/cover.png": {
+    "bytes": 36061,
+    "sha256": "5239d91ba97fce8823efbb913cc102cc2a0a849e2861621ad56a792194c7c29f",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-38/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-38/modulo-38.pdf": {
+    "bytes": 146438,
+    "sha256": "169a0b2e1c31a99a560f4340a6cdb312dc523171be576b4e13efc6ee0bb55208",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-38/modulo-38.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-39/audio/blocchi.mp3": {
+    "bytes": 701432,
+    "sha256": "74395c84e29991536e40f1e1e29e76b048787bd486e30ab10c63d5aed869fb45",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-39/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-39/audio/missione.mp3": {
+    "bytes": 157562,
+    "sha256": "f01721f06d8faa84a529c4391ab138ca9d1f9f24c27378caf45f3b9595df04c9",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-39/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-39/audio/palestra.mp3": {
+    "bytes": 230444,
+    "sha256": "38553c9fdad71e22a88eea445c7937cdc3c13e2498d3f6d482e88a0dbd106139",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-39/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-39/audio/storia.mp3": {
+    "bytes": 969448,
+    "sha256": "822baa3736825b609e5a62111af3cad9a936451fbee828ccb1adc7dcfec5ee1a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-39/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-39/cover.png": {
+    "bytes": 23565,
+    "sha256": "bbfefd764bd03a281344bb713752f045868e54e5b46a4299753a61931c9733f2",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-39/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-39/modulo-39.pdf": {
+    "bytes": 145164,
+    "sha256": "d6d0e194079bf306e5a887159e0fb5971b6ebed9e6b98d8f3693a46758cfc4ec",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-39/modulo-39.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-40/audio/blocchi.mp3": {
+    "bytes": 634297,
+    "sha256": "24e2bcfd8ceba277edd8962067a7ad407049c9f8dfb5b74d583a45ed526a11a7",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-40/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-40/audio/missione.mp3": {
+    "bytes": 138754,
+    "sha256": "4ba714c6197d22e954362a4d298be2e32c4818b1ae052c5e8a5b15c438361013",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-40/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-40/audio/palestra.mp3": {
+    "bytes": 220518,
+    "sha256": "5fffb25246f95bc4cfd31a0a524e04f8cc57967eda9766397d2826ac1e244f4c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-40/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-40/audio/storia.mp3": {
+    "bytes": 971277,
+    "sha256": "162a12bf09bcc6188c0154932c60d493254ee8dc53dd60fbe66fc9d1596f314c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-40/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-40/cover.png": {
+    "bytes": 38550,
+    "sha256": "a03c6b86d93d723acdf1fdc2cae52e51daed6968c73922415c5b8597ec0a539c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-40/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-40/modulo-40.pdf": {
+    "bytes": 147522,
+    "sha256": "d5b68ba49c713d87152c719377236e870f8a9ad583aeed7f2cd3c17e0c1638ab",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-40/modulo-40.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-41/audio/blocchi.mp3": {
+    "bytes": 748191,
+    "sha256": "5b30f75bfd44d756d30c24b5d622b185f06f364cbfa72f348bdf16e1d2ee67f6",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-41/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-41/audio/missione.mp3": {
+    "bytes": 146330,
+    "sha256": "6970e6a4528b8bd60aaa37e5003371b597957620b1efb71a103778ba25faedb0",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-41/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-41/audio/palestra.mp3": {
+    "bytes": 257350,
+    "sha256": "9ffd439147635638f0922964886edbc83cf6856f1e7cce87ac7e52ade327d1e3",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-41/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-41/audio/storia.mp3": {
+    "bytes": 1125922,
+    "sha256": "6022eb195022532ace60b440cb07928d5aca4f04a3642b6ee8f2bdf34822905c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-41/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-41/cover.png": {
+    "bytes": 37326,
+    "sha256": "1bb7c5c7a23ce79b0b64ab489a5f89243b4369ddf1b3ed1eb14fea9123673186",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-41/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-41/modulo-41.pdf": {
+    "bytes": 150406,
+    "sha256": "eabdd1feff86ab8275fce0a6cfb51ed1df9c197a375533b1fb16d6c2724e5fc3",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-41/modulo-41.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-42/audio/blocchi.mp3": {
+    "bytes": 795995,
+    "sha256": "131125268026270dacdb6b66a3abb43962605ac08a212dfca0f004169a8e7f1e",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-42/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-42/audio/missione.mp3": {
+    "bytes": 166966,
+    "sha256": "268cc2e3eeb63ecad740f064459c487e54c07c35b2dee6463708bbaa27fd6cc0",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-42/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-42/audio/palestra.mp3": {
+    "bytes": 220256,
+    "sha256": "2687388d2723f9c47f2071117a0c82de800a623cb3f9ac345eaf29790d09e51c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-42/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-42/audio/storia.mp3": {
+    "bytes": 1086738,
+    "sha256": "111e30643969a9ee9ca8d8ea671472916499059d391453616747d91c0568b1ab",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-42/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-42/cover.png": {
+    "bytes": 40948,
+    "sha256": "90db331878cec4852a7182c7efea63b87d3afdad9754ec0a14eb6ac1e2eb1202",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-42/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-42/modulo-42.pdf": {
+    "bytes": 149391,
+    "sha256": "dc9274b22d6ac1759df1015031a2aa196645d6d06e7599a350bf54c067154061",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-42/modulo-42.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-43/audio/blocchi.mp3": {
+    "bytes": 643179,
+    "sha256": "38ca2be2acd91de1a3d440293650307bb6e1e462dd5099a946990adaca1dd839",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-43/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-43/audio/missione.mp3": {
+    "bytes": 160436,
+    "sha256": "5e2d28204c0a1a193801b2d641cdc7c2ca88f84bd84519787609bc4a62dad4d3",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-43/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-43/audio/palestra.mp3": {
+    "bytes": 261791,
+    "sha256": "cd9865a8d0c77f75e9268400b966804787c447ceb14f66dedb88b10cce365165",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-43/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-43/audio/storia.mp3": {
+    "bytes": 1003146,
+    "sha256": "01180ed61f8955ce3b249243f8518fadaa6b0ead90f42070d203268b316426a2",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-43/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-43/cover.png": {
+    "bytes": 24881,
+    "sha256": "2b64c008401439bbc4b147b821760584724571a9ed6757e6d1f0050103c3f431",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-43/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-43/modulo-43.pdf": {
+    "bytes": 143997,
+    "sha256": "cb5ec3523231e682001397ec86cb0ad00e1d7a75b24c62c0c96e2cb545879459",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-43/modulo-43.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-44/audio/blocchi.mp3": {
+    "bytes": 718411,
+    "sha256": "36a35e213e621ee2f0d9417b2a2134319f42e92b83a1cf0d06aeb05cb6748179",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-44/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-44/audio/missione.mp3": {
+    "bytes": 153383,
+    "sha256": "6fd598edfee805db6f6d68a245a80f2175603bc1b24c3d60231e1bddc5a617d4",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-44/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-44/audio/palestra.mp3": {
+    "bytes": 237497,
+    "sha256": "f8044b989a99eaad42779b58648248526c79f3c39b761b04eb1c45f1bef44c0a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-44/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-44/audio/storia.mp3": {
+    "bytes": 1107897,
+    "sha256": "4e417e73a81cd78f3130833f4e30afbddf1ca3804854e0c8683b5c73a8ae6255",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-44/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-44/cover.png": {
+    "bytes": 38307,
+    "sha256": "a495108f4b9a6242a776368548d766b0820194fbc9c951ea95d37abc7e2cdf7d",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-44/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-44/modulo-44.pdf": {
+    "bytes": 147504,
+    "sha256": "a115237e223b237e0524a4f9eaa9cbdd3f197219cffd19087a380facb7372761",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-44/modulo-44.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-45/audio/blocchi.mp3": {
+    "bytes": 723113,
+    "sha256": "9560b02fa11830c3da3f216f24320d50c49d8a32dbb8d378592523e5362edd2a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-45/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-45/audio/missione.mp3": {
+    "bytes": 151032,
+    "sha256": "e2284ef28d807d2e7e2730db8ab5457e8a4fca17923a23bd825915d660c04a7a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-45/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-45/audio/palestra.mp3": {
+    "bytes": 262575,
+    "sha256": "0b9590fef6cc22dd817f158d5b2fd1a5f194735bb2887e3dbf5ee5cba64715f1",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-45/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-45/audio/storia.mp3": {
+    "bytes": 1104501,
+    "sha256": "37b47185d2858c8d927bc1050ee163f9b2f5908de2b443a5c4c631fa1d6d0af9",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-45/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-45/cover.png": {
+    "bytes": 37970,
+    "sha256": "a2bf54b5511730190818e00b7631ed89f4f878f1980d5aa72102b5979d8217b2",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-45/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-45/modulo-45.pdf": {
+    "bytes": 150396,
+    "sha256": "3ef70128060b76104a815b472959a08d512005066be1889f53299667360573e4",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-45/modulo-45.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-46/audio/blocchi.mp3": {
+    "bytes": 650754,
+    "sha256": "b4a53fab9b2f5774caee4b9347b37b5fa8e98360c340f85efeffb48a281de18f",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-46/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-46/audio/missione.mp3": {
+    "bytes": 161742,
+    "sha256": "d5104c227c42230d6e0f3e568c310a119dcabaca008ebb7e84b49a6fe98981c5",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-46/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-46/audio/palestra.mp3": {
+    "bytes": 260224,
+    "sha256": "417fd161660a8889009eb86b65d807b358545cd503b798d164f7727fe05d16bf",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-46/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-46/audio/storia.mp3": {
+    "bytes": 1141073,
+    "sha256": "d65728eefe687bac71cb295f8356892bfa0bb9408c5e56133cfd79c1f42680d0",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-46/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-46/cover.png": {
+    "bytes": 41691,
+    "sha256": "54c4d68b3ecda7c3d43142bcf2ac5f40ed4fb72fe3b144fce43a80745dc2ffa9",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-46/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-46/modulo-46.pdf": {
+    "bytes": 145425,
+    "sha256": "a6a936beec4749057da19007e8a02fbb96de40f465e12ccd1c09fc76dfdcd862",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-46/modulo-46.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-47/audio/blocchi.mp3": {
+    "bytes": 673220,
+    "sha256": "d9bd0b58163ccad8bacc7198c7c1b8cbb89cbb28239901ebf693757249e18aa7",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-47/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-47/audio/missione.mp3": {
+    "bytes": 161742,
+    "sha256": "ae4be4871ed1642b5407e30eb97d2cc1743874edeca219407edfed0acc2a950a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-47/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-47/audio/palestra.mp3": {
+    "bytes": 249513,
+    "sha256": "c05d89895aaf456166f3bfc2370838416b51b34eda7aca2d908e7d93f395a4f2",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-47/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-47/audio/storia.mp3": {
+    "bytes": 1095881,
+    "sha256": "be6ecdd076a1d525e135810393f2ae3f1f0fd7ab408ddb12086c3c1c9b6d41c0",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-47/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-47/cover.png": {
+    "bytes": 32046,
+    "sha256": "8da6bb307b264384129460d22b89be9f728260ca2ce357fb4d09831860e8d27b",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-47/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-47/modulo-47.pdf": {
+    "bytes": 150029,
+    "sha256": "0b2b3fb2a32697d66be8e7144164891ea12f9078bb2c988e26f7f3edbfcb5b44",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-47/modulo-47.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-48/audio/blocchi.mp3": {
+    "bytes": 758118,
+    "sha256": "f7635fdeecc762cebd2d1fab3630a7b68aed792a8259aed2f363d086a61d0c89",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-48/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-48/audio/missione.mp3": {
+    "bytes": 163309,
+    "sha256": "61db194d3f6eed813b6ec3a7bd4264876e82d3c2a367b2f80d404d142cee17fc",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-48/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-48/audio/palestra.mp3": {
+    "bytes": 244811,
+    "sha256": "a0010796ce7867ae56989441f77e6a7e80dcf66937e3a7c14016c01755322814",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-48/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-48/audio/storia.mp3": {
+    "bytes": 1083081,
+    "sha256": "99f5957e0bed1b74c0d7117f662ae4897a98d6bdf37f1c96c2ab1c2fa9ec6410",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-48/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-48/cover.png": {
+    "bytes": 36324,
+    "sha256": "99b89bf83f62ac186597cb7283272890840c979591de047f1109c2e6346ab0e4",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-48/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-48/modulo-48.pdf": {
+    "bytes": 150172,
+    "sha256": "deac0b35c9361c0a51c981f2df7f3b8a80de3c183e419b701baf1fe8ca481955",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-48/modulo-48.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-49/audio/blocchi.mp3": {
+    "bytes": 752371,
+    "sha256": "7a0e1e68bdf2f422005472248025ae88a9c002ee1db86133778b4eec12749a3b",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-49/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-49/audio/missione.mp3": {
+    "bytes": 156256,
+    "sha256": "e8d37effe582a5c3028397ca5a107b4f9406e1f719dfb5f0a686824df00dac73",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-49/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-49/audio/palestra.mp3": {
+    "bytes": 244289,
+    "sha256": "b884c29c41224d8521d0dba707a98d1bb3cc3195344ba86d3c5d885acafccd60",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-49/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-49/audio/storia.mp3": {
+    "bytes": 1087783,
+    "sha256": "b21a3ee912ff9b313f4562712e17c00b10ec0b76c0129b74dc399b8a3a9479e3",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-49/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-49/cover.png": {
+    "bytes": 38929,
+    "sha256": "55a47427197cf4d13367d72f046ff559416ab52a4293253a30a5291c348cbe37",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-49/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-49/modulo-49.pdf": {
+    "bytes": 149683,
+    "sha256": "cf35f6284b308b1dbcba9d099bd847f1cf90565daaf4bc7a91972c4d8dd753af",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-49/modulo-49.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-50/audio/blocchi.mp3": {
+    "bytes": 642918,
+    "sha256": "e946e0e504f38e1085f207e2aa54ed25af3b2531bacc7a9268d8055424d77ec0",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-50/audio/blocchi.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-50/audio/missione.mp3": {
+    "bytes": 149464,
+    "sha256": "ef0f02b62a9dd17645ccea086be4c133dd2c6b47bf2b20810c8f12580e61fbbf",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-50/audio/missione.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-50/audio/palestra.mp3": {
+    "bytes": 246118,
+    "sha256": "81c598f70426bdf519e6fee19bc397e5890cd58044ccd47321d0788390e2782a",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-50/audio/palestra.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-50/audio/storia.mp3": {
+    "bytes": 1133236,
+    "sha256": "c0fcff82dc156b13744abd0e17c1d85db33710e86dd388987740bd10e7a83905",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-50/audio/storia.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-50/cover.png": {
+    "bytes": 28781,
+    "sha256": "1d6fdc7a0a803450377651b41e0964eb4bcc010e70d296968c63cd89c9c3dad7",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-50/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-50/modulo-50.pdf": {
+    "bytes": 174205,
+    "sha256": "8dca1b801abc99a084c0bf2516258cacd3fe0439b351bc054c17b88f5875bbc7",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-50/modulo-50.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-51/cover.png": {
+    "bytes": 25731,
+    "sha256": "22b74c64368ff1084ace91371db7a4b7faa9f801f71892bf1a13e7eade82d57e",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-51/cover.png"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/modulo-51/modulo-51.pdf": {
+    "bytes": 672088,
+    "sha256": "bd4c70c6ca01761876edcd977c118acb7334a37cb872a626348d08791be85cd7",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/modulo-51/modulo-51.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/pdf/verifica-01-05.pdf": {
+    "bytes": 77990,
+    "sha256": "799ea807f90ac58c56cc632b6e583d800522850821c664d0014e5107427865e3",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/pdf/verifica-01-05.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/pdf/verifica-06-10.pdf": {
+    "bytes": 77592,
+    "sha256": "1b9d3d8d7d81c0a195d1c8bf1a7b5d656c7f5c60a447a9bea95ceb1c108302ca",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/pdf/verifica-06-10.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/pdf/verifica-11-15.pdf": {
+    "bytes": 77898,
+    "sha256": "cb28bf02970b24aca4ec9b076a4dae6c556ce9f4d11a7f7dca3322c7bee71026",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/pdf/verifica-11-15.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/pdf/verifica-16-20.pdf": {
+    "bytes": 78619,
+    "sha256": "80324dde95b352e85216eec2c8658f2cc426ae54369cccb627a058c8e44c219e",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/pdf/verifica-16-20.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/pdf/verifica-21-25.pdf": {
+    "bytes": 78600,
+    "sha256": "d0ba895725cf4853cb6f4a73b18268d18f69539997e6e63ef8cdb3d5b3ad0bdc",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/pdf/verifica-21-25.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/pdf/verifica-26-30.pdf": {
+    "bytes": 78615,
+    "sha256": "db400dc148d762fcb4b3b5b4d7d0c313cc28d53195e5deb178f9ddd1373deea9",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/pdf/verifica-26-30.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/pdf/verifica-31-35.pdf": {
+    "bytes": 78029,
+    "sha256": "6f78c4bd41a800c37823f2328c1b321563417bf4dba6051b0b8e0cecad89675c",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/pdf/verifica-31-35.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/pdf/verifica-36-40.pdf": {
+    "bytes": 78275,
+    "sha256": "5decf55cbde221ea0f3af6d34a6fa35b9e23e5e7399b6253e1818e01e44673d4",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/pdf/verifica-36-40.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/pdf/verifica-41-45.pdf": {
+    "bytes": 78790,
+    "sha256": "1edeb171343c5eadbe010f97e33f77b54ebdf196d4c8bb347ccebcfc0d146410",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/pdf/verifica-41-45.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/pdf/verifica-46-50.pdf": {
+    "bytes": 77916,
+    "sha256": "82db767a3f9e6bc7c890b34f2fc9a86b945a5559c969797b882f3f042b78d6e3",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/pdf/verifica-46-50.pdf"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/verifica-finale/ascolto-a.mp3": {
+    "bytes": 505252,
+    "sha256": "5b4d99855962f8135540e078de9849398e2bbe78d0a835ff63f4504df8bb225e",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/verifica-finale/ascolto-a.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/verifica-finale/ascolto-b.mp3": {
+    "bytes": 765954,
+    "sha256": "e7c3aa3368c77a7623d392f56e06d77a8e26cf721e0ef04ea017d378e063f8d6",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/verifica-finale/ascolto-b.mp3"
+  },
+  "/Languages/russian/la-melodia-del-grande-fiume/verifica-finale/verifica-finale-b1.pdf": {
+    "bytes": 88057,
+    "sha256": "e0f86d83116c15301a6ce995638bfa69d7125ab2067927895ec724da11f03eba",
+    "url": "/Languages-Media-Russian/v1/la-melodia-del-grande-fiume/verifica-finale/verifica-finale-b1.pdf"
+  }
+}

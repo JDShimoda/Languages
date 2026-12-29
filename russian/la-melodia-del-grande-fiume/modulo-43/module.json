@@ -1,0 +1,12 @@
+{
+  "title_native": "Моя первая музыка",
+  "title_it": "La mia prima musica",
+  "level": "B1",
+  "module": 43,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

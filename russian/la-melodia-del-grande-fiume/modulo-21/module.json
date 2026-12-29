@@ -1,0 +1,12 @@
+{
+  "title_native": "Чья это история?",
+  "title_it": "Di chi è questa storia?",
+  "level": "B1",
+  "module": 21,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

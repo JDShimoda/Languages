@@ -1,0 +1,12 @@
+{
+  "title_native": "Совет молодому автору",
+  "title_it": "Un consiglio al giovane autore",
+  "level": "B1",
+  "module": 18,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

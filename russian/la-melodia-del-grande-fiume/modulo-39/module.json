@@ -1,0 +1,12 @@
+{
+  "title_native": "Когда вы принимаете?",
+  "title_it": "Quando riceve?",
+  "level": "B1",
+  "module": 39,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}
