@@ -1,0 +1,12 @@
+{
+  "title_native": "قرار مع بعض",
+  "title_it": "Una Decisione Comune",
+  "level": "A1",
+  "module": 45,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

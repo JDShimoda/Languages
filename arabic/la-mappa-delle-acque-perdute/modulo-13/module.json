@@ -1,0 +1,12 @@
+{
+  "title_native": "امبارح في السوق",
+  "title_it": "Ieri Nel Mercato",
+  "level": "A1",
+  "module": 13,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

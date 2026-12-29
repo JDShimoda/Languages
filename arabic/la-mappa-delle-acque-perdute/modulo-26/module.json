@@ -1,0 +1,12 @@
+{
+  "title_native": "الأوضة الفاضية",
+  "title_it": "La Stanza Vuota",
+  "level": "A1",
+  "module": 26,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

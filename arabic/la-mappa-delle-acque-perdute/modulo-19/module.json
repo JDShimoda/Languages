@@ -1,0 +1,12 @@
+{
+  "title_native": "الشنطة الغلط",
+  "title_it": "La Borsa Sbagliata",
+  "level": "A1",
+  "module": 19,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

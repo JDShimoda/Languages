@@ -1,0 +1,12 @@
+{
+  "title_native": "شاي مع نادر",
+  "title_it": "Un Tè Con Nader",
+  "level": "A1",
+  "module": 5,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

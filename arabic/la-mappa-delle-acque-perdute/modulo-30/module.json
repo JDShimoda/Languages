@@ -1,0 +1,12 @@
+{
+  "title_native": "الظرف التاني",
+  "title_it": "La Busta B",
+  "level": "A1",
+  "module": 30,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

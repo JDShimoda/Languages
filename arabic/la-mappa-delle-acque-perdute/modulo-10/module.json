@@ -1,0 +1,12 @@
+{
+  "title_native": "القطر للجنوب",
+  "title_it": "Il Treno Verso Sud",
+  "level": "A1",
+  "module": 10,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

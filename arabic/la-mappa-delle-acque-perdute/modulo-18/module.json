@@ -1,0 +1,12 @@
+{
+  "title_native": "بكرة في القاهرة",
+  "title_it": "Domani Al Cairo",
+  "level": "A1",
+  "module": 18,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

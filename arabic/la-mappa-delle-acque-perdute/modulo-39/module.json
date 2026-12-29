@@ -1,0 +1,12 @@
+{
+  "title_native": "النسخة اللي ضاعت",
+  "title_it": "Ho Perso La Copia",
+  "level": "A1",
+  "module": 39,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

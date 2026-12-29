@@ -1,0 +1,12 @@
+{
+  "title_native": "راجل فاكر",
+  "title_it": "Un Uomo Che Ricorda",
+  "level": "A1",
+  "module": 17,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "زكي تاني",
+  "title_it": "Il Vecchio Custode",
+  "level": "A1",
+  "module": 47,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

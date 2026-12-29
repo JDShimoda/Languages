@@ -1,0 +1,12 @@
+{
+  "title_native": "يوم في أسوان",
+  "title_it": "Un Giorno Ad Assuan",
+  "level": "A1",
+  "module": 15,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

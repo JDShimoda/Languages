@@ -1,0 +1,12 @@
+{
+  "title_native": "الورق والحق",
+  "title_it": "Il Documento E Il Diritto",
+  "level": "A1",
+  "module": 42,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

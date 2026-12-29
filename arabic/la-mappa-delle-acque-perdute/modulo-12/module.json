@@ -1,0 +1,12 @@
+{
+  "title_native": "ست في الأرشيف",
+  "title_it": "Una Donna All'Archivio",
+  "level": "A1",
+  "module": 12,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

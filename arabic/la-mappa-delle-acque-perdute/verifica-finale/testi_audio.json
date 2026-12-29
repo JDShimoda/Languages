@@ -1,0 +1,51 @@
+{
+  "a": [
+    [
+      "أنا كريم. أنا من مصر. النهارده أنا في القاهرة مع نادر.",
+      "Ana Karim. Ana men Masr. Ennaharda ana fil Qaahira maa Naader.",
+      "Sono Karim, vengo dall’Egitto. Oggi sono al Cairo con Nader."
+    ],
+    [
+      "عندنا معاد الساعة عشرة. بعد المعاد هنروح البيت.",
+      "Aandena maaad es saaa aashara. Baad el maaad hanrooh el beet.",
+      "Abbiamo un appuntamento alle dieci. Dopo andremo a casa."
+    ],
+    [
+      "أنا عايز أشرب مية وأكل حاجة. بكرة هنروح إسكندرية.",
+      "Ana aayez ashrab mayya we akol haaga. Bokra hanrooh Eskendereyya.",
+      "Voglio bere acqua e mangiare qualcosa. Domani andremo ad Alessandria."
+    ]
+  ],
+  "b": [
+    [
+      "صباح الخير. عايز إيه؟",
+      "Sabaah el kheer. Aayez eeh?",
+      "Buongiorno. Che cosa vuole?"
+    ],
+    [
+      "عايز شاي ومية من فضلك.",
+      "Aayez shaay we mayya men fadlak.",
+      "Vorrei tè e acqua, per favore."
+    ],
+    [
+      "الشاي بعشرة جنيه والمية بخمسة.",
+      "Esh shaay be aashara geneeh wel mayya be khamsa.",
+      "Il tè costa dieci sterline egiziane e l’acqua cinque."
+    ],
+    [
+      "تمام. عندك أكل؟",
+      "Tamaam. Aandak akl?",
+      "Va bene. Hai da mangiare?"
+    ],
+    [
+      "أيوه، عندي سندوتشات.",
+      "Aywa, aandi sandewitshaat.",
+      "Sì, ho dei panini."
+    ],
+    [
+      "طيب، عايز سندوتش واحد.",
+      "Tayyeb, aayez sandewitsh waahed.",
+      "Bene, vorrei un panino."
+    ]
+  ]
+}

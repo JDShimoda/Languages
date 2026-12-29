@@ -1,0 +1,12 @@
+{
+  "title_native": "وصلنا سيوة",
+  "title_it": "Un Arrivo A Siwa",
+  "level": "A1",
+  "module": 36,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

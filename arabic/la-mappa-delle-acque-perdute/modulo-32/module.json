@@ -1,0 +1,12 @@
+{
+  "title_native": "كلام بين أصحاب",
+  "title_it": "Una Discussione",
+  "level": "A1",
+  "module": 32,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "الدولاب المقفول",
+  "title_it": "L'Armadio Chiuso",
+  "level": "A1",
+  "module": 6,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

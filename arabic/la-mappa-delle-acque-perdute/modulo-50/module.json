@@ -1,0 +1,12 @@
+{
+  "title_native": "الرحلة الجاية",
+  "title_it": "Il Prossimo Viaggio",
+  "level": "A1",
+  "module": 50,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

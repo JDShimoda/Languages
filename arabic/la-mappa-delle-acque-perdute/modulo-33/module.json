@@ -1,0 +1,12 @@
+{
+  "title_native": "استراحة في مطروح",
+  "title_it": "Una Sosta A Matruh",
+  "level": "A1",
+  "module": 33,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

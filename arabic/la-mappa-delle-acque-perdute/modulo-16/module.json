@@ -1,0 +1,12 @@
+{
+  "title_native": "الطريق الطويل",
+  "title_it": "La Strada Lunga",
+  "level": "A1",
+  "module": 16,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

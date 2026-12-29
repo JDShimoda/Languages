@@ -1,0 +1,12 @@
+{
+  "title_native": "قبل السفر",
+  "title_it": "Prima Di Partire",
+  "level": "A1",
+  "module": 9,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

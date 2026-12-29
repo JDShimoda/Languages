@@ -1,0 +1,12 @@
+{
+  "title_native": "وعد",
+  "title_it": "Una Promessa",
+  "level": "A1",
+  "module": 40,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

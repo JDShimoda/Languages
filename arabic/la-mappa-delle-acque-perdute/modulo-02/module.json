@@ -1,0 +1,12 @@
+{
+  "title_native": "صورة غريبة",
+  "title_it": "Una Foto Strana",
+  "level": "A1",
+  "module": 2,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

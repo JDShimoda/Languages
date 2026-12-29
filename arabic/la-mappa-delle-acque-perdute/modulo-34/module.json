@@ -1,0 +1,12 @@
+{
+  "title_native": "في الصيدلية",
+  "title_it": "Dove È La Medicina?",
+  "level": "A1",
+  "module": 34,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

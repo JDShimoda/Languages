@@ -1,0 +1,39 @@
+{
+  "audioTracks": 200,
+  "audioReady": true,
+  "title": "La Mappa Delle Acque Perdute",
+  "language": "arz-EG",
+  "level": "A1",
+  "modules": 50,
+  "modulesPlanned": 50,
+  "description": "Arabo egiziano in un’avventura a puntate: PDF di studio, ascolto, palestra, missioni orali e ripasso dilazionato.",
+  "layout": "Languages 2.7",
+  "phases": [
+    {
+      "modules": [
+        1,
+        20
+      ]
+    },
+    {
+      "modules": [
+        21,
+        50
+      ]
+    }
+  ],
+  "finalAssessment": {
+    "path": "verifica-finale/index.html",
+    "type": "A1 orientativo"
+  },
+  "bonus": {
+    "module": 51,
+    "title": "Il romanzo completo",
+    "path": "modulo-51/index.html"
+  },
+  "novel": {
+    "module": 51,
+    "title": "Il romanzo completo",
+    "path": "modulo-51/index.html"
+  }
+}

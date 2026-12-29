@@ -1,0 +1,12 @@
+{
+  "title_native": "الموبايل البايظ",
+  "title_it": "Un Telefono Rotto",
+  "level": "A1",
+  "module": 23,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

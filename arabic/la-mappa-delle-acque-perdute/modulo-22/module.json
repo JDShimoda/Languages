@@ -1,0 +1,12 @@
+{
+  "title_native": "ألبوم العيلة",
+  "title_it": "La Famiglia Di Nader",
+  "level": "A1",
+  "module": 22,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "صباح في القاهرة",
+  "title_it": "Una Mattina Al Cairo",
+  "level": "A1",
+  "module": 21,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

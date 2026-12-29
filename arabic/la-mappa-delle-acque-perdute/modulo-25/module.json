@@ -1,0 +1,12 @@
+{
+  "title_native": "الغدا والخريطة",
+  "title_it": "Il Pranzo E La Mappa",
+  "level": "A1",
+  "module": 25,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

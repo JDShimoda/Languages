@@ -1,0 +1,12 @@
+{
+  "title_native": "علبة زكي",
+  "title_it": "La Scatola Di Zaki",
+  "level": "A1",
+  "module": 1,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

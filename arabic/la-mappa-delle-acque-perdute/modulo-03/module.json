@@ -1,0 +1,12 @@
+{
+  "title_native": "اسم أبويا",
+  "title_it": "Il Nome Di Mio Padre",
+  "level": "A1",
+  "module": 3,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}
