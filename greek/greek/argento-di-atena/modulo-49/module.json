@@ -1,0 +1,12 @@
+{
+  "title_native": "Θα ήθελα μια διαφορετική συμφωνία",
+  "title_it": "Vorrei un accordo diverso",
+  "level": "A2+ → B1",
+  "module": 49,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

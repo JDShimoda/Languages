@@ -1,0 +1,12 @@
+{
+  "title_native": "Πριν, ύστερα και μέχρι τώρα",
+  "title_it": "Prima, poi e finora",
+  "level": "A2+ → B1",
+  "module": 39,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

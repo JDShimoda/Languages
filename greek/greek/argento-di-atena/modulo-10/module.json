@@ -1,0 +1,12 @@
+{
+  "title_native": "Μην κουνηθείτε!",
+  "title_it": "Non muovetevi!",
+  "level": "A2+ → B1",
+  "module": 10,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

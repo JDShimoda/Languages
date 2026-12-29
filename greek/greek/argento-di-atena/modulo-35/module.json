@@ -1,0 +1,12 @@
+{
+  "title_native": "Το κιβώτιο ανοίχτηκε",
+  "title_it": "La cassa è stata aperta",
+  "level": "A2+ → B1",
+  "module": 35,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

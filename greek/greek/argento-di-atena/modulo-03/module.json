@@ -1,0 +1,12 @@
+{
+  "title_native": "Σου το είπα!",
+  "title_it": "Te l’ho detto!",
+  "level": "A2+ → B1",
+  "module": 3,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

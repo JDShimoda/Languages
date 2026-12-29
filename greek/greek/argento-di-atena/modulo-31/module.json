@@ -1,0 +1,12 @@
+{
+  "title_native": "Αυτό που δεν μας είπε ο πατέρας",
+  "title_it": "Quello che papà non ci disse",
+  "level": "A2+ → B1",
+  "module": 31,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

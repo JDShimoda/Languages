@@ -1,0 +1,12 @@
+{
+  "title_native": "Ο άνθρωπος που χρωστάει",
+  "title_it": "L’uomo che ci deve i soldi",
+  "level": "A2+ → B1",
+  "module": 12,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

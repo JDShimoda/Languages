@@ -1,0 +1,12 @@
+{
+  "title_native": "Πρέπει να φύγουμε",
+  "title_it": "Dobbiamo andarcene",
+  "level": "A2+ → B1",
+  "module": 8,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

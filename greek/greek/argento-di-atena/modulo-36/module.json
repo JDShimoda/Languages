@@ -1,0 +1,12 @@
+{
+  "title_native": "Δεν προλαβαίνουμε!",
+  "title_it": "Non facciamo in tempo!",
+  "level": "A2+ → B1",
+  "module": 36,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

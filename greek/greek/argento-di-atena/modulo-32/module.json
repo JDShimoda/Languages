@@ -1,0 +1,12 @@
+{
+  "title_native": "Ο δρόμος προς το χωριό",
+  "title_it": "La strada verso il villaggio",
+  "level": "A2+ → B1",
+  "module": 32,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

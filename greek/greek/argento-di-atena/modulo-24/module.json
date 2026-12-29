@@ -1,0 +1,12 @@
+{
+  "title_native": "Κάποιος μας περιμένει",
+  "title_it": "Qualcuno ci aspetta",
+  "level": "A2+ → B1",
+  "module": 24,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

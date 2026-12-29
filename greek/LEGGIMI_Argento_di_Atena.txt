@@ -1,0 +1,16 @@
+ARGENTO DI ATENA · A2+ → B1 · 50 MODULI + ROMANZO M51
+Aggiornamento del corso già presente su Languages, non della biblioteca intera.
+
+INSTALLAZIONE CON GITHUB DESKTOP
+1. Estrai questo ZIP.
+2. In GitHub Desktop seleziona il repository JDShimoda/Languages. Se non è presente, File > Clone repository > URL > https://github.com/jdshimoda/Languages.git > Clone.
+3. Repository > Show in Explorer. Entra nella cartella greek del repository.
+4. Sposta SOLO la vecchia cartella greek/argento-di-atena fuori dal repository come backup temporaneo.
+5. Copia la cartella argento-di-atena da greek/ di questo ZIP dentro greek/ del repository. Non sovrascrivere l'index.html di radice, il workflow o gli altri corsi.
+6. In GitHub Desktop controlla che i cambiamenti siano limitati a greek/argento-di-atena, poi Commit to main e Push origin.
+7. Apri https://github.com/jdshimoda/Languages/actions; attendi che «Languages - pubblica biblioteca» sia verde. Il push avvia già la pubblicazione.
+8. Apri https://jdshimoda.github.io/Languages/greek/argento-di-atena/index.html . Verifica 50 lezioni + romanzo, PDF cumulativi, audio e test finale. Su iPad apri la PWA o Safari e aggiorna la pagina.
+9. Non cancellare dalla Drive la copia ZIP finché l'intero nuovo corso non risulta pubblicato e verificato.
+
+NON caricare lo ZIP intatto direttamente dentro GitHub: la pipeline attuale genera il catalogo dai file estratti, non importa archivi ZIP. Nessun nuovo repository. Nessuna modifica alle altre lingue.
+Sorgenti e registro separatamente archiviati; questo ZIP contiene soltanto file pubblicabili e queste istruzioni.

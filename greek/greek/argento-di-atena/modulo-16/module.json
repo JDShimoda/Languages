@@ -1,0 +1,12 @@
+{
+  "title_native": "Φοβάμαι, αλλά έρχομαι",
+  "title_it": "Ho paura, ma vengo",
+  "level": "A2+ → B1",
+  "module": 16,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

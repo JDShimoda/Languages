@@ -1,0 +1,12 @@
+{
+  "title_native": "Μου τα χρωστάτε ακόμα",
+  "title_it": "Me li dovete ancora",
+  "level": "A2+ → B1",
+  "module": 22,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "title": "L’argento di Atena",
+  "language": "Greco moderno",
+  "level": "A2+ → B1",
+  "modules": 50,
+  "modulesPlanned": 50,
+  "description": "Greco moderno in un giallo a puntate: PDF di studio, ascolto, palestra, missioni orali e ripasso dilazionato.",
+  "layout": "Languages 2.7",
+  "phases": [
+    {
+      "modules": [
+        1,
+        20
+      ]
+    },
+    {
+      "modules": [
+        21,
+        50
+      ]
+    }
+  ],
+  "finalAssessment": {
+    "path": "verifica-finale/index.html",
+    "type": "B1 orientativo"
+  },
+  "bonus": {
+    "module": 51,
+    "title": "Il romanzo completo",
+    "path": "modulo-51/index.html"
+  },
+  "novel": {
+    "module": 51,
+    "title": "Il romanzo completo",
+    "path": "modulo-51/index.html"
+  }
+}

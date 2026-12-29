@@ -1,0 +1,12 @@
+{
+  "title_native": "Τι σου είπε;",
+  "title_it": "Che cosa ti ha detto?",
+  "level": "A2+ → B1",
+  "module": 15,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

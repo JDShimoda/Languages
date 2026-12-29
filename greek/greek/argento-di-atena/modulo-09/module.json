@@ -1,0 +1,12 @@
+{
+  "title_native": "Γιατί ήρθατε;",
+  "title_it": "Perché siete venuti?",
+  "level": "A2+ → B1",
+  "module": 9,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

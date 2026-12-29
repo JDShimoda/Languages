@@ -1,0 +1,12 @@
+{
+  "title_native": "Στο δρόμο της επιστροφής",
+  "title_it": "Sulla via del ritorno",
+  "level": "A2+ → B1",
+  "module": 48,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

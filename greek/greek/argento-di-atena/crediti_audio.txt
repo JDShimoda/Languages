@@ -1,0 +1,5 @@
+L’argento di Atena · crediti delle registrazioni
+M01–20: 70 tracce originali ricevute nell'archivio Argento di Atena.zip, mantenute senza modifiche.
+Integrazioni M01–05: quando il testo coincide con quello già registrato, viene riutilizzato il segmento originale identificato dal suo cue. Gli altri segmenti, M21–50 e gli ascolti inediti della prova finale: sintesi neurale locale MMS-TTS Greek (ell), una voce sintetica distinta dalle voci della prima fase.
+Model card: https://huggingface.co/facebook/mms-tts-ell · Meta AI, VITS/MMS, CC BY-NC 4.0, utilizzo didattico personale non commerciale (https://creativecommons.org/licenses/by-nc/4.0/). Conversione ONNX: https://huggingface.co/willwade/mms-tts-multilingual-models-onnx/tree/main/ell. Il modello non è redistribuito.
+Le tracce hanno cue derivati dalla durata effettiva dei segmenti PCM, margini di silenzio e verifiche automatiche. Alcuni campioni sono stati confrontati tramite riconoscimento automatico multilingue. Non è stato svolto ascolto umano madrelingua di ogni frase né collaudo su iPad fisico.

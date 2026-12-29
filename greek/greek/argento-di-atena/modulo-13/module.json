@@ -1,0 +1,12 @@
+{
+  "title_native": "Έχεις πάει ποτέ;",
+  "title_it": "Sei mai stato…?",
+  "level": "A2+ → B1",
+  "module": 13,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "Ας συγκρίνουμε τα σχέδια",
+  "title_it": "Confrontiamo i disegni",
+  "level": "A2+ → B1",
+  "module": 41,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

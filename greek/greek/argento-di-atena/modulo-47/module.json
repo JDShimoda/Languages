@@ -1,0 +1,12 @@
+{
+  "title_native": "Μαζί γίνεται πιο εύκολα",
+  "title_it": "Insieme è più facile",
+  "level": "A2+ → B1",
+  "module": 47,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "Πονάει πολύ;",
+  "title_it": "Fa molto male?",
+  "level": "A2+ → B1",
+  "module": 38,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

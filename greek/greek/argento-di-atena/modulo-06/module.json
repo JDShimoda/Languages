@@ -1,0 +1,12 @@
+{
+  "title_native": "Κάθε μήνα το ίδιο",
+  "title_it": "Ogni mese la stessa storia",
+  "level": "A2+ → B1",
+  "module": 6,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

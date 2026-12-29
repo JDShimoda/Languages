@@ -1,0 +1,12 @@
+{
+  "title_native": "Το άδειο εργαστήριο",
+  "title_it": "La bottega vuota",
+  "level": "A2+ → B1",
+  "module": 17,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

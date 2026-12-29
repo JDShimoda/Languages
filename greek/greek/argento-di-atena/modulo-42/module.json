@@ -1,0 +1,12 @@
+{
+  "title_native": "Ποιος σου το ζήτησε;",
+  "title_it": "Chi te l'ha chiesto?",
+  "level": "A2+ → B1",
+  "module": 42,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

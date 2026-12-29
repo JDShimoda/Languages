@@ -1,0 +1,12 @@
+{
+  "title_native": "Τι θα κάνω από εδώ και πέρα;",
+  "title_it": "Che cosa farò d'ora in poi?",
+  "level": "A2+ → B1",
+  "module": 46,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

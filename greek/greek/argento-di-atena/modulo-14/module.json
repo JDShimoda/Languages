@@ -1,0 +1,12 @@
+{
+  "title_native": "Αν το ήξερα",
+  "title_it": "Se l’avessi saputo",
+  "level": "A2+ → B1",
+  "module": 14,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

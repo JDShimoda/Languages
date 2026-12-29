@@ -1,0 +1,12 @@
+{
+  "title_native": "Η Αθηνά στη θέση της",
+  "title_it": "Atena al suo posto",
+  "level": "A2+ → B1",
+  "module": 20,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

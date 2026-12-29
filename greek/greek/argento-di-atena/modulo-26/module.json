@@ -1,0 +1,12 @@
+{
+  "title_native": "Επιτέλους στο σπίτι",
+  "title_it": "Finalmente a casa",
+  "level": "A2+ → B1",
+  "module": 26,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

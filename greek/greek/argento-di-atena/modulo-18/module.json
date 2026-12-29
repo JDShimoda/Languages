@@ -1,0 +1,12 @@
+{
+  "title_native": "Μακάρι να προλάβουμε",
+  "title_it": "Magari arrivassimo in tempo",
+  "level": "A2+ → B1",
+  "module": 18,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

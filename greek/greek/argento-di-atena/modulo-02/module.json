@@ -1,0 +1,12 @@
+{
+  "title_native": "Του δώσαμε τα χρήματα",
+  "title_it": "Gli abbiamo dato i soldi",
+  "level": "A2+ → B1",
+  "module": 2,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

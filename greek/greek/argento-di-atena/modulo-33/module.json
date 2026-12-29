@@ -1,0 +1,12 @@
+{
+  "title_native": "Δεν είναι δίκαιο",
+  "title_it": "Non è giusto",
+  "level": "A2+ → B1",
+  "module": 33,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

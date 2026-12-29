@@ -1,0 +1,12 @@
+{
+  "title_native": "Οι πλάκες του Εύδημου",
+  "title_it": "Le tavolette di Eudemo",
+  "level": "A2+ → B1",
+  "module": 7,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

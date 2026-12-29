@@ -1,0 +1,12 @@
+{
+  "title_native": "Αύριο θα πάω στην αγορά",
+  "title_it": "Domani andrò al mercato",
+  "level": "A2+ → B1",
+  "module": 4,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "Θα ήθελα να ακουστούμε",
+  "title_it": "Vorrei che fossimo ascoltati",
+  "level": "A2+ → B1",
+  "module": 43,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "Δεν του έδωσα τίποτα",
+  "title_it": "Non gli ho dato niente",
+  "level": "A2+ → B1",
+  "module": 27,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "Δεν αγοράζονται όλα",
+  "title_it": "Non si può comprare tutto",
+  "level": "A2+ → B1",
+  "module": 40,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

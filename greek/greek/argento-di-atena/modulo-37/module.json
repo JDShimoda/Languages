@@ -1,0 +1,12 @@
+{
+  "title_native": "Αν είχαμε ακούσει νωρίτερα",
+  "title_it": "Se avessimo ascoltato prima",
+  "level": "A2+ → B1",
+  "module": 37,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

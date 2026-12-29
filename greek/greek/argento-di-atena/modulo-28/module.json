@@ -1,0 +1,12 @@
+{
+  "title_native": "Το χαρτί που βρήκαμε",
+  "title_it": "Il foglio che abbiamo trovato",
+  "level": "A2+ → B1",
+  "module": 28,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

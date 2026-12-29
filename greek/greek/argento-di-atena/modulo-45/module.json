@@ -1,0 +1,12 @@
+{
+  "title_native": "Μια νέα συμφωνία",
+  "title_it": "Un nuovo accordo",
+  "level": "A2+ → B1",
+  "module": 45,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

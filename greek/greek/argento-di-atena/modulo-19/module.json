@@ -1,0 +1,12 @@
+{
+  "title_native": "Μπροστά στον Καλλικράτη",
+  "title_it": "Davanti a Callicrate",
+  "level": "A2+ → B1",
+  "module": 19,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

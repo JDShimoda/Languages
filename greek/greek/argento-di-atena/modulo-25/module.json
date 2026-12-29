@@ -1,0 +1,12 @@
+{
+  "title_native": "Ποιος το πλήρωσε;",
+  "title_it": "Chi l'ha pagato?",
+  "level": "A2+ → B1",
+  "module": 25,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

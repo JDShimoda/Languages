@@ -1,0 +1,12 @@
+{
+  "title_native": "Αν αλλάξει ο καιρός",
+  "title_it": "Se cambia il tempo",
+  "level": "A2+ → B1",
+  "module": 23,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

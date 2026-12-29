@@ -1,0 +1,12 @@
+{
+  "title_native": "Αυτό ήταν το λάθος μου",
+  "title_it": "Questo è stato il mio errore",
+  "level": "A2+ → B1",
+  "module": 44,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}
