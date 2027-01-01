@@ -1,0 +1,520 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "O grupo seguiu para o Vale Europeu, em Santa Catarina, onde a próxima atividade local seria realizada. No hotel de Blumenau, Davi recebeu uma mensagem dizendo que várias ferramentas entregues nas oficinas já estariam sendo usadas por novos grupos. A notícia era animadora, mas vinha de uma conversa informal, sem registros completos.",
+      "tr": "",
+      "it": "Il gruppo proseguì verso il Vale Europeu, a Santa Catarina, dove avrebbe avuto luogo la successiva attività locale. Nell'hotel di Blumenau, Davi ricevette un messaggio secondo cui diversi attrezzi consegnati alle officine sarebbero già stati utilizzati da nuovi gruppi. La notizia era incoraggiante, ma proveniva da una conversazione informale, senza registri completi.",
+      "role": "N",
+      "cue": [
+        0.22,
+        20.441
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Temos um indício de que a rede começou a funcionar. Não posso afirmar quantas atividades foram realizadas. É possível que tenha havido novos encontros, mas precisamos confirmar as datas e perguntar aos responsáveis locais.",
+      "tr": "",
+      "it": "Abbiamo un indizio che la rete abbia cominciato a funzionare. Non posso affermare quante attività siano state svolte. È possibile che ci siano stati nuovi incontri, ma dobbiamo confermare le date e chiedere ai responsabili locali.",
+      "role": "D",
+      "cue": [
+        20.901,
+        37.635
+      ]
+    },
+    {
+      "who": "Lívia",
+      "ru": "Eu posso falar com as pessoas que aceitaram manter contato. Algumas talvez tenham usado o material mais de uma vez, e outras podem ainda estar esperando as peças. Quando eu tiver as respostas, separo o que foi confirmado do que continua em dúvida.",
+      "tr": "",
+      "it": "Posso parlare con le persone che hanno accettato di mantenere il contatto. Alcune forse hanno usato il materiale più di una volta, altre potrebbero essere ancora in attesa dei ricambi. Quando avrò le risposte, distinguerò ciò che è stato confermato da quello che rimane in dubbio.",
+      "role": "L",
+      "cue": [
+        38.095,
+        51.619
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "A hipótese é boa e temos motivos para investigá-la. Mas não devemos transformar toda mensagem positiva em prova. Vamos registrar também os problemas, porque eles mostram onde o projeto precisa melhorar. A avaliação vale tanto para as dificuldades quanto para os sucessos.",
+      "tr": "",
+      "it": "L'ipotesi è buona e abbiamo motivi per approfondirla. Ma non dobbiamo trasformare ogni messaggio positivo in prova. Registriamo anche i problemi, perché mostrano dove il progetto deve migliorare. La valutazione vale tanto per le difficoltà quanto per i successi.",
+      "role": "M",
+      "cue": [
+        52.079,
+        67.55
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Naquela noite, chegou finalmente uma confirmação: o fornecedor havia reposto as duas ferramentas que faltavam no pedido da Chapada. Nina verificou os documentos e anotou a nova entrega. André identificou a diferença entre uma esperança razoável e um fato documentado. Os dois eram importantes, mas não eram a mesma coisa.",
+      "tr": "",
+      "it": "Quella sera arrivò finalmente una conferma: il fornitore aveva sostituito i due attrezzi mancanti nell'ordine della Chapada. Nina verificò i documenti e annotò la nuova consegna. André individuò la differenza tra una speranza ragionevole e un fatto documentato. Entrambi erano importanti, ma non erano la stessa cosa.",
+      "role": "N",
+      "cue": [
+        68.01,
+        88.503
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Tenho certeza de que aconteceu.",
+      "tr": "",
+      "it": "Sono certo che sia successo.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.147
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "É provável que ele venha hoje.",
+      "tr": "",
+      "it": "È probabile che venga oggi.",
+      "role": "N",
+      "cue": [
+        2.607,
+        4.44
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Talvez ela tenha esquecido.",
+      "tr": "",
+      "it": "Forse se l'è dimenticato.",
+      "role": "N",
+      "cue": [
+        4.9,
+        6.705
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não tenho certeza se é verdade.",
+      "tr": "",
+      "it": "Non sono certo che sia vero.",
+      "role": "N",
+      "cue": [
+        7.165,
+        9.116
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "É possível que os dados estejam errados.",
+      "tr": "",
+      "it": "È possibile che i dati siano sbagliati.",
+      "role": "N",
+      "cue": [
+        9.576,
+        12.251
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Precisamos confirmar essa hipótese.",
+      "tr": "",
+      "it": "Dobbiamo confermare questa ipotesi.",
+      "role": "N",
+      "cue": [
+        12.711,
+        14.82
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A fonte parece confiável.",
+      "tr": "",
+      "it": "La fonte sembra attendibile.",
+      "role": "N",
+      "cue": [
+        15.28,
+        16.967
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Essa informação ainda é duvidosa.",
+      "tr": "",
+      "it": "Questa informazione è ancora dubbia.",
+      "role": "N",
+      "cue": [
+        17.427,
+        19.454
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não encontrei nenhuma prova.",
+      "tr": "",
+      "it": "Non ho trovato alcuna prova.",
+      "role": "N",
+      "cue": [
+        19.914,
+        21.696
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Temos apenas um indício.",
+      "tr": "",
+      "it": "Abbiamo soltanto un indizio.",
+      "role": "N",
+      "cue": [
+        22.156,
+        23.832
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vamos comparar os documentos.",
+      "tr": "",
+      "it": "Confrontiamo i documenti.",
+      "role": "N",
+      "cue": [
+        24.292,
+        26.117
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O fato foi confirmado por escrito.",
+      "tr": "",
+      "it": "Il fatto è stato confermato per iscritto.",
+      "role": "N",
+      "cue": [
+        26.577,
+        28.793
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Pode ter acontecido antes.",
+      "tr": "",
+      "it": "Potrebbe essere successo prima.",
+      "role": "N",
+      "cue": [
+        29.253,
+        31.092
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não podemos concluir isso ainda.",
+      "tr": "",
+      "it": "Non possiamo ancora concludere questo.",
+      "role": "N",
+      "cue": [
+        31.552,
+        33.44
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O que falta verificar?",
+      "tr": "",
+      "it": "Cosa manca da verificare?",
+      "role": "N",
+      "cue": [
+        33.9,
+        35.459
+      ]
+    },
+    {
+      "who": "M43 · Richiamo",
+      "ru": "Li uma notícia sobre o assunto.",
+      "tr": "",
+      "it": "Ho letto una notizia sull'argomento.",
+      "role": "N",
+      "cue": [
+        35.919,
+        37.938
+      ]
+    },
+    {
+      "who": "M41 · Richiamo",
+      "ru": "O candidato precisa ter experiência?",
+      "tr": "",
+      "it": "Il candidato deve avere esperienza?",
+      "role": "N",
+      "cue": [
+        38.398,
+        40.915
+      ]
+    },
+    {
+      "who": "M37 · Richiamo",
+      "ru": "Precisamos evitar despesas desnecessárias.",
+      "tr": "",
+      "it": "Dobbiamo evitare spese inutili.",
+      "role": "N",
+      "cue": [
+        41.375,
+        44.433
+      ]
+    },
+    {
+      "who": "M30 · Richiamo",
+      "ru": "A gente aprendeu bastante até aqui.",
+      "tr": "",
+      "it": "Abbiamo imparato molto fin qui.",
+      "role": "N",
+      "cue": [
+        44.893,
+        47.128
+      ]
+    },
+    {
+      "who": "M14 · Richiamo",
+      "ru": "O problema se resolve depois.",
+      "tr": "",
+      "it": "Il problema si risolve dopo.",
+      "role": "N",
+      "cue": [
+        47.588,
+        49.547
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "É provável que a encomenda chegue amanhã.",
+      "tr": "",
+      "it": "È probabile che l'ordine arrivi domani.",
+      "choices": [
+        "L'ordine è già arrivato.",
+        "L'ordine arriverà sicuramente domani.",
+        "È probabile che l'ordine arrivi domani."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.343
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Talvez ele não tenha visto o aviso.",
+      "tr": "",
+      "it": "Forse non ha visto l'avviso.",
+      "choices": [
+        "Ha sicuramente visto l'avviso.",
+        "Forse non vedrà l'avviso.",
+        "Forse non ha visto l'avviso."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        2.803,
+        4.833
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A informação parece confiável, mas não foi confirmada.",
+      "tr": "",
+      "it": "L'informazione sembra attendibile, ma non è stata confermata.",
+      "choices": [
+        "L'informazione sembra attendibile, ma non è stata confermata.",
+        "L'informazione è sicuramente falsa.",
+        "L'informazione è stata confermata."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        5.293,
+        8.435
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O documento comprova apenas a data da entrega.",
+      "tr": "",
+      "it": "Il documento prova soltanto la data di consegna.",
+      "choices": [
+        "Il documento prova la qualità del servizio.",
+        "Il documento prova soltanto la data di consegna.",
+        "Il documento non riporta la data."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        8.895,
+        11.829
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Pode ser que o erro tenha ocorrido ontem.",
+      "tr": "",
+      "it": "Può darsi che l'errore sia avvenuto ieri.",
+      "choices": [
+        "Può darsi che l'errore sia avvenuto ieri.",
+        "L'errore non è mai avvenuto.",
+        "L'errore avverrà certamente domani."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        12.289,
+        14.731
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não há evidência suficiente para essa conclusão.",
+      "tr": "",
+      "it": "Non ci sono prove sufficienti per questa conclusione.",
+      "choices": [
+        "Ci sono prove complete.",
+        "Non ci sono prove sufficienti per questa conclusione.",
+        "La conclusione è stata confermata."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        15.191,
+        17.881
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela verificou a origem da mensagem.",
+      "tr": "",
+      "it": "Ha verificato l'origine del messaggio.",
+      "choices": [
+        "Verificherà l'origine domani.",
+        "Ha verificato l'origine del messaggio.",
+        "Ha cancellato il messaggio senza verificarlo."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        18.341,
+        20.582
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O relatório distingue o que é certo do que é possível.",
+      "tr": "",
+      "it": "Il rapporto distingue ciò che è certo da ciò che è possibile.",
+      "choices": [
+        "Il rapporto presenta soltanto dubbi.",
+        "Il rapporto considera tutto certo.",
+        "Il rapporto distingue ciò che è certo da ciò che è possibile."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        21.042,
+        23.815
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A hipótese foi descartada depois da comparação.",
+      "tr": "",
+      "it": "L'ipotesi è stata scartata dopo il confronto.",
+      "choices": [
+        "Il confronto è stato rimandato.",
+        "L'ipotesi è stata scartata dopo il confronto.",
+        "L'ipotesi è stata confermata dal confronto."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        24.275,
+        27.227
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Já temos uma confirmação por escrito do fornecedor.",
+      "tr": "",
+      "it": "Abbiamo già una conferma scritta dal fornitore.",
+      "choices": [
+        "Il fornitore ha rifiutato di scrivere.",
+        "Aspettiamo ancora la conferma.",
+        "Abbiamo già una conferma scritta dal fornitore."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        27.687,
+        30.594
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Davi",
+      "ru": "Você tem certeza desse número?",
+      "tr": "",
+      "it": "",
+      "prompt": "Esprimi cautela.",
+      "answer": "Não tenho certeza. Vou verificar a fonte antes de responder.",
+      "role": "D",
+      "cue": [
+        0.22,
+        12.864
+      ]
+    },
+    {
+      "who": "Lívia",
+      "ru": "Será que já receberam os materiais?",
+      "tr": "",
+      "it": "",
+      "prompt": "Formula una possibilità al passato.",
+      "answer": "É possível que já tenham recebido, mas ainda não confirmaram.",
+      "role": "L",
+      "cue": [
+        13.324,
+        25.506
+      ]
+    },
+    {
+      "who": "Renato",
+      "ru": "O relatório comprova o resultado?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica cosa dimostra e cosa no.",
+      "answer": "Comprova as entregas, mas não o uso posterior das ferramentas.",
+      "role": "R",
+      "cue": [
+        25.966,
+        38.911
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Como saber se a informação é confiável?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dai due verifiche.",
+      "answer": "Precisamos comparar com o documento original e confirmar a data.",
+      "role": "B",
+      "cue": [
+        39.371,
+        51.809
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Podemos publicar essa informação?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dai una risposta condizionata.",
+      "answer": "Só se a gente tiver uma confirmação suficiente.",
+      "role": "C",
+      "cue": [
+        52.269,
+        63.476
+      ]
+    }
+  ]
+}

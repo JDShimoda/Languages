@@ -1,0 +1,16 @@
+{
+  "title": "Três encontros, uma estrada",
+  "italianTitle": "Tre incontri, una strada",
+  "nativeTitle": "Três encontros, uma estrada",
+  "module": 30,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Dare istruzioni con infinitivo personale e sintetizzare l'avanzamento.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 19,
+    "palestra": 10,
+    "missione": 5
+  }
+}

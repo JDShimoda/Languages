@@ -1,0 +1,16 @@
+{
+  "title": "Uma hora que muda tudo",
+  "italianTitle": "Un'ora che cambia tutto",
+  "nativeTitle": "Uma hora que muda tudo",
+  "module": 4,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Fissare, spostare e confermare un appuntamento.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 14,
+    "palestra": 10,
+    "missione": 5
+  }
+}

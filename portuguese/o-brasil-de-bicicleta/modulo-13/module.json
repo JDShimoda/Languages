@@ -1,0 +1,16 @@
+{
+  "title": "A placa errada",
+  "italianTitle": "Il cartello sbagliato",
+  "nativeTitle": "A placa errada",
+  "module": 13,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Confermare, correggere e negare un'informazione.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 16,
+    "palestra": 10,
+    "missione": 5
+  }
+}

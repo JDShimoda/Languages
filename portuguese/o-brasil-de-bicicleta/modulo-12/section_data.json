@@ -1,0 +1,476 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Em Paraty, a organização preparou uma atividade de orientação no centro histórico, feita a pé para respeitar as ruas antigas e os pedestres. Cada equipe precisava pedir informações a dois comerciantes e explicar de volta o itinerário. A chuva fina deixava as pedras escorregadias.",
+      "tr": "",
+      "it": "A Paraty, l'organizzazione preparò un'attività di orientamento nel centro storico, da fare a piedi per rispettare le strade antiche e i pedoni. Ogni squadra doveva chiedere informazioni a due commercianti e spiegare poi l'itinerario. La pioggia leggera rendeva le pietre scivolose.",
+      "role": "N",
+      "cue": [
+        0.22,
+        16.924
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Vou mandar a primeira pista para vocês pelo aplicativo. Não enviem a resposta antes de conversar com os moradores. O objetivo é saber pedir e transmitir informações de um jeito que qualquer pessoa entenda.",
+      "tr": "",
+      "it": "Vi manderò il primo indizio tramite l'app. Non inviate la risposta prima di parlare con gli abitanti. L'obiettivo è sapere chiedere e trasmettere informazioni in modo comprensibile per tutti.",
+      "role": "D",
+      "cue": [
+        17.384,
+        31.564
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Caio, me passa o celular, por favor. Vou pedir a informação para aquela comerciante. André, se a gente se separar, eu te mando a localização. Não deixa de me responder, porque a internet aqui às vezes falha.",
+      "tr": "",
+      "it": "Caio, passami il cellulare, per favore. Chiederò l'informazione a quella commerciante. André, se ci separiamo ti mando la posizione. Non dimenticare di rispondermi, perché qui internet a volte non funziona.",
+      "role": "B",
+      "cue": [
+        32.024,
+        43.586
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Ela me disse que a Igreja de Santa Rita fica perto da água. Também explicou que o centro tem ruas que se parecem muito. Vou contar para o André antes de seguir, porque ele ficou esperando perto da praça.",
+      "tr": "",
+      "it": "Mi ha detto che la Chiesa di Santa Rita è vicino all'acqua. Ha anche spiegato che il centro ha strade molto simili. Lo racconterò ad André prima di proseguire, perché è rimasto ad aspettare vicino alla piazza.",
+      "role": "C",
+      "cue": [
+        44.046,
+        55.683
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Recebi sua mensagem. O comerciante aqui me deu outra informação: para chegar ao cais, a gente precisa passar por uma rua estreita e virar à direita. Vou mandar uma foto para vocês, assim todo mundo consegue encontrar.",
+      "tr": "",
+      "it": "Ho ricevuto il tuo messaggio. Il commerciante qui mi ha dato un'altra informazione: per arrivare al molo dobbiamo attraversare una strada stretta e girare a destra. Vi mando una foto, così tutti riescono a trovare il posto.",
+      "role": "M",
+      "cue": [
+        56.143,
+        69.812
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Os três se encontraram perto da água e explicaram o percurso a Davi sem olhar para a tela. Pela primeira vez, André percebeu que a organização media uma habilidade que usava todos os dias no trabalho: transformar uma informação recebida numa instrução clara.",
+      "tr": "",
+      "it": "I tre si incontrarono vicino all'acqua e spiegarono il percorso a Davi senza guardare lo schermo. Per la prima volta André si accorse che l'organizzazione misurava un'abilità che usava ogni giorno al lavoro: trasformare un'informazione ricevuta in un'istruzione chiara.",
+      "role": "N",
+      "cue": [
+        70.272,
+        85.2
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Me passa o celular, por favor.",
+      "tr": "",
+      "it": "Passami il cellulare, per favore.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.102
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu te mando a localização.",
+      "tr": "",
+      "it": "Ti mando la posizione.",
+      "role": "N",
+      "cue": [
+        2.562,
+        4.309
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ela me contou uma coisa.",
+      "tr": "",
+      "it": "Mi ha raccontato una cosa.",
+      "role": "N",
+      "cue": [
+        4.769,
+        6.413
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ele deu um conselho para mim.",
+      "tr": "",
+      "it": "Mi ha dato un consiglio.",
+      "role": "N",
+      "cue": [
+        6.873,
+        8.37
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não esqueça de me responder.",
+      "tr": "",
+      "it": "Non dimenticare di rispondermi.",
+      "role": "N",
+      "cue": [
+        8.83,
+        10.55
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vou explicar para vocês.",
+      "tr": "",
+      "it": "Vi spiegherò.",
+      "role": "N",
+      "cue": [
+        11.01,
+        12.662
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Você pode contar para ela?",
+      "tr": "",
+      "it": "Puoi dirlo a lei?",
+      "role": "N",
+      "cue": [
+        13.122,
+        14.797
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Já recebi sua mensagem.",
+      "tr": "",
+      "it": "Ho già ricevuto il tuo messaggio.",
+      "role": "N",
+      "cue": [
+        15.257,
+        17.015
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Manda um abraço para ele.",
+      "tr": "",
+      "it": "Mandagli un saluto.",
+      "role": "N",
+      "cue": [
+        17.475,
+        19.046
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu pedi uma informação.",
+      "tr": "",
+      "it": "Ho chiesto un'informazione.",
+      "role": "N",
+      "cue": [
+        19.506,
+        21.079
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quem te disse isso?",
+      "tr": "",
+      "it": "Chi te l'ha detto?",
+      "role": "N",
+      "cue": [
+        21.539,
+        22.911
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vou avisar todo mundo.",
+      "tr": "",
+      "it": "Avviserò tutti.",
+      "role": "N",
+      "cue": [
+        23.371,
+        24.919
+      ]
+    },
+    {
+      "who": "M11 · Richiamo",
+      "ru": "Eu deixei ela no quarto.",
+      "tr": "",
+      "it": "L'ho lasciata in camera (il portafoglio, carteira femminile).",
+      "role": "N",
+      "cue": [
+        25.379,
+        26.97
+      ]
+    },
+    {
+      "who": "M09 · Richiamo",
+      "ru": "Tem um tamanho maior?",
+      "tr": "",
+      "it": "C'è una misura più grande?",
+      "role": "N",
+      "cue": [
+        27.43,
+        28.797
+      ]
+    },
+    {
+      "who": "M05 · Richiamo",
+      "ru": "Precisei descansar um pouco.",
+      "tr": "",
+      "it": "Ho avuto bisogno di riposare un po'.",
+      "role": "N",
+      "cue": [
+        29.257,
+        31.185
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "O professor me deu um livro.",
+      "tr": "",
+      "it": "Il professore mi ha dato un libro.",
+      "choices": [
+        "Il professore ti ha dato un libro.",
+        "Il professore mi ha dato un libro.",
+        "Ho dato un libro al professore."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        0.22,
+        1.881
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu te avisei antes de sair.",
+      "tr": "",
+      "it": "Ti ho avvisato prima di uscire.",
+      "choices": [
+        "Ti avviserò dopo essere uscito.",
+        "Ti ho avvisato prima di uscire.",
+        "Mi hai avvisato dopo essere uscito."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        2.341,
+        4.13
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela explicou o problema para nós.",
+      "tr": "",
+      "it": "Ci ha spiegato il problema.",
+      "choices": [
+        "Ci ha spiegato il problema.",
+        "Ha spiegato il problema a lui.",
+        "Le abbiamo spiegato il problema."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        4.59,
+        6.612
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você vai mandar o arquivo para eles?",
+      "tr": "",
+      "it": "Invierai il file a loro?",
+      "choices": [
+        "Ti manderanno il file?",
+        "Invierai il file a loro?",
+        "Hai già inviato il file a noi?"
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        7.072,
+        9.258
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ele não me respondeu ontem.",
+      "tr": "",
+      "it": "Ieri non mi ha risposto.",
+      "choices": [
+        "Ieri non gli ho risposto.",
+        "Ieri non mi ha risposto.",
+        "Domani mi risponderà."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        9.718,
+        11.489
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Pedi ajuda para a gerente.",
+      "tr": "",
+      "it": "Ho chiesto aiuto alla responsabile.",
+      "choices": [
+        "Ho offerto aiuto alla responsabile.",
+        "Ho chiesto aiuto alla responsabile.",
+        "La responsabile mi ha chiesto aiuto."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        11.949,
+        13.523
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A gente contou a novidade para ela.",
+      "tr": "",
+      "it": "Le abbiamo raccontato la novità.",
+      "choices": [
+        "Le abbiamo raccontato la novità.",
+        "Ci ha raccontato la novità.",
+        "Abbiamo nascosto la novità a lei."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        13.983,
+        16.103
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você já recebeu a resposta deles?",
+      "tr": "",
+      "it": "Hai già ricevuto la loro risposta?",
+      "choices": [
+        "Hai ricevuto la nostra risposta?",
+        "Hai già risposto a loro?",
+        "Hai già ricevuto la loro risposta?"
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        16.563,
+        18.805
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Me explica como isso funciona.",
+      "tr": "",
+      "it": "Spiegami come funziona questo.",
+      "choices": [
+        "Spiegami come funziona questo.",
+        "Spiegagli come funziona questo.",
+        "Dimmi se questo funziona."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        19.265,
+        21.218
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Vou ligar para você mais tarde.",
+      "tr": "",
+      "it": "Ti chiamerò più tardi.",
+      "choices": [
+        "Ti chiamerò più tardi.",
+        "Mi chiamerai più tardi.",
+        "Ti ho chiamato prima."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        21.678,
+        23.361
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Davi",
+      "ru": "Você pode me enviar a lista amanhã?",
+      "tr": "",
+      "it": "",
+      "prompt": "Accetta e conferma che gliela invierai.",
+      "answer": "Claro, vou te mandar a lista amanhã.",
+      "role": "D",
+      "cue": [
+        0.22,
+        11.19
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Quem te contou essa notícia?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rispondi dicendo che te l'ha raccontata un collega.",
+      "answer": "Um colega me contou ontem.",
+      "role": "B",
+      "cue": [
+        11.65,
+        21.672
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Você já avisou os outros?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dì che li avviserai quando avrai la conferma.",
+      "answer": "Ainda não. Vou avisar todo mundo quando confirmar.",
+      "role": "J",
+      "cue": [
+        22.132,
+        33.731
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "O que o vendedor disse para vocês?",
+      "tr": "",
+      "it": "",
+      "prompt": "Riferisci che vi ha spiegato il funzionamento.",
+      "answer": "Ele explicou para nós como funciona.",
+      "role": "C",
+      "cue": [
+        34.191,
+        44.926
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Você pode mostrar esse documento para ela?",
+      "tr": "",
+      "it": "",
+      "prompt": "Accetta e dì quando glielo mostrerai.",
+      "answer": "Posso, vou mostrar para ela quando chegar.",
+      "role": "I",
+      "cue": [
+        45.386,
+        56.978
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Uma pergunta difícil",
+  "italianTitle": "Una domanda difficile",
+  "nativeTitle": "Uma pergunta difícil",
+  "module": 47,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Chiarire domande impreviste, esitare con naturalezza e correggersi.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 5,
+    "blocchi": 20,
+    "palestra": 10,
+    "missione": 5
+  }
+}

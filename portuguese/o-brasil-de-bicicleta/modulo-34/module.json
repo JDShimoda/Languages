@@ -1,0 +1,16 @@
+{
+  "title": "Uma regra para todos",
+  "italianTitle": "Una regola per tutti",
+  "nativeTitle": "Uma regra para todos",
+  "module": 34,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Comprendere e spiegare regole, divieti e forma passiva.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 21,
+    "palestra": 10,
+    "missione": 5
+  }
+}

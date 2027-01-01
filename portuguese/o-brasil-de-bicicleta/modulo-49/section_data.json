@@ -1,0 +1,542 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "A última etapa local começou cedo, num percurso autorizado na região de Florianópolis. Vento Sul seguiu o ritmo combinado, sem tentar recuperar segundos a qualquer custo. Horizonte completou a etapa alguns minutos antes, e as duas equipes chegaram ao ponto de controle sem ocorrências. Restava somar a pontuação esportiva aos critérios já publicados.",
+      "tr": "",
+      "it": "L'ultima tappa locale cominciò presto, su un percorso autorizzato nella regione di Florianópolis. Vento Sul seguì il ritmo concordato, senza cercare di recuperare secondi a qualsiasi costo. Horizonte concluse la tappa qualche minuto prima, e le due squadre arrivarono al controllo senza inconvenienti. Restava sommare i punti sportivi ai criteri già pubblicati.",
+      "role": "N",
+      "cue": [
+        0.22,
+        22.682
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "O resultado oficial está pronto. Horizonte terminou com 443 pontos e Vento Sul com 441. As duas equipes cumpriram os requisitos de segurança. Vento Sul recebe também o reconhecimento pela iniciativa de formação e conexão entre oficinas, enquanto Horizonte é a campeã da classificação geral.",
+      "tr": "",
+      "it": "Il risultato ufficiale è pronto. Horizonte ha terminato con 443 punti e Vento Sul con 441. Entrambe le squadre hanno rispettato i requisiti di sicurezza. Vento Sul riceve anche il riconoscimento per l'iniziativa di formazione e collegamento fra officine, mentre Horizonte è campionessa della classifica generale.",
+      "role": "D",
+      "cue": [
+        23.142,
+        43.882
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Quando entrei no desafio, achava que a melhor medida seria o número de pontos. Hoje consigo reconhecer que perdemos a classificação geral por dois pontos e que isso não apaga o trabalho feito. Aprendi a organizar melhor meu tempo, a ouvir outras pessoas e a enfrentar decisões difíceis sem desistir do meu objetivo.",
+      "tr": "",
+      "it": "Quando sono entrato nella sfida, pensavo che la misura migliore fosse il numero di punti. Oggi riesco a riconoscere che abbiamo perso la classifica generale per due punti e che ciò non cancella il lavoro fatto. Ho imparato a organizzare meglio il mio tempo, ad ascoltare altre persone e ad affrontare decisioni difficili senza rinunciare al mio obiettivo.",
+      "role": "M",
+      "cue": [
+        44.342,
+        61.934
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Foi uma competição de verdade, e estou muito feliz por termos vencido. Mas a nossa vitória não seria a mesma sem a equipe de vocês. Quero agradecer pela forma como resolvemos as divergências e confirmar que continuo interessada na proposta de colaboração.",
+      "tr": "",
+      "it": "È stata una vera gara, e sono molto felice che abbiamo vinto. Ma la nostra vittoria non sarebbe la stessa senza la vostra squadra. Voglio ringraziarvi per come abbiamo risolto le divergenze e confermare che sono tuttora interessata alla proposta di collaborazione.",
+      "role": "J",
+      "cue": [
+        62.394,
+        77.007
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Caio tirou uma fotografia das duas equipes juntas com autorização de todos. André não tentou fingir que a derrota não doía: por um momento, pensou nos pontos perdidos em São Paulo. Depois olhou para a lista de oficinas que continuariam em contato. Havia duas classificações diferentes na sua cabeça, e ele aceitava plenamente as duas.",
+      "tr": "",
+      "it": "Caio scattò una foto delle due squadre insieme con l'autorizzazione di tutti. André non cercò di fingere che la sconfitta non facesse male: per un momento pensò ai punti persi a San Paolo. Poi guardò la lista delle officine che sarebbero rimaste in contatto. Nella sua mente c'erano due classifiche diverse, e le accettava pienamente entrambe.",
+      "role": "N",
+      "cue": [
+        77.467,
+        97.72
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Para resumir, a experiência foi positiva.",
+      "tr": "",
+      "it": "Per riassumere, l'esperienza è stata positiva.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.96
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "No começo, eu pensava de outro modo.",
+      "tr": "",
+      "it": "All'inizio la pensavo diversamente.",
+      "role": "N",
+      "cue": [
+        3.42,
+        6.019
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ao longo do caminho, aprendi muito.",
+      "tr": "",
+      "it": "Lungo il percorso ho imparato molto.",
+      "role": "N",
+      "cue": [
+        6.479,
+        8.87
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O resultado foi melhor do que eu esperava.",
+      "tr": "",
+      "it": "Il risultato è stato migliore del previsto.",
+      "role": "N",
+      "cue": [
+        9.33,
+        11.77
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Perdemos por uma diferença pequena.",
+      "tr": "",
+      "it": "Abbiamo perso per una differenza minima.",
+      "role": "N",
+      "cue": [
+        12.23,
+        14.389
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A vitória foi merecida.",
+      "tr": "",
+      "it": "La vittoria è stata meritata.",
+      "role": "N",
+      "cue": [
+        14.849,
+        16.534
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O que mais gostei foi a colaboração.",
+      "tr": "",
+      "it": "Ciò che mi è piaciuto di più è stata la collaborazione.",
+      "role": "N",
+      "cue": [
+        16.994,
+        19.135
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não quero apagar as dificuldades.",
+      "tr": "",
+      "it": "Non voglio cancellare le difficoltà.",
+      "role": "N",
+      "cue": [
+        19.595,
+        21.794
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Foi importante reconhecer nossos erros.",
+      "tr": "",
+      "it": "È stato importante riconoscere i nostri errori.",
+      "role": "N",
+      "cue": [
+        22.254,
+        24.559
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se tivesse que fazer de novo, mudaria algumas coisas.",
+      "tr": "",
+      "it": "Se dovessi rifarlo, cambierei alcune cose.",
+      "role": "N",
+      "cue": [
+        25.019,
+        28.592
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O esforço valeu a pena.",
+      "tr": "",
+      "it": "Lo sforzo ne è valso la pena.",
+      "role": "N",
+      "cue": [
+        29.052,
+        30.767
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ainda temos muito a aprender.",
+      "tr": "",
+      "it": "Abbiamo ancora molto da imparare.",
+      "role": "N",
+      "cue": [
+        31.227,
+        33.044
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A diferença não muda o que realizamos.",
+      "tr": "",
+      "it": "La differenza non cambia ciò che abbiamo realizzato.",
+      "role": "N",
+      "cue": [
+        33.504,
+        35.917
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Estou feliz por termos conseguido terminar.",
+      "tr": "",
+      "it": "Sono felice che siamo riusciti a finire.",
+      "role": "N",
+      "cue": [
+        36.377,
+        38.903
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quero agradecer a quem participou.",
+      "tr": "",
+      "it": "Voglio ringraziare chi ha partecipato.",
+      "role": "N",
+      "cue": [
+        39.363,
+        41.413
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Gosto de relembrar o que aprendemos.",
+      "tr": "",
+      "it": "Mi piace ricordare ciò che abbiamo imparato.",
+      "role": "N",
+      "cue": [
+        41.873,
+        43.974
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vou relatar a experiência em poucas palavras.",
+      "tr": "",
+      "it": "Racconterò l'esperienza in poche parole.",
+      "role": "N",
+      "cue": [
+        44.434,
+        47.321
+      ]
+    },
+    {
+      "who": "M48 · Richiamo",
+      "ru": "A escolha depende das condições.",
+      "tr": "",
+      "it": "La scelta dipende dalle condizioni.",
+      "role": "N",
+      "cue": [
+        47.781,
+        50.114
+      ]
+    },
+    {
+      "who": "M46 · Richiamo",
+      "ru": "A solução proposta é simples.",
+      "tr": "",
+      "it": "La soluzione proposta è semplice.",
+      "role": "N",
+      "cue": [
+        50.574,
+        52.642
+      ]
+    },
+    {
+      "who": "M42 · Richiamo",
+      "ru": "Eu me arrependi de ter esperado tanto.",
+      "tr": "",
+      "it": "Mi sono pentito di aver aspettato tanto.",
+      "role": "N",
+      "cue": [
+        53.102,
+        55.623
+      ]
+    },
+    {
+      "who": "M35 · Richiamo",
+      "ru": "Preciso do protocolo de atendimento.",
+      "tr": "",
+      "it": "Ho bisogno del numero della pratica.",
+      "role": "N",
+      "cue": [
+        56.083,
+        58.272
+      ]
+    },
+    {
+      "who": "M19 · Richiamo",
+      "ru": "Não quero deixar para a última hora.",
+      "tr": "",
+      "it": "Non voglio aspettare l'ultimo minuto.",
+      "role": "N",
+      "cue": [
+        58.732,
+        60.82
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Ao longo do ano, ele mudou de ideia várias vezes.",
+      "tr": "",
+      "it": "Nel corso dell'anno ha cambiato idea varie volte.",
+      "choices": [
+        "Ha cambiato idea una sola volta.",
+        "Nel corso dell'anno ha cambiato idea varie volte.",
+        "Non ha mai cambiato idea."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        0.22,
+        3.46
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Perdemos por três pontos, mas cumprimos o objetivo.",
+      "tr": "",
+      "it": "Abbiamo perso di tre punti, ma raggiunto l'obiettivo.",
+      "choices": [
+        "Abbiamo vinto di tre punti.",
+        "Abbiamo perso di tre punti, ma raggiunto l'obiettivo.",
+        "Abbiamo perso senza raggiungere l'obiettivo."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        3.92,
+        7.44
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Estou satisfeita por termos concluído a tarefa.",
+      "tr": "",
+      "it": "Sono soddisfatta che abbiamo concluso il compito.",
+      "choices": [
+        "Sono soddisfatta perché abbiamo rinviato il compito.",
+        "Sono soddisfatta che abbiamo concluso il compito.",
+        "Sono insoddisfatta perché non abbiamo concluso."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        7.9,
+        10.768
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se tivesse outra oportunidade, me prepararia melhor.",
+      "tr": "",
+      "it": "Se avessi un'altra opportunità, mi preparerei meglio.",
+      "choices": [
+        "Se avessi un'altra opportunità, mi preparerei meglio.",
+        "Mi sono già preparato per un'altra opportunità.",
+        "Non accetterei un'altra opportunità."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        11.228,
+        14.423
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A vitória não apaga os problemas anteriores.",
+      "tr": "",
+      "it": "La vittoria non cancella i problemi precedenti.",
+      "choices": [
+        "I problemi hanno impedito la vittoria.",
+        "La vittoria cancella tutti i problemi precedenti.",
+        "La vittoria non cancella i problemi precedenti."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        14.883,
+        17.473
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O que mais aprendi foi a pedir ajuda.",
+      "tr": "",
+      "it": "Ciò che ho imparato di più è stato chiedere aiuto.",
+      "choices": [
+        "Ho imparato soltanto a rispondere.",
+        "Non ho imparato a chiedere aiuto.",
+        "Ciò che ho imparato di più è stato chiedere aiuto."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        17.933,
+        20.228
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Apesar do resultado, quero tentar novamente.",
+      "tr": "",
+      "it": "Nonostante il risultato, voglio riprovare.",
+      "choices": [
+        "Non voglio riprovare a causa del risultato.",
+        "Nonostante il risultato, voglio riprovare.",
+        "Il risultato non è ancora noto."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        20.688,
+        23.55
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "No início, achei que seria impossível.",
+      "tr": "",
+      "it": "All'inizio pensavo che sarebbe stato impossibile.",
+      "choices": [
+        "All'inizio pensavo che sarebbe stato impossibile.",
+        "Ora penso che sia impossibile.",
+        "All'inizio pensavo fosse facile."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        24.01,
+        26.559
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Reconhecer o erro ajudou a melhorar o trabalho.",
+      "tr": "",
+      "it": "Riconoscere l'errore ha aiutato a migliorare il lavoro.",
+      "choices": [
+        "Riconoscere l'errore ha impedito il lavoro.",
+        "L'errore ha migliorato il lavoro da solo.",
+        "Riconoscere l'errore ha aiutato a migliorare il lavoro."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        27.019,
+        29.586
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A experiência foi útil mesmo sem alcançar todas as metas.",
+      "tr": "",
+      "it": "L'esperienza è stata utile anche senza raggiungere tutti gli obiettivi.",
+      "choices": [
+        "Non è stata utile.",
+        "È stata utile perché tutti gli obiettivi sono stati raggiunti.",
+        "L'esperienza è stata utile anche senza raggiungere tutti gli obiettivi."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        30.046,
+        33.767
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Joana",
+      "ru": "Como você avalia o resultado?",
+      "tr": "",
+      "it": "",
+      "prompt": "Valuta positivi e negativi.",
+      "answer": "Perdemos por pouco, mas alcançamos outros objetivos importantes.",
+      "role": "J",
+      "cue": [
+        0.22,
+        12.932
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "O que faria diferente se começasse hoje?",
+      "tr": "",
+      "it": "",
+      "prompt": "Esprimi un'ipotesi.",
+      "answer": "Se começasse hoje, planejaria melhor os horários.",
+      "role": "B",
+      "cue": [
+        13.392,
+        25.637
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Qual foi sua melhor lembrança?",
+      "tr": "",
+      "it": "",
+      "prompt": "Racconta un episodio.",
+      "answer": "O que mais gostei foi conhecer pessoas que me ensinaram novas formas de trabalhar.",
+      "role": "C",
+      "cue": [
+        26.097,
+        38.844
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "O que aprendeu sobre a competição?",
+      "tr": "",
+      "it": "",
+      "prompt": "Sintetizza un insegnamento.",
+      "answer": "Aprendi que ganhar é importante, mas respeitar as regras também faz parte da vitória.",
+      "role": "D",
+      "cue": [
+        39.304,
+        53.29
+      ]
+    },
+    {
+      "who": "Lívia",
+      "ru": "O que ainda precisa melhorar?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica una difficoltà concreta.",
+      "answer": "Ainda preciso praticar mais e aprender a pedir ajuda quando não entendo.",
+      "role": "L",
+      "cue": [
+        53.75,
+        65.745
+      ]
+    }
+  ]
+}

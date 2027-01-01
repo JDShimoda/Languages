@@ -1,0 +1,16 @@
+{
+  "title": "Uma reclamação bem feita",
+  "italianTitle": "Un reclamo ben fatto",
+  "nativeTitle": "Uma reclamação bem feita",
+  "module": 35,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Presentare un reclamo cortese, chiedere riparazione e concordare una soluzione.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 22,
+    "palestra": 10,
+    "missione": 5
+  }
+}

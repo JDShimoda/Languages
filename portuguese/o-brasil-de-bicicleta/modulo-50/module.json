@@ -1,0 +1,16 @@
+{
+  "title": "O Brasil que fica",
+  "italianTitle": "Il Brasile che rimane",
+  "nativeTitle": "O Brasil que fica",
+  "module": 50,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Integrare comprensione, produzione, argomentazione e negoziazione in autonomia.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 20,
+    "palestra": 10,
+    "missione": 5
+  }
+}

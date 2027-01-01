@@ -1,0 +1,16 @@
+{
+  "title": "Notícias do caminho",
+  "italianTitle": "Notizie dal percorso",
+  "nativeTitle": "Notícias do caminho",
+  "module": 12,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Dare, ricevere e riferire informazioni a persone diverse.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 15,
+    "palestra": 10,
+    "missione": 5
+  }
+}

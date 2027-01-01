@@ -1,0 +1,16 @@
+{
+  "title": "Da avenida ao mar",
+  "italianTitle": "Dal viale al mare",
+  "nativeTitle": "Da avenida ao mar",
+  "module": 3,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Chiedere indicazioni, orientarsi e descrivere un percorso.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 14,
+    "palestra": 10,
+    "missione": 5
+  }
+}

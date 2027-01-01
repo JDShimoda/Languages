@@ -1,0 +1,16 @@
+{
+  "title": "O pneu vazio",
+  "italianTitle": "La gomma sgonfia",
+  "nativeTitle": "O pneu vazio",
+  "module": 7,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Spiegare un problema distinguendo azione conclusa e sfondo.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 14,
+    "palestra": 10,
+    "missione": 5
+  }
+}

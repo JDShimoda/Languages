@@ -1,0 +1,16 @@
+{
+  "title": "Pausa para respirar",
+  "italianTitle": "Una pausa per respirare",
+  "nativeTitle": "Pausa para respirar",
+  "module": 16,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Parlare di salute e benessere, dare istruzioni prudenti.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 16,
+    "palestra": 10,
+    "missione": 5
+  }
+}

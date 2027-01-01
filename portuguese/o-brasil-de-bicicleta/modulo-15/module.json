@@ -1,0 +1,16 @@
+{
+  "title": "Uma reserva para três",
+  "italianTitle": "Una prenotazione per tre",
+  "nativeTitle": "Uma reserva para três",
+  "module": 15,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Prenotare, modificare e organizzare spostamenti con servizi reali.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 18,
+    "palestra": 10,
+    "missione": 5
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "A equipe voltou à oficina de Nina. André queria consertar sozinho a bicicleta e provar que não dependia de ninguém. Na entrada, porém, encontrou Joana, capitã da equipe Horizonte, procurando uma ferramenta parecida com a que ele tinha na mochila.",
+      "tr": "",
+      "it": "La squadra tornò all'officina di Nina. André voleva riparare la bici da solo e dimostrare di non dipendere da nessuno. All'ingresso, però, incontrò Joana, capitana di Horizonte, che cercava un attrezzo simile a quello che lui aveva nello zaino.",
+      "role": "N",
+      "cue": [
+        0.22,
+        14.769
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Você pode me emprestar essa chave? Preciso apertar um parafuso, mas a minha ferramenta não serve. Não quero atrapalhar sua revisão. Se você estiver usando, eu posso esperar mais um pouco.",
+      "tr": "",
+      "it": "Puoi prestarmi questa chiave? Devo stringere una vite, ma il mio attrezzo non è adatto. Non voglio disturbare la tua revisione. Se la stai usando posso aspettare ancora un po'.",
+      "role": "J",
+      "cue": [
+        15.229,
+        25.7
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Claro, pega. Eu também preciso de ajuda com uma coisa. Você entende desses freios? Tenho que trocar uma peça antes da próxima prova, mas não tenho certeza de qual modelo devo comprar.",
+      "tr": "",
+      "it": "Certo, prendila. Anche io ho bisogno di aiuto con una cosa. Ne capisci di questi freni? Devo cambiare un pezzo prima della prossima prova, ma non sono sicuro di quale modello debba comprare.",
+      "role": "M",
+      "cue": [
+        26.16,
+        36.964
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Posso dar uma olhada, mas é melhor a Nina confirmar. A gente pode competir na estrada e continuar se ajudando fora dela. Uma bicicleta sem freio não é problema só de uma equipe. É problema de todo mundo.",
+      "tr": "",
+      "it": "Posso dare un'occhiata, ma è meglio che Nina confermi. Possiamo gareggiare sulla strada e continuare ad aiutarci fuori da essa. Una bici senza freno non è un problema di una sola squadra. È un problema di tutti.",
+      "role": "J",
+      "cue": [
+        37.424,
+        48.731
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Nina conferiu as duas bicicletas. Enquanto esperavam, André descobriu que Joana trabalhava como agente de saúde e organizava passeios de fim de semana. Horizonte já tinha experiência, mas também enfrentava dificuldades com dinheiro e tempo. Aquela rival começava a parecer menos distante.",
+      "tr": "",
+      "it": "Nina controllò le due bici. Mentre aspettavano, André scoprì che Joana lavorava come operatrice sanitaria e organizzava passeggiate nel fine settimana. Horizonte aveva già esperienza, ma affrontava anche difficoltà di denaro e tempo. Quella rivale cominciava a sembrare meno distante.",
+      "role": "N",
+      "cue": [
+        49.191,
+        67.146
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "A peça está disponível, mas vocês têm que testar os freios depois da troca. Posso mostrar como fazer. Se precisarem de mais alguma coisa, é só pedir.",
+      "tr": "",
+      "it": "Il pezzo è disponibile, ma dovete testare i freni dopo la sostituzione. Posso mostrarvi come fare. Se vi serve altro, basta chiedere.",
+      "role": "I",
+      "cue": [
+        67.606,
+        76.377
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Você pode me ajudar?",
+      "tr": "",
+      "it": "Puoi aiutarmi?",
+      "role": "N",
+      "cue": [
+        0.22,
+        1.531
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Preciso de uma ferramenta.",
+      "tr": "",
+      "it": "Ho bisogno di un attrezzo.",
+      "role": "N",
+      "cue": [
+        1.991,
+        3.703
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Você pode me emprestar isso?",
+      "tr": "",
+      "it": "Puoi prestarmi questo?",
+      "role": "N",
+      "cue": [
+        4.163,
+        5.853
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu também preciso de ajuda.",
+      "tr": "",
+      "it": "Anch'io ho bisogno di aiuto.",
+      "role": "N",
+      "cue": [
+        6.313,
+        8.11
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Tenho que resolver isso hoje.",
+      "tr": "",
+      "it": "Devo risolvere questo oggi.",
+      "role": "N",
+      "cue": [
+        8.57,
+        10.185
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A gente deve verificar primeiro.",
+      "tr": "",
+      "it": "Dovremmo controllare prima.",
+      "role": "N",
+      "cue": [
+        10.645,
+        12.581
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não quero atrapalhar.",
+      "tr": "",
+      "it": "Non voglio disturbare.",
+      "role": "N",
+      "cue": [
+        13.041,
+        14.545
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Posso esperar mais um pouco.",
+      "tr": "",
+      "it": "Posso aspettare ancora un po'.",
+      "role": "N",
+      "cue": [
+        15.005,
+        16.606
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "É melhor fazer assim.",
+      "tr": "",
+      "it": "È meglio fare così.",
+      "role": "N",
+      "cue": [
+        17.066,
+        18.552
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Posso dar uma olhada?",
+      "tr": "",
+      "it": "Posso dare un'occhiata?",
+      "role": "N",
+      "cue": [
+        19.012,
+        20.489
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não tenho certeza.",
+      "tr": "",
+      "it": "Non sono sicuro/a.",
+      "role": "N",
+      "cue": [
+        20.949,
+        22.307
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se precisar, é só pedir.",
+      "tr": "",
+      "it": "Se ti serve, basta chiedere.",
+      "role": "N",
+      "cue": [
+        22.767,
+        24.842
+      ]
+    },
+    {
+      "who": "M07 · Richiamo",
+      "ru": "Fiquei sem ouvir uma parte.",
+      "tr": "",
+      "it": "Non sono riuscito ad ascoltare una parte.",
+      "role": "N",
+      "cue": [
+        25.302,
+        27.011
+      ]
+    },
+    {
+      "who": "M05 · Richiamo",
+      "ru": "No fim, deu tudo certo.",
+      "tr": "",
+      "it": "Alla fine è andato tutto bene.",
+      "role": "N",
+      "cue": [
+        27.471,
+        29.456
+      ]
+    },
+    {
+      "who": "M01 · Richiamo",
+      "ru": "No meu tempo livre, gosto de pedalar.",
+      "tr": "",
+      "it": "Nel tempo libero mi piace pedalare.",
+      "role": "N",
+      "cue": [
+        29.916,
+        32.309
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Você deve levar o passaporte.",
+      "tr": "",
+      "it": "Dovresti portare il passaporto.",
+      "choices": [
+        "Dovresti portare il passaporto.",
+        "Non è necessario il passaporto.",
+        "Puoi lasciare il passaporto a casa."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.054
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu tenho que terminar hoje.",
+      "tr": "",
+      "it": "Devo finire oggi.",
+      "choices": [
+        "Vorrei finire domani.",
+        "Devo finire oggi.",
+        "Ho già finito oggi."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        2.514,
+        4.127
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Pode deixar comigo.",
+      "tr": "",
+      "it": "Lascia fare a me.",
+      "choices": [
+        "Devi farlo da solo.",
+        "Lascia fare a me.",
+        "Puoi lasciarlo lì."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        4.587,
+        5.864
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não precisa esperar por mim.",
+      "tr": "",
+      "it": "Non devi aspettarmi.",
+      "choices": [
+        "Non puoi aspettarmi.",
+        "Devi aspettarmi.",
+        "Non devi aspettarmi."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        6.324,
+        7.916
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela quer ajudar, mas não pode agora.",
+      "tr": "",
+      "it": "Vuole aiutare, ma adesso non può.",
+      "choices": [
+        "Non vuole aiutare adesso.",
+        "Vuole aiutare, ma adesso non può.",
+        "Può aiutare, ma non vuole."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        8.376,
+        10.723
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Precisamos de mais informação.",
+      "tr": "",
+      "it": "Abbiamo bisogno di più informazioni.",
+      "choices": [
+        "Abbiamo bisogno di più informazioni.",
+        "Dobbiamo fornire più informazioni.",
+        "Abbiamo già tutte le informazioni."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        11.183,
+        13.149
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "É melhor pedir antes de usar.",
+      "tr": "",
+      "it": "È meglio chiedere prima di usare.",
+      "choices": [
+        "Puoi usarlo senza chiedere.",
+        "È meglio chiedere prima di usare.",
+        "È meglio usare prima di chiedere."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        13.609,
+        15.544
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você poderia segurar esta bolsa?",
+      "tr": "",
+      "it": "Potresti tenere questa borsa?",
+      "choices": [
+        "Potresti comprare una borsa?",
+        "Potresti tenere questa borsa?",
+        "Potresti aprire questa borsa?"
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        16.004,
+        18.194
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu não tenho certeza se funciona.",
+      "tr": "",
+      "it": "Non sono sicuro che funzioni.",
+      "choices": [
+        "Sono sicuro che non funzioni.",
+        "Non sono sicuro che funzioni.",
+        "So come funziona."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        18.654,
+        20.85
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você não deve fazer isso sozinho.",
+      "tr": "",
+      "it": "Non dovresti farlo da solo.",
+      "choices": [
+        "Non dovresti farlo da solo.",
+        "Non hai bisogno di farlo.",
+        "Dovresti farlo da solo."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        21.31,
+        23.244
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Joana",
+      "ru": "Você pode me emprestar uma caneta?",
+      "tr": "",
+      "it": "",
+      "prompt": "Accetta e chiedi di restituirla dopo.",
+      "answer": "Claro. Só me devolve depois, por favor.",
+      "role": "J",
+      "cue": [
+        0.22,
+        12.219
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Você precisa de alguma coisa?",
+      "tr": "",
+      "it": "",
+      "prompt": "Chiedi aiuto per completare un modulo.",
+      "answer": "Sim. Você pode me ajudar a preencher este formulário?",
+      "role": "B",
+      "cue": [
+        12.679,
+        24.64
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "O que a gente deve fazer primeiro?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica una precauzione.",
+      "answer": "A gente deve verificar se tudo está funcionando.",
+      "role": "I",
+      "cue": [
+        25.1,
+        36.22
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Quer que eu faça isso sozinho?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rifiuta, proponi di farlo insieme.",
+      "answer": "Não precisa. Vamos fazer juntos.",
+      "role": "C",
+      "cue": [
+        36.68,
+        47.856
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Você tem certeza de que esse plano funciona?",
+      "tr": "",
+      "it": "",
+      "prompt": "Esprimi dubbio e proponi una verifica.",
+      "answer": "Ainda não tenho certeza. É melhor testar primeiro.",
+      "role": "D",
+      "cue": [
+        48.316,
+        61.099
+      ]
+    }
+  ]
+}

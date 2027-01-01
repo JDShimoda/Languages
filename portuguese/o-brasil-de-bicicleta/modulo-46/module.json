@@ -1,0 +1,16 @@
+{
+  "title": "O ensaio antes da chegada",
+  "italianTitle": "La prova prima dell'arrivo",
+  "nativeTitle": "O ensaio antes da chegada",
+  "module": 46,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Strutturare una presentazione breve chiara e concreta.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 5,
+    "blocchi": 20,
+    "palestra": 10,
+    "missione": 5
+  }
+}

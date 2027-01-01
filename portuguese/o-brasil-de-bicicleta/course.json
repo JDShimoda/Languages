@@ -1,0 +1,40 @@
+{
+  "title": "O Brasil de Bicicleta",
+  "nativeTitle": "O Brasil de Bicicleta",
+  "italianTitle": "Il Brasile in bicicletta",
+  "language": "Portoghese brasiliano",
+  "level": "A2+ – B1",
+  "modules": 50,
+  "modulesPlanned": 50,
+  "description": "André, Bia e Caio entrano nel Desafio Pedal por Pontes, un percorso a tappe in cinque incontri regionali attraverso il Brasile. È molto più di una classifica: ogni tappa assegna punti per orientamento, sicurezza e comunità. Un progetto di officine di comunità, rivalità sportiva e amicizia cambiano il significato della vittoria.",
+  "layout": "Languages 2.7 / Master editoriale 2.1",
+  "phases": [
+    {
+      "modules": [
+        1,
+        20
+      ]
+    },
+    {
+      "modules": [
+        21,
+        50
+      ]
+    }
+  ],
+  "finalAssessment": {
+    "path": "verifica-finale/index.html",
+    "type": "B1 orientativo, non certificazione"
+  },
+  "bonus": {
+    "module": 51,
+    "title": "Il romanzo completo",
+    "path": "modulo-51/index.html"
+  },
+  "novel": {
+    "module": 51,
+    "title": "Il romanzo completo",
+    "path": "modulo-51/index.html"
+  },
+  "mediaBase": "."
+}

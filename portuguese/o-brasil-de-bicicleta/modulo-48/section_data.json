@@ -1,0 +1,531 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Na véspera da última etapa, André caminhou até um ponto tranquilo perto da água. Joana estava ali com um caderno, organizando o retorno de Horizonte. A diferença de dois pontos continuava, e qualquer resultado ainda era possível. André perguntou o que ela esperava da próxima manhã.",
+      "tr": "",
+      "it": "Alla vigilia dell'ultima tappa André camminò fino a un luogo tranquillo vicino all'acqua. Joana era lì con un taccuino, organizzando il ritorno di Horizonte. Il divario di due punti rimaneva e ogni risultato era ancora possibile. André le chiese cosa si aspettasse dal mattino seguente.",
+      "role": "N",
+      "cue": [
+        0.22,
+        17.103
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Se eu estivesse no seu lugar, não mudaria a estratégia só por causa da pontuação. Recomendo que você siga o plano que combinou com a equipe. É importante que a gente termine em segurança e que cada pessoa saiba o que precisa fazer. O resto depende do dia.",
+      "tr": "",
+      "it": "Se fossi al tuo posto, non cambierei strategia solo per il punteggio. Ti consiglio di seguire il piano concordato con la squadra. È importante che finiamo in sicurezza e che ciascuno sappia cosa deve fare. Il resto dipende dalla giornata.",
+      "role": "J",
+      "cue": [
+        17.563,
+        31.662
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "É curioso ouvir isso de uma rival. Ainda quero ganhar, claro, mas prefiro chegar sabendo que não deixei ninguém para trás. Se o nosso plano funcionar bem, ótimo. Se não funcionar, vamos aprender para a próxima vez.",
+      "tr": "",
+      "it": "È curioso sentirlo dire da una rivale. Voglio ancora vincere, naturalmente, ma preferisco arrivare sapendo di non aver lasciato indietro nessuno. Se il nostro piano funzionerà bene, ottimo. Se non funzionerà, impareremo per la prossima volta.",
+      "role": "M",
+      "cue": [
+        32.122,
+        45.457
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Eu também quero ganhar. Não significa que eu deva torcer para que vocês tenham problemas. Depois do desafio, gostaria que as nossas equipes escolhessem uma forma de continuar trabalhando juntas. O que acha de uma reunião mensal, com um tema e uma tarefa bem definidos?",
+      "tr": "",
+      "it": "Anch'io voglio vincere. Non significa che io debba sperare che abbiate problemi. Dopo la sfida, vorrei che le nostre squadre scegliessero un modo per continuare a lavorare insieme. Cosa pensi di una riunione mensile, con un tema e un compito ben definiti?",
+      "role": "J",
+      "cue": [
+        45.917,
+        60.936
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Acho excelente. Podemos começar com a formação que estamos preparando. Seria bom que as pessoas das oficinas decidissem o conteúdo com a gente. Se a associação de São Paulo confirmar a sala, marcamos o primeiro encontro.",
+      "tr": "",
+      "it": "Penso sia eccellente. Possiamo cominciare con la formazione che stiamo preparando. Sarebbe bene che le persone delle officine decidessero il contenuto insieme a noi. Se l'associazione di San Paolo confermerà la sala, fisseremo il primo incontro.",
+      "role": "M",
+      "cue": [
+        61.396,
+        74.034
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Os dois se despediram sem fazer nenhum acordo sobre a competição. Na pista seriam adversários; depois, parceiros. O que André levou daquela conversa foi uma estratégia para além da linha de chegada: escolher um compromisso pequeno que pudesse cumprir e preparar as condições para mantê-lo.",
+      "tr": "",
+      "it": "I due si salutarono senza fare alcun accordo sulla gara. In pista sarebbero stati avversari; dopo, partner. Quello che André portò via da quella conversazione fu una strategia oltre il traguardo: scegliere un impegno piccolo che potesse rispettare e predisporre le condizioni per mantenerlo.",
+      "role": "N",
+      "cue": [
+        74.494,
+        91.19
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Se eu fosse você, conversaria com ela.",
+      "tr": "",
+      "it": "Se fossi in te, parlerei con lei.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.682
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Recomendo que você confirme o horário.",
+      "tr": "",
+      "it": "Ti consiglio di confermare l'orario.",
+      "role": "N",
+      "cue": [
+        3.142,
+        5.32
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "É importante que todos saibam o plano.",
+      "tr": "",
+      "it": "È importante che tutti conoscano il piano.",
+      "role": "N",
+      "cue": [
+        5.78,
+        8.096
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Seria bom que vocês chegassem mais cedo.",
+      "tr": "",
+      "it": "Sarebbe bene che arrivaste prima.",
+      "role": "N",
+      "cue": [
+        8.556,
+        10.983
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Prefiro evitar mudanças de última hora.",
+      "tr": "",
+      "it": "Preferisco evitare cambiamenti all'ultimo minuto.",
+      "role": "N",
+      "cue": [
+        11.443,
+        13.688
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A escolha depende das condições.",
+      "tr": "",
+      "it": "La scelta dipende dalle condizioni.",
+      "role": "N",
+      "cue": [
+        14.148,
+        16.48
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Sugiro que a gente comece com pouco.",
+      "tr": "",
+      "it": "Suggerisco di cominciare con poco.",
+      "role": "N",
+      "cue": [
+        16.94,
+        19.095
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não é necessário decidir tudo agora.",
+      "tr": "",
+      "it": "Non è necessario decidere tutto ora.",
+      "role": "N",
+      "cue": [
+        19.555,
+        21.905
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vale a pena preparar uma alternativa.",
+      "tr": "",
+      "it": "Vale la pena preparare un'alternativa.",
+      "role": "N",
+      "cue": [
+        22.365,
+        24.632
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se o plano não funcionar, vamos mudar.",
+      "tr": "",
+      "it": "Se il piano non funzionerà, cambieremo.",
+      "role": "N",
+      "cue": [
+        25.092,
+        27.692
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O que acha de marcar uma reunião?",
+      "tr": "",
+      "it": "Che ne pensi di fissare una riunione?",
+      "role": "N",
+      "cue": [
+        28.152,
+        30.351
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não aconselho tomar essa decisão sozinho.",
+      "tr": "",
+      "it": "Non consiglio di prendere questa decisione da solo.",
+      "role": "N",
+      "cue": [
+        30.811,
+        33.394
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu escolheria a opção mais simples.",
+      "tr": "",
+      "it": "Sceglierei l'opzione più semplice.",
+      "role": "N",
+      "cue": [
+        33.854,
+        36.019
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "É melhor esperar até ter uma resposta.",
+      "tr": "",
+      "it": "È meglio aspettare fino ad avere una risposta.",
+      "role": "N",
+      "cue": [
+        36.479,
+        38.946
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Posso me comprometer com uma vez por mês.",
+      "tr": "",
+      "it": "Posso impegnarmi una volta al mese.",
+      "role": "N",
+      "cue": [
+        39.406,
+        41.715
+      ]
+    },
+    {
+      "who": "M47 · Richiamo",
+      "ru": "Quer dizer que a data pode mudar?",
+      "tr": "",
+      "it": "Vuoi dire che la data può cambiare?",
+      "role": "N",
+      "cue": [
+        42.175,
+        44.18
+      ]
+    },
+    {
+      "who": "M45 · Richiamo",
+      "ru": "Segue em anexo o documento solicitado.",
+      "tr": "",
+      "it": "In allegato il documento richiesto.",
+      "role": "N",
+      "cue": [
+        44.64,
+        47.096
+      ]
+    },
+    {
+      "who": "M41 · Richiamo",
+      "ru": "Quero aprender para conseguir um emprego melhor.",
+      "tr": "",
+      "it": "Voglio imparare per ottenere un lavoro migliore.",
+      "role": "N",
+      "cue": [
+        47.556,
+        49.873
+      ]
+    },
+    {
+      "who": "M34 · Richiamo",
+      "ru": "O espaço é administrado pela comunidade.",
+      "tr": "",
+      "it": "Lo spazio è amministrato dalla comunità.",
+      "role": "N",
+      "cue": [
+        50.333,
+        52.786
+      ]
+    },
+    {
+      "who": "M18 · Richiamo",
+      "ru": "Eu me sinto frustrado.",
+      "tr": "",
+      "it": "Mi sento frustrato.",
+      "role": "N",
+      "cue": [
+        53.246,
+        54.865
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Se eu fosse você, pediria um orçamento antes.",
+      "tr": "",
+      "it": "Se fossi in te, chiederei prima un preventivo.",
+      "choices": [
+        "Ti ho chiesto un preventivo ieri.",
+        "Se fossi in te, pagherei prima.",
+        "Se fossi in te, chiederei prima un preventivo."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        0.22,
+        3.233
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Recomendo que ela chegue meia hora antes.",
+      "tr": "",
+      "it": "Consiglio che arrivi mezz'ora prima.",
+      "choices": [
+        "È arrivata mezz'ora prima.",
+        "Consiglio che arrivi mezz'ora dopo.",
+        "Consiglio che arrivi mezz'ora prima."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        3.693,
+        6.324
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Seria bom que o grupo tivesse mais tempo.",
+      "tr": "",
+      "it": "Sarebbe bene che il gruppo avesse più tempo.",
+      "choices": [
+        "Sarebbe bene che il gruppo avesse più tempo.",
+        "Il gruppo ha troppo tempo.",
+        "Il gruppo ha terminato in anticipo."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        6.784,
+        9.285
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "É melhor não confirmar até ler o contrato.",
+      "tr": "",
+      "it": "È meglio non confermare fino a leggere il contratto.",
+      "choices": [
+        "È meglio confermare prima di leggere.",
+        "Non dobbiamo leggere il contratto.",
+        "È meglio non confermare fino a leggere il contratto."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        9.745,
+        12.111
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O plano depende da disponibilidade de todos.",
+      "tr": "",
+      "it": "Il piano dipende dalla disponibilità di tutti.",
+      "choices": [
+        "Il piano dipende dalla disponibilità di tutti.",
+        "Il piano è indipendente dagli orari.",
+        "Tutti hanno già confermato."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        12.571,
+        15.275
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se a loja estiver fechada, compraremos amanhã.",
+      "tr": "",
+      "it": "Se il negozio sarà chiuso, compreremo domani.",
+      "choices": [
+        "Se il negozio sarà aperto, compreremo domani.",
+        "Se il negozio sarà chiuso, compreremo domani.",
+        "Abbiamo comprato ieri."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        15.735,
+        18.599
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Sugiro começar com um projeto pequeno.",
+      "tr": "",
+      "it": "Suggerisco di cominciare con un piccolo progetto.",
+      "choices": [
+        "Suggerisco di cominciare con un piccolo progetto.",
+        "Il progetto è già finito.",
+        "Suggerisco di interrompere il progetto."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        19.059,
+        21.385
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu não escolheria esse caminho sem verificar o mapa.",
+      "tr": "",
+      "it": "Non sceglierei quel percorso senza verificare la mappa.",
+      "choices": [
+        "Sceglierei il percorso senza mappa.",
+        "Non sceglierei quel percorso senza verificare la mappa.",
+        "Ho scelto il percorso ieri."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        21.845,
+        24.597
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Só posso assumir um compromisso por semana.",
+      "tr": "",
+      "it": "Posso prendere soltanto un impegno alla settimana.",
+      "choices": [
+        "Posso prendere soltanto un impegno alla settimana.",
+        "Non posso prendere impegni questa settimana.",
+        "Posso prendere impegni ogni giorno."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        25.057,
+        27.548
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O que acha de conversar antes da reunião?",
+      "tr": "",
+      "it": "Che ne pensi di parlare prima della riunione?",
+      "choices": [
+        "Hai parlato dopo la riunione?",
+        "Che ne pensi di parlare prima della riunione?",
+        "Che ne pensi di rinviare la riunione?"
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        28.008,
+        30.533
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Joana",
+      "ru": "O que faria no meu lugar?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dai un consiglio e una ragione.",
+      "answer": "Se eu fosse você, confirmaria as condições antes de aceitar.",
+      "role": "J",
+      "cue": [
+        0.22,
+        11.903
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Como podemos continuar depois do curso?",
+      "tr": "",
+      "it": "",
+      "prompt": "Proponi un piano sostenibile.",
+      "answer": "Sugiro que a gente converse em português duas vezes por semana.",
+      "role": "M",
+      "cue": [
+        12.363,
+        24.808
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "E se não tivermos tempo amanhã?",
+      "tr": "",
+      "it": "",
+      "prompt": "Proponi alternativa concreta.",
+      "answer": "Se não tivermos tempo, podemos marcar para sexta.",
+      "role": "B",
+      "cue": [
+        25.268,
+        36.734
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "O que considera importante neste trabalho?",
+      "tr": "",
+      "it": "",
+      "prompt": "Usa é importante que.",
+      "answer": "É importante que cada pessoa saiba usar as ferramentas.",
+      "role": "I",
+      "cue": [
+        37.194,
+        49.491
+      ]
+    },
+    {
+      "who": "Lívia",
+      "ru": "Você pode assumir mais uma tarefa?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rispondi con un limite realistico.",
+      "answer": "Posso ajudar uma vez por semana, mas não todos os dias.",
+      "role": "L",
+      "cue": [
+        49.951,
+        62.064
+      ]
+    }
+  ]
+}

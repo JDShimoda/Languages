@@ -1,0 +1,16 @@
+{
+  "title": "Uma cidade no alto",
+  "italianTitle": "Una città in alto",
+  "nativeTitle": "Uma cidade no alto",
+  "module": 21,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Esprimere opinioni motivate e accordo/disaccordo con tatto.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 19,
+    "palestra": 10,
+    "missione": 5
+  }
+}

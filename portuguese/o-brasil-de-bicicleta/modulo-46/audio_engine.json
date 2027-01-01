@@ -1,0 +1,53 @@
+{
+  "engine": "Brazilian Portuguese: Kokoro-82M 1.0 pf_dora/pm_alex/pm_santa and Piper TTS 1.9.3 pt_BR",
+  "voiceProfiles": {
+    "N": [
+      "cadu",
+      0
+    ],
+    "M": [
+      "jeff",
+      0
+    ],
+    "D": [
+      "edresson",
+      0
+    ],
+    "B": [
+      "Kokoro pf_dora",
+      0.0
+    ],
+    "J": [
+      "Kokoro pf_dora",
+      -1.6
+    ],
+    "I": [
+      "Kokoro pf_dora",
+      1.5
+    ],
+    "L": [
+      "Kokoro pf_dora",
+      3.0
+    ],
+    "H": [
+      "Kokoro pf_dora",
+      -3.2
+    ],
+    "F": [
+      "Kokoro pf_dora",
+      4.6
+    ],
+    "C": [
+      "Kokoro pm_alex",
+      0.0
+    ],
+    "R": [
+      "Kokoro pm_santa",
+      0.0
+    ]
+  },
+  "lengthScale": 1.0,
+  "extraPitchProfiles": "fixed synthetic, role-specific dimensions at unchanged tempo. 1 documented BR female voice + 5 synthetic role timbre variations; 2 distinct BR male Kokoro voices, 3 distinct BR Piper models. No per-role engine switching.",
+  "sampleRate": 22050,
+  "kokoroSpeed": 1.0
+}

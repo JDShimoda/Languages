@@ -1,0 +1,16 @@
+{
+  "title": "A voz do Nordeste",
+  "italianTitle": "La voce del Nordest",
+  "nativeTitle": "A voz do Nordeste",
+  "module": 31,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Riferire messaggi e ricostruire informazioni con il discorso indiretto.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 22,
+    "palestra": 10,
+    "missione": 5
+  }
+}

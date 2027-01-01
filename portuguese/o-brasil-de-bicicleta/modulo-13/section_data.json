@@ -1,0 +1,487 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Na manhã seguinte, a etapa de bicicleta saiu do centro urbano por uma rota indicada no regulamento. Num cruzamento, Caio apontou para uma placa verde. Bia consultou o mapa e estranhou a direção: a seta parecia apontar para uma estrada de serviço, não para o percurso autorizado.",
+      "tr": "",
+      "it": "La mattina dopo, la tappa in bicicletta uscì dal centro urbano attraverso una rotta indicata nel regolamento. A un incrocio Caio indicò un cartello verde. Bia consultò la mappa ed ebbe dubbi sulla direzione: la freccia sembrava puntare verso una strada di servizio, non verso il percorso autorizzato.",
+      "role": "N",
+      "cue": [
+        0.22,
+        16.81
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Eu acho que a gente vira aqui. A placa é da mesma cor das anteriores. Você não viu a indicação no aplicativo? Não me parece que seja um desvio.",
+      "tr": "",
+      "it": "Credo che giriamo qui. Il cartello è dello stesso colore dei precedenti. Non hai visto l'indicazione nell'app? Non mi sembra che sia una deviazione.",
+      "role": "C",
+      "cue": [
+        17.27,
+        25.937
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Não, eu conferi duas vezes. A seta no mapa aponta para a esquerda, mas essa placa aponta para a direita. Posso estar enganada, por isso prefiro confirmar com Davi antes de seguir. Não quero que a gente entre numa área fechada.",
+      "tr": "",
+      "it": "No, ho controllato due volte. La freccia sulla mappa indica a sinistra, questa invece a destra. Potrei sbagliarmi, perciò preferisco confermare con Davi prima di proseguire. Non voglio che entriamo in un'area chiusa.",
+      "role": "B",
+      "cue": [
+        26.397,
+        38.859
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Vamos parar aqui e tirar uma foto sem bloquear a passagem. Caio, não apaga aquela mensagem; ela mostra o horário em que a gente recebeu a instrução. Bia, manda a fotografia para o Davi e pergunta se houve mudança de rota.",
+      "tr": "",
+      "it": "Fermiamoci qui e facciamo una foto senza bloccare il passaggio. Caio, non cancellare quel messaggio; mostra l'orario in cui abbiamo ricevuto l'istruzione. Bia, manda la fotografia a Davi e chiedi se il percorso è cambiato.",
+      "role": "M",
+      "cue": [
+        39.319,
+        53.662
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Vocês fizeram certo em perguntar. A placa foi virada durante a noite, provavelmente pelo vento ou por alguém que passou. O percurso correto é o da esquerda. Vou corrigir a sinalização e avisar todas as equipes. Obrigado pela informação.",
+      "tr": "",
+      "it": "Avete fatto bene a chiedere. Il cartello è stato girato durante la notte, probabilmente dal vento o da qualcuno che è passato. La rotta corretta è a sinistra. Correggerò la segnaletica e avviserò tutte le squadre. Grazie per l'informazione.",
+      "role": "D",
+      "cue": [
+        54.122,
+        71.024
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Caio ficou vermelho, mas admitiu que tinha se precipitado. Bia não fez nenhuma piada. A equipe retomou o percurso com alguns minutos de atraso e recebeu o ponto de orientação, além de uma mensagem de agradecimento pela prevenção de um risco para os outros.",
+      "tr": "",
+      "it": "Caio arrossì, ma ammise di essersi precipitato. Bia non fece nessuna battuta. La squadra riprese il percorso con qualche minuto di ritardo e ricevette il punto di orientamento, oltre a un ringraziamento per aver prevenuto un rischio agli altri.",
+      "role": "N",
+      "cue": [
+        71.484,
+        86.69
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Eu posso estar enganado.",
+      "tr": "",
+      "it": "Potrei sbagliarmi.",
+      "role": "N",
+      "cue": [
+        0.22,
+        1.877
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não me parece correto.",
+      "tr": "",
+      "it": "Non mi sembra corretto.",
+      "role": "N",
+      "cue": [
+        2.337,
+        3.878
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Conferi duas vezes.",
+      "tr": "",
+      "it": "Ho controllato due volte.",
+      "role": "N",
+      "cue": [
+        4.338,
+        5.99
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Você não viu a mensagem?",
+      "tr": "",
+      "it": "Non hai visto il messaggio?",
+      "role": "N",
+      "cue": [
+        6.45,
+        8.082
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Prefiro confirmar primeiro.",
+      "tr": "",
+      "it": "Preferisco confermare prima.",
+      "role": "N",
+      "cue": [
+        8.542,
+        10.167
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não apaga essa mensagem.",
+      "tr": "",
+      "it": "Non cancellare questo messaggio.",
+      "role": "N",
+      "cue": [
+        10.627,
+        12.38
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Pode me corrigir se eu errar.",
+      "tr": "",
+      "it": "Puoi correggermi se sbaglio.",
+      "role": "N",
+      "cue": [
+        12.84,
+        14.642
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Foi um engano.",
+      "tr": "",
+      "it": "È stato un equivoco.",
+      "role": "N",
+      "cue": [
+        15.102,
+        16.412
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A informação está desatualizada.",
+      "tr": "",
+      "it": "L'informazione è obsoleta.",
+      "role": "N",
+      "cue": [
+        16.872,
+        18.922
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vou avisar se houver mudança.",
+      "tr": "",
+      "it": "Avviserò se ci saranno cambiamenti.",
+      "role": "N",
+      "cue": [
+        19.382,
+        21.363
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A gente fez certo em verificar.",
+      "tr": "",
+      "it": "Abbiamo fatto bene a verificare.",
+      "role": "N",
+      "cue": [
+        21.823,
+        23.824
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Obrigado por me avisar.",
+      "tr": "",
+      "it": "Grazie per avermi avvisato.",
+      "role": "N",
+      "cue": [
+        24.284,
+        25.798
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ele negou ter recebido o aviso.",
+      "tr": "",
+      "it": "Ha negato di aver ricevuto l'avviso.",
+      "role": "N",
+      "cue": [
+        26.258,
+        28.201
+      ]
+    },
+    {
+      "who": "M12 · Richiamo",
+      "ru": "Ela me contou uma coisa.",
+      "tr": "",
+      "it": "Mi ha raccontato una cosa.",
+      "role": "N",
+      "cue": [
+        28.661,
+        30.305
+      ]
+    },
+    {
+      "who": "M10 · Richiamo",
+      "ru": "Aquele vem com acessórios.",
+      "tr": "",
+      "it": "Quello comprende accessori.",
+      "role": "N",
+      "cue": [
+        30.765,
+        32.652
+      ]
+    },
+    {
+      "who": "M06 · Richiamo",
+      "ru": "Eu passava horas estudando.",
+      "tr": "",
+      "it": "Trascorrevo ore a studiare.",
+      "role": "N",
+      "cue": [
+        33.112,
+        35.048
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Não me disseram nada sobre a mudança.",
+      "tr": "",
+      "it": "Non mi hanno detto niente del cambiamento.",
+      "choices": [
+        "Non mi hanno detto niente del cambiamento.",
+        "Mi hanno spiegato il cambiamento.",
+        "Non ho detto niente del cambiamento."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.453
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ele se enganou na data.",
+      "tr": "",
+      "it": "Ha sbagliato la data.",
+      "choices": [
+        "Ha confermato la data.",
+        "Ha sbagliato la data.",
+        "Ha cambiato la data."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        2.913,
+        4.481
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Me fala se eu estiver errado.",
+      "tr": "",
+      "it": "Dimmelo se sto sbagliando.",
+      "choices": [
+        "Dimmelo se sto sbagliando.",
+        "Parlami anche se hai torto.",
+        "Dimmi che ho ragione."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        4.941,
+        6.766
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não apague esse arquivo.",
+      "tr": "",
+      "it": "Non cancellare questo file.",
+      "choices": [
+        "Non aprire questo file.",
+        "Cancella questo file.",
+        "Non cancellare questo file."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        7.226,
+        8.764
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela me avisou antes da reunião.",
+      "tr": "",
+      "it": "Mi ha avvisato prima della riunione.",
+      "choices": [
+        "Mi ha avvisato prima della riunione.",
+        "Mi avviserà durante la riunione.",
+        "L'ho avvisata dopo la riunione."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        9.224,
+        11.158
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O endereço já foi corrigido.",
+      "tr": "",
+      "it": "L'indirizzo è già stato corretto.",
+      "choices": [
+        "L'indirizzo è stato cancellato.",
+        "L'indirizzo deve ancora essere corretto.",
+        "L'indirizzo è già stato corretto."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        11.618,
+        13.558
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não parece que o preço aumentou.",
+      "tr": "",
+      "it": "Non sembra che il prezzo sia aumentato.",
+      "choices": [
+        "Non sembra che il prezzo sia aumentato.",
+        "È sicuro che il prezzo sia sceso.",
+        "Sembra che il prezzo sia aumentato."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        14.018,
+        16.028
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Prefiro não confirmar sem verificar.",
+      "tr": "",
+      "it": "Preferisco non confermare senza controllare.",
+      "choices": [
+        "Ho già confermato dopo aver controllato.",
+        "Preferisco confermare senza controllare.",
+        "Preferisco non confermare senza controllare."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        16.488,
+        18.614
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eles se esqueceram de avisar a gente.",
+      "tr": "",
+      "it": "Si sono dimenticati di avvisarci.",
+      "choices": [
+        "Si sono dimenticati di avvisarci.",
+        "Ci hanno avvisato in anticipo.",
+        "Ci siamo dimenticati di avvisarli."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        19.074,
+        21.148
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você percebeu a diferença entre as duas placas?",
+      "tr": "",
+      "it": "Hai notato la differenza tra i due cartelli?",
+      "choices": [
+        "Hai visto uno solo dei cartelli?",
+        "Hai notato la differenza tra i due cartelli?",
+        "Hai cambiato entrambi i cartelli?"
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        21.608,
+        24.454
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Joana",
+      "ru": "Tem certeza de que o endereço está correto?",
+      "tr": "",
+      "it": "",
+      "prompt": "Esprimi dubbio e proponi controllo.",
+      "answer": "Posso estar enganado. Vou conferir no aplicativo.",
+      "role": "J",
+      "cue": [
+        0.22,
+        12.595
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Por que você não me avisou?",
+      "tr": "",
+      "it": "",
+      "prompt": "Ammetti un errore e ripara.",
+      "answer": "Desculpa, eu me esqueci. Vou avisar agora.",
+      "role": "B",
+      "cue": [
+        13.055,
+        24.842
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "A gente pode apagar essa mensagem?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rifiuta, spiegando l'utilità.",
+      "answer": "É melhor não apagar, porque ela serve de comprovante.",
+      "role": "C",
+      "cue": [
+        25.302,
+        37.046
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Alguém verificou a rota?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega cosa hai controllato due volte.",
+      "answer": "Sim, conferi o mapa e a placa duas vezes.",
+      "role": "D",
+      "cue": [
+        37.506,
+        48.965
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Você tem certeza que essa peça serve?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dì che preferisci confermare con una persona esperta.",
+      "answer": "Ainda não. Prefiro confirmar com a mecânica.",
+      "role": "I",
+      "cue": [
+        49.425,
+        61.421
+      ]
+    }
+  ]
+}

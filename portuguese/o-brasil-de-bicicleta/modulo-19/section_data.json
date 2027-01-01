@@ -1,0 +1,487 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Depois da segunda região, Davi informou que todas as equipes precisavam entregar um relatório de atividades antes do encontro em Minas Gerais. O prazo era sexta-feira. Bia tinha começado a organizar as despesas, Caio ainda estava editando as fotos e André ficou responsável por verificar os formulários.",
+      "tr": "",
+      "it": "Dopo la seconda regione Davi comunicò che tutte le squadre dovevano consegnare un rapporto sulle attività prima dell'incontro in Minas Gerais. La scadenza era venerdì. Bia aveva iniziato a organizzare le spese, Caio stava ancora montando le foto e André si incaricò di controllare i moduli.",
+      "role": "N",
+      "cue": [
+        0.22,
+        18.246
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Acabei de juntar as notas fiscais. Falta conferir duas despesas e colocar o total na planilha. Se a gente dividir as tarefas agora, termina até quinta à noite, sem trabalhar no último minuto.",
+      "tr": "",
+      "it": "Ho appena riunito i documenti fiscali. Manca il controllo di due spese e l'inserimento del totale nel foglio. Se dividiamo le attività adesso finiremo entro giovedì sera, senza lavorare all'ultimo minuto.",
+      "role": "B",
+      "cue": [
+        18.706,
+        29.885
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Eu comecei a selecionar as fotos ontem, mas continuei trabalhando até tarde e ainda não terminei. Posso entregar a primeira parte hoje e a segunda amanhã. Não quero prejudicar o relatório porque prometi uma coisa que não consigo cumprir.",
+      "tr": "",
+      "it": "Ho cominciato a selezionare le foto ieri, ma ho continuato a lavorare fino a tardi e non ho ancora finito. Posso consegnare la prima parte oggi e la seconda domani. Non voglio danneggiare il rapporto perché ho promesso qualcosa che non riesco a mantenere.",
+      "role": "C",
+      "cue": [
+        30.345,
+        44.109
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Perfeito. Enquanto isso, eu vou verificar os formulários e anotar o que está faltando. Quando eu acabar, a gente faz uma revisão juntos. Não precisamos mandar antes do prazo só para ter a sensação de que acabou.",
+      "tr": "",
+      "it": "Perfetto. Nel frattempo controllerò i moduli e annoterò ciò che manca. Quando avrò finito faremo una revisione insieme. Non dobbiamo inviare prima della scadenza solo per avere la sensazione di aver finito.",
+      "role": "M",
+      "cue": [
+        44.569,
+        57.161
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Na quinta, Bia encontrou uma diferença de vinte reais entre duas linhas da planilha. Caio consultou os comprovantes e identificou uma despesa lançada duas vezes. André corrigiu o total e escreveu uma nota de revisão. Só depois de conferir os três documentos decidiram enviar o relatório.",
+      "tr": "",
+      "it": "Giovedì Bia trovò una differenza di venti reais tra due righe del foglio. Caio consultò le ricevute e individuò una spesa inserita due volte. André corresse il totale e scrisse una nota di revisione. Solo dopo aver controllato i tre documenti decisero di inviare il rapporto.",
+      "role": "N",
+      "cue": [
+        57.621,
+        74.781
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Recebi o relatório e os anexos. Está tudo certo. Obrigado por não deixar para a última hora. A classificação da segunda região será publicada amanhã de manhã.",
+      "tr": "",
+      "it": "Ho ricevuto il rapporto e gli allegati. È tutto corretto. Grazie per non aver aspettato l'ultimo minuto. La classifica della seconda regione verrà pubblicata domani mattina.",
+      "role": "D",
+      "cue": [
+        75.241,
+        87.764
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Acabei de terminar essa parte.",
+      "tr": "",
+      "it": "Ho appena terminato questa parte.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.293
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Comecei a organizar ontem.",
+      "tr": "",
+      "it": "Ho cominciato a organizzare ieri.",
+      "role": "N",
+      "cue": [
+        2.753,
+        4.462
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ainda estou trabalhando nisso.",
+      "tr": "",
+      "it": "Ci sto ancora lavorando.",
+      "role": "N",
+      "cue": [
+        4.922,
+        6.779
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Falta conferir dois dados.",
+      "tr": "",
+      "it": "Mancano da controllare due dati.",
+      "role": "N",
+      "cue": [
+        7.239,
+        9.188
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A gente precisa dividir as tarefas.",
+      "tr": "",
+      "it": "Dobbiamo dividerci le attività.",
+      "role": "N",
+      "cue": [
+        9.648,
+        11.947
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Qual é o prazo de entrega?",
+      "tr": "",
+      "it": "Qual è la scadenza di consegna?",
+      "role": "N",
+      "cue": [
+        12.407,
+        14.167
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vou entregar até quinta.",
+      "tr": "",
+      "it": "Consegnerò entro giovedì.",
+      "role": "N",
+      "cue": [
+        14.627,
+        16.377
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não quero deixar para a última hora.",
+      "tr": "",
+      "it": "Non voglio aspettare l'ultimo minuto.",
+      "role": "N",
+      "cue": [
+        16.837,
+        18.925
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Posso ficar responsável por isso.",
+      "tr": "",
+      "it": "Posso occuparmi di questo.",
+      "role": "N",
+      "cue": [
+        19.385,
+        21.245
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vamos revisar juntos.",
+      "tr": "",
+      "it": "Rivediamo insieme.",
+      "role": "N",
+      "cue": [
+        21.705,
+        23.156
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Encontrei uma diferença no total.",
+      "tr": "",
+      "it": "Ho trovato una differenza nel totale.",
+      "role": "N",
+      "cue": [
+        23.616,
+        25.662
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Já enviei os anexos.",
+      "tr": "",
+      "it": "Ho già inviato gli allegati.",
+      "role": "N",
+      "cue": [
+        26.122,
+        27.715
+      ]
+    },
+    {
+      "who": "M18 · Richiamo",
+      "ru": "Não fique bravo comigo.",
+      "tr": "",
+      "it": "Non arrabbiarti con me.",
+      "role": "N",
+      "cue": [
+        28.175,
+        29.761
+      ]
+    },
+    {
+      "who": "M16 · Richiamo",
+      "ru": "Tenho uma consulta marcada.",
+      "tr": "",
+      "it": "Ho una visita fissata.",
+      "role": "N",
+      "cue": [
+        30.221,
+        31.946
+      ]
+    },
+    {
+      "who": "M12 · Richiamo",
+      "ru": "Ela me contou uma coisa.",
+      "tr": "",
+      "it": "Mi ha raccontato una cosa.",
+      "role": "N",
+      "cue": [
+        32.406,
+        34.05
+      ]
+    },
+    {
+      "who": "M05 · Richiamo",
+      "ru": "Eles chegaram antes da gente.",
+      "tr": "",
+      "it": "Sono arrivati prima di noi.",
+      "role": "N",
+      "cue": [
+        34.51,
+        36.292
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Acabei de receber o resultado.",
+      "tr": "",
+      "it": "Ho appena ricevuto il risultato.",
+      "choices": [
+        "Sto per ricevere il risultato.",
+        "Ricevo sempre il risultato.",
+        "Ho appena ricevuto il risultato."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.251
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela começou a preparar o jantar.",
+      "tr": "",
+      "it": "Ha cominciato a preparare la cena.",
+      "choices": [
+        "Ha cominciato a preparare la cena.",
+        "Ha finito di preparare la cena.",
+        "Ha smesso di preparare la cena."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        2.711,
+        4.705
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Continuamos trabalhando até as seis.",
+      "tr": "",
+      "it": "Abbiamo continuato a lavorare fino alle sei.",
+      "choices": [
+        "Abbiamo smesso prima delle sei.",
+        "Abbiamo cominciato a lavorare alle sei.",
+        "Abbiamo continuato a lavorare fino alle sei."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        5.165,
+        7.348
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ainda falta enviar a última página.",
+      "tr": "",
+      "it": "Manca ancora l'invio dell'ultima pagina.",
+      "choices": [
+        "Manca la prima pagina.",
+        "L'ultima pagina è già stata inviata.",
+        "Manca ancora l'invio dell'ultima pagina."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        7.808,
+        10.227
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Preciso entregar o trabalho até amanhã.",
+      "tr": "",
+      "it": "Devo consegnare il lavoro entro domani.",
+      "choices": [
+        "Devo iniziare il lavoro domani.",
+        "Devo consegnare il lavoro entro domani.",
+        "Posso consegnare dopo domani."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        10.687,
+        12.797
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não vou conseguir cumprir o prazo.",
+      "tr": "",
+      "it": "Non riuscirò a rispettare la scadenza.",
+      "choices": [
+        "Non riuscirò a rispettare la scadenza.",
+        "Ho rispettato la scadenza.",
+        "Non voglio conoscere la scadenza."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        13.257,
+        15.208
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela ficou responsável pelas compras.",
+      "tr": "",
+      "it": "Si è incaricata degli acquisti.",
+      "choices": [
+        "Ha smesso di occuparsi degli acquisti.",
+        "Si è dimenticata degli acquisti.",
+        "Si è incaricata degli acquisti."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        15.668,
+        17.979
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O cliente já recebeu os dois arquivos.",
+      "tr": "",
+      "it": "Il cliente ha già ricevuto entrambi i file.",
+      "choices": [
+        "Il cliente non ha ricevuto i file.",
+        "Il cliente ha ricevuto un solo file.",
+        "Il cliente ha già ricevuto entrambi i file."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        18.439,
+        20.849
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A gente terminou sem revisar.",
+      "tr": "",
+      "it": "Abbiamo finito senza rivedere.",
+      "choices": [
+        "Abbiamo rivisto prima di finire.",
+        "Abbiamo finito senza rivedere.",
+        "Non abbiamo ancora finito."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        21.309,
+        23.122
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Vou conferir os números antes de enviar.",
+      "tr": "",
+      "it": "Controllerò i numeri prima di inviare.",
+      "choices": [
+        "Ho inviato i numeri senza controllarli.",
+        "Controllerò i numeri prima di inviare.",
+        "Invierò i numeri prima di controllarli."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        23.582,
+        25.773
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Bia",
+      "ru": "Qual parte você já terminou?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dì cosa hai appena fatto e cosa manca.",
+      "answer": "Acabei de conferir os dados. Falta revisar a última página.",
+      "role": "B",
+      "cue": [
+        0.22,
+        12.692
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Você consegue cumprir o prazo?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rispondi con una proposta realistica.",
+      "answer": "Consigo se dividir o trabalho em duas partes.",
+      "role": "C",
+      "cue": [
+        13.152,
+        24.388
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Quando vocês vão entregar o relatório?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica una scadenza e una verifica prima.",
+      "answer": "Até quinta à noite, depois de conferir as despesas.",
+      "role": "D",
+      "cue": [
+        24.848,
+        36.421
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Você quer que eu cuide dessa tarefa?",
+      "tr": "",
+      "it": "",
+      "prompt": "Accetta e spiega quale parte farai tu.",
+      "answer": "Sim, por favor. Eu vou ficar responsável pela revisão.",
+      "role": "I",
+      "cue": [
+        36.881,
+        49.225
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "O que ainda está faltando?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dì quali due documenti mancano.",
+      "answer": "Ainda faltam os comprovantes de pagamento e a confirmação.",
+      "role": "J",
+      "cue": [
+        49.685,
+        61.045
+      ]
+    }
+  ]
+}

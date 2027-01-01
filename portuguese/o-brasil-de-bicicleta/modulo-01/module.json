@@ -1,0 +1,16 @@
+{
+  "title": "A largada começa aqui",
+  "italianTitle": "La partenza comincia qui",
+  "nativeTitle": "A largada começa aqui",
+  "module": 1,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Presentarsi, descrivere la propria esperienza e il proprio obiettivo.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 12,
+    "palestra": 10,
+    "missione": 5
+  }
+}

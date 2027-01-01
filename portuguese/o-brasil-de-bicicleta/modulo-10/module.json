@@ -1,0 +1,16 @@
+{
+  "title": "A primeira classificação",
+  "italianTitle": "La prima classifica",
+  "nativeTitle": "A primeira classificação",
+  "module": 10,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Fare acquisti, scegliere e spiegare un piccolo budget.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 16,
+    "palestra": 10,
+    "missione": 5
+  }
+}

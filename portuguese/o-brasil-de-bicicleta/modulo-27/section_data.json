@@ -1,0 +1,531 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "A proposta de Renato chegou no dia seguinte. A empresa oferecia apoio de transporte e um valor para as oficinas, mas queria que a equipe Vento Sul aparecesse sozinha nas principais publicações. Também pedia que todos os vídeos fossem aprovados antes de serem divulgados. Caio leu o texto em voz alta duas vezes.",
+      "tr": "",
+      "it": "La proposta di Renato arrivò il giorno seguente. L'azienda offriva assistenza al trasporto e una somma per le officine, ma voleva che Vento Sul apparisse da sola nelle pubblicazioni principali. Chiedeva anche che tutti i video fossero approvati prima della divulgazione. Caio lesse il testo ad alta voce due volte.",
+      "role": "N",
+      "cue": [
+        0.22,
+        19.487
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Se a gente aceitar essa cláusula, vai deixar a Horizonte e os moradores fora das histórias que ajudaram a construir. Além disso, a empresa poderia impedir uma publicação que mostre uma dificuldade real. Não acho que seja uma boa condição para nós.",
+      "tr": "",
+      "it": "Se accettiamo questa clausola lasceremo fuori Horizonte e gli abitanti dalle storie che hanno contribuito a costruire. Inoltre l'azienda potrebbe impedire una pubblicazione che mostri una difficoltà reale. Non credo che sia una buona condizione per noi.",
+      "role": "C",
+      "cue": [
+        19.947,
+        33.927
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Podemos propor uma alternativa. Aceitamos mostrar a marca nas publicações patrocinadas e enviar uma versão para conferência dos fatos. Em troca, queremos liberdade editorial, participação de outras equipes e autorização das pessoas fotografadas. Se eles concordarem, a parceria continua interessante.",
+      "tr": "",
+      "it": "Possiamo proporre un'alternativa. Accettiamo di mostrare il marchio nelle pubblicazioni sponsorizzate e inviare una versione per controllo dei fatti. In cambio vogliamo libertà editoriale, partecipazione delle altre squadre e autorizzazione delle persone fotografate. Se saranno d'accordo, la collaborazione resta interessante.",
+      "role": "B",
+      "cue": [
+        34.387,
+        51.715
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Também precisamos estabelecer um limite: se a verba for menor do que o combinado, a gente adapta o plano, mas não assume despesas em nome da empresa. Vou enviar uma contraproposta clara, sem transformar isso numa briga. Se não der certo, continuamos de outra forma.",
+      "tr": "",
+      "it": "Dobbiamo anche stabilire un limite: se i fondi saranno inferiori a quanto concordato, adatteremo il piano, ma non ci assumeremo spese a nome dell'azienda. Invierò una controproposta chiara, senza trasformarla in una lite. Se non funzionerà, continueremo in altro modo.",
+      "role": "M",
+      "cue": [
+        52.175,
+        68.05
+      ]
+    },
+    {
+      "who": "Renato",
+      "ru": "Entendo as preocupações. Podemos ajustar a cláusula de divulgação, mas preciso discutir internamente antes de confirmar. Se vocês enviarem uma versão com as mudanças, vou encaminhar ao nosso responsável. Não posso prometer a aprovação hoje.",
+      "tr": "",
+      "it": "Capisco le preoccupazioni. Possiamo adattare la clausola di comunicazione, ma devo discuterne internamente prima di confermare. Se invierete una versione con le modifiche, la inoltrerò al nostro responsabile. Non posso promettere l'approvazione oggi.",
+      "role": "R",
+      "cue": [
+        68.51,
+        83.179
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "André assinou apenas a mensagem de contraproposta, não o contrato. Bia guardou a versão original e a revisada em uma pasta com data. A equipe voltou para casa sabendo que poderia perder o apoio, mas também sabendo que não tinha prometido algo contrário aos objetivos do desafio.",
+      "tr": "",
+      "it": "André firmò soltanto il messaggio di controproposta, non il contratto. Bia conservò versione originale e revisionata in una cartella con la data. La squadra tornò a casa sapendo che avrebbe potuto perdere il sostegno, ma anche che non aveva promesso qualcosa di contrario agli obiettivi della sfida.",
+      "role": "N",
+      "cue": [
+        83.639,
+        100.478
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Podemos propor outra condição.",
+      "tr": "",
+      "it": "Possiamo proporre un'altra condizione.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.188
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Em troca, queremos mais liberdade.",
+      "tr": "",
+      "it": "In cambio vogliamo più libertà.",
+      "role": "N",
+      "cue": [
+        2.648,
+        5.217
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se aceitarem, a gente confirma.",
+      "tr": "",
+      "it": "Se accetteranno, confermeremo.",
+      "role": "N",
+      "cue": [
+        5.677,
+        7.865
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não posso assumir essa despesa.",
+      "tr": "",
+      "it": "Non posso assumermi questa spesa.",
+      "role": "N",
+      "cue": [
+        8.325,
+        10.333
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Qual é o limite do acordo?",
+      "tr": "",
+      "it": "Qual è il limite dell'accordo?",
+      "role": "N",
+      "cue": [
+        10.793,
+        12.526
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Precisamos ajustar essa cláusula.",
+      "tr": "",
+      "it": "Dobbiamo modificare questa clausola.",
+      "role": "N",
+      "cue": [
+        12.986,
+        15.063
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vou enviar uma contraproposta.",
+      "tr": "",
+      "it": "Invierò una controproposta.",
+      "role": "N",
+      "cue": [
+        15.523,
+        17.502
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não posso prometer a aprovação.",
+      "tr": "",
+      "it": "Non posso promettere l'approvazione.",
+      "role": "N",
+      "cue": [
+        17.962,
+        19.918
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A condição precisa ficar por escrito.",
+      "tr": "",
+      "it": "La condizione deve essere messa per iscritto.",
+      "role": "N",
+      "cue": [
+        20.378,
+        22.72
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se não der certo, temos outra opção.",
+      "tr": "",
+      "it": "Se non va bene, abbiamo un'altra opzione.",
+      "role": "N",
+      "cue": [
+        23.18,
+        25.615
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não aceito a qualquer preço.",
+      "tr": "",
+      "it": "Non accetto a qualsiasi prezzo.",
+      "role": "N",
+      "cue": [
+        26.075,
+        27.938
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Estou disposto a negociar.",
+      "tr": "",
+      "it": "Sono disposto a negoziare.",
+      "role": "N",
+      "cue": [
+        28.398,
+        30.211
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Podemos chegar a um acordo?",
+      "tr": "",
+      "it": "Possiamo raggiungere un accordo?",
+      "role": "N",
+      "cue": [
+        30.671,
+        32.271
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Antes de assinar, quero revisar.",
+      "tr": "",
+      "it": "Prima di firmare voglio rivedere.",
+      "role": "N",
+      "cue": [
+        32.731,
+        34.783
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A proposta ainda está em discussão.",
+      "tr": "",
+      "it": "La proposta è ancora in discussione.",
+      "role": "N",
+      "cue": [
+        35.243,
+        37.399
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Posso ceder nesse ponto, mas não no prazo.",
+      "tr": "",
+      "it": "Posso cedere su questo punto, ma non sulla scadenza.",
+      "role": "N",
+      "cue": [
+        37.859,
+        40.212
+      ]
+    },
+    {
+      "who": "M26 · Richiamo",
+      "ru": "Gostaria de uma previsão realista.",
+      "tr": "",
+      "it": "Vorrei una previsione realistica.",
+      "role": "N",
+      "cue": [
+        40.672,
+        42.727
+      ]
+    },
+    {
+      "who": "M24 · Richiamo",
+      "ru": "Eu gostaria de sugerir outra opção.",
+      "tr": "",
+      "it": "Vorrei suggerire un'altra opzione.",
+      "role": "N",
+      "cue": [
+        43.187,
+        45.171
+      ]
+    },
+    {
+      "who": "M20 · Richiamo",
+      "ru": "Qual é o motivo da diferença?",
+      "tr": "",
+      "it": "Qual è il motivo della differenza?",
+      "role": "N",
+      "cue": [
+        45.631,
+        47.648
+      ]
+    },
+    {
+      "who": "M13 · Richiamo",
+      "ru": "Conferi duas vezes.",
+      "tr": "",
+      "it": "Ho controllato due volte.",
+      "role": "N",
+      "cue": [
+        48.108,
+        49.76
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Se você aceitar a condição, a gente fecha o acordo.",
+      "tr": "",
+      "it": "Se accetti la condizione concludiamo l'accordo.",
+      "choices": [
+        "Se rifiuti la condizione concludiamo l'accordo.",
+        "Abbiamo già concluso l'accordo senza condizioni.",
+        "Se accetti la condizione concludiamo l'accordo."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        0.22,
+        3.379
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eles pediram uma alteração no contrato.",
+      "tr": "",
+      "it": "Hanno chiesto una modifica al contratto.",
+      "choices": [
+        "Hanno già annullato il contratto.",
+        "Hanno firmato il contratto senza modifiche.",
+        "Hanno chiesto una modifica al contratto."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        3.839,
+        6.129
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Em troca, teremos prazo maior.",
+      "tr": "",
+      "it": "In cambio avremo una scadenza più lunga.",
+      "choices": [
+        "In cambio pagheremo di più.",
+        "In cambio avremo una scadenza più lunga.",
+        "Non avremo alcun vantaggio."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        6.589,
+        8.914
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não concordo com essa parte da proposta.",
+      "tr": "",
+      "it": "Non sono d'accordo con questa parte della proposta.",
+      "choices": [
+        "Concordo pienamente con questa parte.",
+        "Non sono d'accordo con questa parte della proposta.",
+        "Non concordo con l'intera proposta."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        9.374,
+        11.821
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ele ainda precisa discutir a oferta.",
+      "tr": "",
+      "it": "Deve ancora discutere l'offerta.",
+      "choices": [
+        "Ha già accettato l'offerta.",
+        "Non vuole discutere l'offerta.",
+        "Deve ancora discutere l'offerta."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        12.281,
+        14.474
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se o preço baixar, vou comprar.",
+      "tr": "",
+      "it": "Se il prezzo scenderà comprerò.",
+      "choices": [
+        "Se il prezzo aumenterà comprerò.",
+        "Ho già comprato al prezzo attuale.",
+        "Se il prezzo scenderà comprerò."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        14.934,
+        16.877
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A condição deve ser registrada por escrito.",
+      "tr": "",
+      "it": "La condizione deve essere registrata per iscritto.",
+      "choices": [
+        "La condizione è stata modificata verbalmente.",
+        "La condizione deve essere registrata per iscritto.",
+        "La condizione non ha bisogno di essere registrata."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        17.337,
+        20.001
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não prometemos um resultado que não depende de nós.",
+      "tr": "",
+      "it": "Non promettiamo un risultato che non dipende da noi.",
+      "choices": [
+        "Il risultato dipende soltanto da noi.",
+        "Non promettiamo un risultato che non dipende da noi.",
+        "Promettiamo ogni risultato."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        20.461,
+        23.485
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Posso aceitar o prazo, mas não o valor.",
+      "tr": "",
+      "it": "Posso accettare la scadenza, ma non l'importo.",
+      "choices": [
+        "Posso accettare la scadenza, ma non l'importo.",
+        "Posso accettare l'importo, ma non la scadenza.",
+        "Posso accettare entrambi."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        23.945,
+        26.247
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A contraproposta será analisada amanhã.",
+      "tr": "",
+      "it": "La controproposta verrà analizzata domani.",
+      "choices": [
+        "La controproposta verrà analizzata domani.",
+        "La controproposta è già approvata.",
+        "La controproposta è stata rifiutata ieri."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        26.707,
+        29.199
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Renato",
+      "ru": "Você aceita as condições da proposta?",
+      "tr": "",
+      "it": "",
+      "prompt": "Accetta una parte e rifiuta un'altra motivando.",
+      "answer": "Aceito o prazo, mas precisamos ajustar a cláusula de divulgação.",
+      "role": "R",
+      "cue": [
+        0.22,
+        13.304
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "O que a gente quer em troca?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica una condizione chiara.",
+      "answer": "Queremos liberdade para decidir como usar os materiais.",
+      "role": "B",
+      "cue": [
+        13.764,
+        25.239
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Podemos anunciar que já temos acordo?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega perché è prematuro.",
+      "answer": "Ainda não, porque falta a aprovação por escrito.",
+      "role": "C",
+      "cue": [
+        25.699,
+        37.363
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "E se eles não aceitarem?",
+      "tr": "",
+      "it": "",
+      "prompt": "Proponi un piano alternativo.",
+      "answer": "Se não aceitarem, vamos continuar com os recursos que já temos.",
+      "role": "D",
+      "cue": [
+        37.823,
+        49.919
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Qual valor você considera justo?",
+      "tr": "",
+      "it": "",
+      "prompt": "Formula una richiesta di prezzo motivata.",
+      "answer": "Considero justo o valor que cobre as despesas reais sem aumentar o risco.",
+      "role": "I",
+      "cue": [
+        50.379,
+        62.954
+      ]
+    }
+  ]
+}

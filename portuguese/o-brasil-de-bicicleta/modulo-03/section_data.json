@@ -1,0 +1,465 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "A primeira viagem de treinamento não fazia parte da classificação. A equipe pegou um ônibus para Santos com as bicicletas no compartimento indicado pela empresa. André queria testar o caminho à beira-mar e conhecer as ciclovias, sem enfrentar a descida da serra por uma via imprópria para ciclistas.",
+      "tr": "",
+      "it": "Il primo viaggio d'allenamento non faceva parte della classifica. La squadra prese un autobus per Santos con le biciclette nel vano indicato dall'azienda. André voleva provare il percorso sul lungomare e conoscere le piste ciclabili, senza affrontare la discesa della serra su una strada inadatta ai ciclisti.",
+      "role": "N",
+      "cue": [
+        0.22,
+        17.169
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Com licença, para chegar à praia, a gente segue por essa avenida ou vira à esquerda? O mapa mostra duas opções, mas eu prefiro a ciclovia. Não quero entrar numa rua movimentada sem saber para onde ela vai.",
+      "tr": "",
+      "it": "Mi scusi, per arrivare alla spiaggia seguiamo questo viale o giriamo a sinistra? La mappa mostra due possibilità, ma preferisco la pista ciclabile. Non voglio entrare in una strada trafficata senza sapere dove porta.",
+      "role": "M",
+      "cue": [
+        17.629,
+        30.3
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Sigam em frente até o próximo semáforo. Depois atravessem a avenida na faixa, desmontados da bicicleta. A ciclovia começa do outro lado e continua perto do mar. Se chegarem a uma praça grande, já estarão no caminho certo.",
+      "tr": "",
+      "it": "Proseguite dritto fino al prossimo semaforo. Poi attraversate il viale sulle strisce, scesi dalla bicicletta. La pista comincia dall'altro lato e continua vicino al mare. Se arrivate a una piazza grande, sarete sulla strada giusta.",
+      "role": "I",
+      "cue": [
+        30.76,
+        43.748
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Obrigada! Vamos passar no mercado primeiro? Ainda temos água, mas precisamos comprar alguma coisa para comer. A praça fica muito longe daqui? Eu não queria perder meia hora dando voltas.",
+      "tr": "",
+      "it": "Grazie! Passiamo prima al mercato? Abbiamo ancora acqua, ma dobbiamo comprare qualcosa da mangiare. La piazza è molto lontana da qui? Non volevo perdere mezz'ora girando a vuoto.",
+      "role": "B",
+      "cue": [
+        44.208,
+        54.733
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "O vento tinha cheiro de sal e o mar aparecia entre as árvores. Caio filmou a equipe sem tirar as mãos do guidão: parou num ponto seguro para gravar. André percebeu que viajar de bicicleta oferecia uma coisa rara na cidade, o tempo de observar sem precisar chegar correndo.",
+      "tr": "",
+      "it": "Il vento odorava di sale e il mare appariva tra gli alberi. Caio filmò la squadra senza togliere le mani dal manubrio: si fermò in un punto sicuro per registrare. André si accorse che viaggiare in bici offriva una cosa rara in città, il tempo di osservare senza dover arrivare di corsa.",
+      "role": "N",
+      "cue": [
+        55.193,
+        71.121
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Olha só aquele caminho! Quando a gente voltar, podemos fazer a rota pelo outro lado. Hoje não precisamos ganhar nada, só aprender a chegar juntos.",
+      "tr": "",
+      "it": "Guarda quel percorso! Quando torneremo possiamo fare l'itinerario dall'altro lato. Oggi non dobbiamo vincere niente, solo imparare ad arrivare insieme.",
+      "role": "C",
+      "cue": [
+        71.581,
+        80.118
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Onde fica a estação?",
+      "tr": "",
+      "it": "Dov'è la stazione?",
+      "role": "N",
+      "cue": [
+        0.22,
+        1.701
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A gente segue por aqui?",
+      "tr": "",
+      "it": "Proseguiamo da questa parte?",
+      "role": "N",
+      "cue": [
+        2.161,
+        3.713
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vire à direita no semáforo.",
+      "tr": "",
+      "it": "Gira a destra al semaforo.",
+      "role": "N",
+      "cue": [
+        4.173,
+        6.102
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Siga em frente até a praça.",
+      "tr": "",
+      "it": "Prosegui dritto fino alla piazza.",
+      "role": "N",
+      "cue": [
+        6.562,
+        8.458
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Atravesse na faixa de pedestres.",
+      "tr": "",
+      "it": "Attraversa sulle strisce.",
+      "role": "N",
+      "cue": [
+        8.918,
+        11.094
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Fica do outro lado da rua.",
+      "tr": "",
+      "it": "È dall'altro lato della strada.",
+      "role": "N",
+      "cue": [
+        11.554,
+        13.442
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "É longe daqui?",
+      "tr": "",
+      "it": "È lontano da qui?",
+      "role": "N",
+      "cue": [
+        13.902,
+        15.027
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Prefiro evitar essa avenida.",
+      "tr": "",
+      "it": "Preferisco evitare questo viale.",
+      "role": "N",
+      "cue": [
+        15.487,
+        17.28
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Estamos no caminho certo.",
+      "tr": "",
+      "it": "Siamo sulla strada giusta.",
+      "role": "N",
+      "cue": [
+        17.74,
+        19.451
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vamos passar no mercado.",
+      "tr": "",
+      "it": "Passiamo al mercato.",
+      "role": "N",
+      "cue": [
+        19.911,
+        21.406
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quanto tempo leva a pé?",
+      "tr": "",
+      "it": "Quanto tempo ci vuole a piedi?",
+      "role": "N",
+      "cue": [
+        21.866,
+        23.328
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Dá para chegar de bicicleta.",
+      "tr": "",
+      "it": "Si può arrivare in bicicletta.",
+      "role": "N",
+      "cue": [
+        23.788,
+        25.69
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Preciso subir até o segundo andar.",
+      "tr": "",
+      "it": "Devo salire al secondo piano.",
+      "role": "N",
+      "cue": [
+        26.15,
+        28.35
+      ]
+    },
+    {
+      "who": "M02 · Richiamo",
+      "ru": "O valor inclui o seguro.",
+      "tr": "",
+      "it": "Il costo include l'assicurazione.",
+      "role": "N",
+      "cue": [
+        28.81,
+        30.535
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Vire à esquerda depois da farmácia.",
+      "tr": "",
+      "it": "Gira a sinistra dopo la farmacia.",
+      "choices": [
+        "Gira a destra prima della farmacia.",
+        "Gira a sinistra dopo la farmacia.",
+        "Fermati davanti alla farmacia."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.663
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O prédio fica entre a escola e o mercado.",
+      "tr": "",
+      "it": "L'edificio è tra la scuola e il mercato.",
+      "choices": [
+        "La scuola è davanti all'edificio.",
+        "L'edificio è dietro al mercato.",
+        "L'edificio è tra la scuola e il mercato."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        3.123,
+        5.99
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A estação fica a dez minutos daqui.",
+      "tr": "",
+      "it": "La stazione è a dieci minuti da qui.",
+      "choices": [
+        "La stazione è a dieci minuti da qui.",
+        "Il treno parte tra dieci minuti.",
+        "La stazione chiude tra dieci minuti."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        6.45,
+        8.837
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Desça na próxima parada.",
+      "tr": "",
+      "it": "Scendi alla prossima fermata.",
+      "choices": [
+        "Sali alla fermata precedente.",
+        "Prosegui fino alla stazione.",
+        "Scendi alla prossima fermata."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        9.297,
+        11.122
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A rua está fechada para obras.",
+      "tr": "",
+      "it": "La strada è chiusa per lavori.",
+      "choices": [
+        "I lavori sono già terminati.",
+        "La strada è aperta alla circolazione.",
+        "La strada è chiusa per lavori."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        11.582,
+        13.856
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se a gente voltar, perde tempo.",
+      "tr": "",
+      "it": "Se torniamo indietro perdiamo tempo.",
+      "choices": [
+        "Se andiamo avanti perdiamo tempo.",
+        "Se torniamo indietro perdiamo tempo.",
+        "Abbiamo tempo di tornare."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        14.316,
+        16.527
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Passe por baixo da ponte.",
+      "tr": "",
+      "it": "Passa sotto il ponte.",
+      "choices": [
+        "Passa sopra il ponte.",
+        "Passa sotto il ponte.",
+        "Attraversa accanto al ponte."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        16.987,
+        18.619
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O ônibus vai direto ao centro.",
+      "tr": "",
+      "it": "L'autobus va direttamente in centro.",
+      "choices": [
+        "Devi cambiare autobus in centro.",
+        "L'autobus va direttamente in centro.",
+        "L'autobus parte dal centro."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        19.079,
+        21.095
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Estamos a caminho do hotel.",
+      "tr": "",
+      "it": "Siamo in viaggio verso l'hotel.",
+      "choices": [
+        "Siamo già nell'hotel.",
+        "Siamo appena usciti dall'hotel.",
+        "Siamo in viaggio verso l'hotel."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        21.555,
+        23.269
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não dá para atravessar aqui.",
+      "tr": "",
+      "it": "Non si può attraversare qui.",
+      "choices": [
+        "Non occorre attraversare qui.",
+        "È necessario attraversare qui.",
+        "Non si può attraversare qui."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        23.729,
+        25.485
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Davi",
+      "ru": "Como eu chego à rodoviária?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica: avanti, seconda strada a destra.",
+      "answer": "Siga em frente e vire à direita na segunda rua.",
+      "role": "D",
+      "cue": [
+        0.22,
+        11.982
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "A gente está longe do mercado?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dì cinque minuti a piedi e vicino alla piazza.",
+      "answer": "Não. Fica a cinco minutos a pé, perto da praça.",
+      "role": "B",
+      "cue": [
+        12.442,
+        24.538
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Qual caminho você prefere?",
+      "tr": "",
+      "it": "",
+      "prompt": "Scegli una via più sicura e spiega perché.",
+      "answer": "Prefiro a ciclovia porque tem menos carros.",
+      "role": "C",
+      "cue": [
+        24.998,
+        35.765
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Você consegue localizar a estação no mapa?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dì dove si trova rispetto a due punti.",
+      "answer": "Sim, fica entre o hotel e a farmácia.",
+      "role": "I",
+      "cue": [
+        36.225,
+        48.018
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "A rua está fechada. E agora?",
+      "tr": "",
+      "it": "",
+      "prompt": "Proponi un percorso alternativo.",
+      "answer": "Vamos voltar até o semáforo e seguir pela outra avenida.",
+      "role": "J",
+      "cue": [
+        48.478,
+        60.163
+      ]
+    }
+  ]
+}

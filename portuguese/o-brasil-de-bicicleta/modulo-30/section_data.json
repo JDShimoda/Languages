@@ -1,0 +1,520 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Antes de sair de Minas, Vento Sul decidiu reunir tudo o que tinha aprendido num guia simples para as próximas equipes. Caio queria evitar um documento cheio de regras difíceis de entender; Bia preferia instruções curtas, com responsáveis e exemplos. André preparou um mapa dos três encontros realizados.",
+      "tr": "",
+      "it": "Prima di lasciare Minas, Vento Sul decise di riunire tutto ciò che aveva imparato in una semplice guida per le prossime squadre. Caio voleva evitare un documento pieno di regole difficili da capire; Bia preferiva istruzioni brevi, con responsabili ed esempi. André preparò una mappa dei tre incontri svolti.",
+      "role": "N",
+      "cue": [
+        0.22,
+        18.882
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Antes de sairmos para a etapa, todo mundo precisa conferir água, mapa e documentos. Para vocês usarem a lista, não é necessário instalar nada. Depois de verificarem os horários, marquem o que já está confirmado. Sem terem uma confirmação, não façam uma reserva paga.",
+      "tr": "",
+      "it": "Prima di partire per la tappa, tutti devono controllare acqua, mappa e documenti. Per usare l'elenco non è necessario installare nulla. Dopo aver verificato gli orari, segnate ciò che è confermato. Senza avere una conferma, non effettuate una prenotazione a pagamento.",
+      "role": "B",
+      "cue": [
+        19.342,
+        34.28
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Ótimo. Eu acrescentaria uma parte sobre problemas. Antes de a gente decidir um desvio, vamos confirmar a rota. Para cada pessoa entender o que fazer, vamos indicar quem deve ser avisado. Depois de resolvermos a situação, registramos o que aconteceu e que decisão tomamos.",
+      "tr": "",
+      "it": "Ottimo. Aggiungerei una sezione sui problemi. Prima di decidere una deviazione confermiamo l'itinerario. Affinché ogni persona capisca cosa fare, indichiamo chi deve essere avvisato. Dopo aver risolto la situazione registriamo quanto è successo e quale decisione abbiamo preso.",
+      "role": "M",
+      "cue": [
+        34.74,
+        51.445
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Também é importante pedir autorização antes de gravarmos alguém. Para as pessoas confiarem na nossa divulgação, precisamos explicar onde a imagem será usada. Não vamos prometer resultados que ainda não existem. Quando fizermos o relatório, separamos fatos de expectativas.",
+      "tr": "",
+      "it": "È anche importante chiedere il permesso prima di riprendere qualcuno. Affinché le persone si fidino della nostra comunicazione, dobbiamo spiegare dove l'immagine verrà utilizzata. Non prometteremo risultati che ancora non esistono. Quando faremo il rapporto separeremo fatti e aspettative.",
+      "role": "C",
+      "cue": [
+        51.905,
+        67.885
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Na classificação consolidada, Horizonte tinha duzentos e sessenta e cinco pontos; Vento Sul, duzentos e sessenta e quatro. Depois da rota curta na serra, a oficina comunitária tinha reduzido a diferença para um ponto. Mas a equipe enviou seu guia para todas as outras, inclusive Horizonte, sem pedir nada em troca.",
+      "tr": "",
+      "it": "Nella classifica consolidata Horizonte aveva duecentosessantacinque punti; Vento Sul duecentosessantaquattro. Dopo il percorso breve in montagna, l'officina comunitaria aveva ridotto la differenza a un punto. Ma la squadra inviò la sua guida a tutte le altre, compresa Horizonte, senza chiedere nulla in cambio.",
+      "role": "N",
+      "cue": [
+        68.345,
+        88.352
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Recebi o guia. Ficou muito claro. Vou compartilhar com a minha equipe e também mandar algumas sugestões. A próxima região vai exigir outras habilidades. Acho que podemos chegar mais longe se aprendermos uns com os outros.",
+      "tr": "",
+      "it": "Ho ricevuto la guida. È molto chiara. La condividerò con la mia squadra e manderò anche qualche suggerimento. La prossima regione richiederà altre abilità. Credo che possiamo arrivare più lontano se impariamo gli uni dagli altri.",
+      "role": "J",
+      "cue": [
+        88.812,
+        101.58
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Antes de sairmos, vamos conferir.",
+      "tr": "",
+      "it": "Prima di partire controlliamo.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.318
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Para vocês entenderem, vou explicar.",
+      "tr": "",
+      "it": "Affinché capiate, spiegherò.",
+      "role": "N",
+      "cue": [
+        2.778,
+        5.036
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Depois de terminarmos, a gente envia.",
+      "tr": "",
+      "it": "Dopo aver terminato invieremo.",
+      "role": "N",
+      "cue": [
+        5.496,
+        7.805
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Sem terem certeza, não confirmem.",
+      "tr": "",
+      "it": "Senza essere sicuri, non confermate.",
+      "role": "N",
+      "cue": [
+        8.265,
+        10.676
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "É importante avisarmos a equipe.",
+      "tr": "",
+      "it": "È importante che avvisiamo la squadra.",
+      "role": "N",
+      "cue": [
+        11.136,
+        13.051
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Antes de a gente decidir...",
+      "tr": "",
+      "it": "Prima di decidere...",
+      "role": "N",
+      "cue": [
+        13.511,
+        15.095
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Para cada pessoa saber o que fazer...",
+      "tr": "",
+      "it": "Affinché ciascuna persona sappia cosa fare...",
+      "role": "N",
+      "cue": [
+        15.555,
+        17.47
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Sem a autorização deles, não grave.",
+      "tr": "",
+      "it": "Senza il loro permesso non registrare.",
+      "role": "N",
+      "cue": [
+        17.93,
+        20.531
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Depois de resolver o problema...",
+      "tr": "",
+      "it": "Dopo aver risolto il problema...",
+      "role": "N",
+      "cue": [
+        20.991,
+        22.744
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vamos dividir o guia com todos.",
+      "tr": "",
+      "it": "Condividiamo la guida con tutti.",
+      "role": "N",
+      "cue": [
+        23.204,
+        25.204
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O que já foi confirmado?",
+      "tr": "",
+      "it": "Che cosa è già stato confermato?",
+      "role": "N",
+      "cue": [
+        25.664,
+        27.329
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A diferença ficou em um ponto.",
+      "tr": "",
+      "it": "La differenza è rimasta di un punto.",
+      "role": "N",
+      "cue": [
+        27.789,
+        29.708
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Três encontros foram concluídos.",
+      "tr": "",
+      "it": "Tre incontri sono stati completati.",
+      "role": "N",
+      "cue": [
+        30.168,
+        32.109
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A gente aprendeu bastante até aqui.",
+      "tr": "",
+      "it": "Abbiamo imparato molto fin qui.",
+      "role": "N",
+      "cue": [
+        32.569,
+        34.805
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Podemos melhorar juntos.",
+      "tr": "",
+      "it": "Possiamo migliorare insieme.",
+      "role": "N",
+      "cue": [
+        35.265,
+        36.808
+      ]
+    },
+    {
+      "who": "M29 · Richiamo",
+      "ru": "Assim que eu souber, te mando.",
+      "tr": "",
+      "it": "Appena saprò te lo mando.",
+      "role": "N",
+      "cue": [
+        37.268,
+        39.376
+      ]
+    },
+    {
+      "who": "M27 · Richiamo",
+      "ru": "Em troca, queremos mais liberdade.",
+      "tr": "",
+      "it": "In cambio vogliamo più libertà.",
+      "role": "N",
+      "cue": [
+        39.836,
+        42.404
+      ]
+    },
+    {
+      "who": "M23 · Richiamo",
+      "ru": "Peço que não se atrasem.",
+      "tr": "",
+      "it": "Chiedo che non facciano tardi.",
+      "role": "N",
+      "cue": [
+        42.864,
+        44.552
+      ]
+    },
+    {
+      "who": "M16 · Richiamo",
+      "ru": "Vamos chamar a equipe de apoio.",
+      "tr": "",
+      "it": "Chiamiamo l'assistenza.",
+      "role": "N",
+      "cue": [
+        45.012,
+        46.987
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Antes de saírem, verifiquem os documentos.",
+      "tr": "",
+      "it": "Prima di uscire controllate i documenti.",
+      "choices": [
+        "Controllate i documenti dopo essere usciti.",
+        "Prima di uscire controllate i documenti.",
+        "Uscite senza controllare i documenti."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        0.22,
+        3.058
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Para vocês chegarem a tempo, saiam cedo.",
+      "tr": "",
+      "it": "Per arrivare in tempo, partite presto.",
+      "choices": [
+        "Siete partiti presto ma in ritardo.",
+        "Partite tardi per essere puntuali.",
+        "Per arrivare in tempo, partite presto."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        3.518,
+        6.223
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Depois de terminarmos, vamos conversar.",
+      "tr": "",
+      "it": "Dopo aver terminato parleremo.",
+      "choices": [
+        "Abbiamo parlato mentre terminavamo.",
+        "Parleremo prima di terminare.",
+        "Dopo aver terminato parleremo."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        6.683,
+        9.19
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Sem saberem a resposta, eles não confirmaram.",
+      "tr": "",
+      "it": "Senza sapere la risposta non hanno confermato.",
+      "choices": [
+        "Hanno confermato senza sapere la risposta.",
+        "Non hanno saputo la risposta perché hanno confermato.",
+        "Senza sapere la risposta non hanno confermato."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        9.65,
+        12.593
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "É importante a gente conferir antes.",
+      "tr": "",
+      "it": "È importante controllare prima.",
+      "choices": [
+        "È importante controllare prima.",
+        "Abbiamo controllato dopo.",
+        "È importante confermare senza controllare."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        13.053,
+        15.096
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Para o cliente entender o preço, mande uma lista.",
+      "tr": "",
+      "it": "Affinché il cliente capisca il prezzo, mandi un elenco.",
+      "choices": [
+        "Il cliente deve inviare un elenco per capire il prezzo.",
+        "Affinché il cliente capisca il prezzo, mandi un elenco.",
+        "Mandi al cliente un prezzo senza elenco."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        15.556,
+        18.326
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Antes de eu assinar, vou ler tudo.",
+      "tr": "",
+      "it": "Prima di firmare leggerò tutto.",
+      "choices": [
+        "Ho firmato prima di leggere.",
+        "Prima di firmare leggerò tutto.",
+        "Leggerò tutto dopo aver firmato."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        18.786,
+        20.827
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Depois de vocês chegarem, a reunião começa.",
+      "tr": "",
+      "it": "Dopo il vostro arrivo comincia la riunione.",
+      "choices": [
+        "Arrivate dopo che la riunione è già iniziata.",
+        "Dopo il vostro arrivo comincia la riunione.",
+        "La riunione finisce prima del vostro arrivo."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        21.287,
+        24.08
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Sem autorização, a gente não pode divulgar a foto.",
+      "tr": "",
+      "it": "Senza autorizzazione non possiamo divulgare la foto.",
+      "choices": [
+        "Con autorizzazione non possiamo divulgare la foto.",
+        "Senza autorizzazione non possiamo divulgare la foto.",
+        "Possiamo divulgare la foto senza autorizzazione."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        24.54,
+        27.837
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Para não perdermos tempo, vamos dividir as tarefas.",
+      "tr": "",
+      "it": "Per non perdere tempo dividiamoci le attività.",
+      "choices": [
+        "Per non perdere tempo dividiamoci le attività.",
+        "Abbiamo perso tempo perché abbiamo diviso le attività.",
+        "Per perdere meno tempo evitiamo di dividere le attività."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        28.297,
+        31.27
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Davi",
+      "ru": "O que vocês fazem antes de sair?",
+      "tr": "",
+      "it": "",
+      "prompt": "Descrivi due verifiche essenziali.",
+      "answer": "Antes de sairmos, conferimos o mapa e os documentos.",
+      "role": "D",
+      "cue": [
+        0.22,
+        11.828
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Como todos vão entender as tarefas?",
+      "tr": "",
+      "it": "",
+      "prompt": "Usa para + infinito personale.",
+      "answer": "Para todos entenderem, vamos escrever instruções claras.",
+      "role": "B",
+      "cue": [
+        12.288,
+        24.776
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "O que fazer depois de resolver um problema?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dai una procedura in due passaggi.",
+      "answer": "Depois de resolvermos, registramos o resultado e avisamos o grupo.",
+      "role": "J",
+      "cue": [
+        25.236,
+        38.4
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Podemos gravar uma entrevista sem autorização?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rifiuta chiaramente.",
+      "answer": "Não. Antes de gravarmos, precisamos pedir autorização.",
+      "role": "C",
+      "cue": [
+        38.86,
+        52.204
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Vale a pena compartilhar a lista com outra equipe?",
+      "tr": "",
+      "it": "",
+      "prompt": "Motiva una scelta collaborativa.",
+      "answer": "Sim, para as outras equipes evitarem os mesmos problemas.",
+      "role": "I",
+      "cue": [
+        52.664,
+        65.689
+      ]
+    }
+  ]
+}

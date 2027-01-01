@@ -1,0 +1,16 @@
+{
+  "title": "A palavra de cada um",
+  "italianTitle": "La parola di ciascuno",
+  "nativeTitle": "A palavra de cada um",
+  "module": 39,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Prendere la parola, chiarire e riformulare in una riunione.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 20,
+    "palestra": 10,
+    "missione": 5
+  }
+}

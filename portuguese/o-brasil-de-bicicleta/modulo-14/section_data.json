@@ -1,0 +1,487 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "O segundo encontro teve uma etapa urbana no Rio, com saídas em horários diferentes para evitar aglomerações. Ao chegar ao hotel, a equipe descobriu que uma das ruas previstas estava interditada por causa de uma obra. O trajeto alternativo aumentava a distância, mas era mais seguro.",
+      "tr": "",
+      "it": "Il secondo incontro ebbe una tappa urbana a Rio, con partenze a orari diversi per evitare affollamenti. Arrivata all'hotel, la squadra scoprì che una delle strade previste era interdetta a causa di lavori. Il percorso alternativo aumentava la distanza, ma era più sicuro.",
+      "role": "N",
+      "cue": [
+        0.22,
+        16.993
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Se a gente fizer o desvio, vai perder pelo menos vinte minutos. Por que não seguimos pela rua de serviço? Ela parece mais curta no mapa. Não quero que a Horizonte aumente a vantagem por causa de um detalhe.",
+      "tr": "",
+      "it": "Se facciamo la deviazione perderemo almeno venti minuti. Perché non seguiamo la strada di servizio? Sulla mappa sembra più corta. Non voglio che Horizonte aumenti il vantaggio a causa di un dettaglio.",
+      "role": "C",
+      "cue": [
+        17.453,
+        29.43
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Porque a rua de serviço não está liberada para bicicletas. Como a obra já bloqueia parte da via, os veículos precisam dividir um espaço menor. Por isso, a organização mudou o trajeto. Não vale a pena assumir um risco só para economizar alguns minutos.",
+      "tr": "",
+      "it": "Perché la strada di servizio non è aperta alle biciclette. Siccome i lavori bloccano già parte della carreggiata, i veicoli devono condividere uno spazio minore. Per questo l'organizzazione ha cambiato l'itinerario. Non vale la pena correre un rischio solo per risparmiare qualche minuto.",
+      "role": "B",
+      "cue": [
+        29.89,
+        44.225
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Bia tem razão. O motivo de a gente estar aqui não é provar que conseguimos desobedecer às regras. Além disso, se todo mundo respeitar o desvio, a comparação continua justa. Vamos seguir o percurso autorizado e avisar a organização se houver outro problema.",
+      "tr": "",
+      "it": "Bia ha ragione. Il motivo per cui siamo qui non è dimostrare che sappiamo disobbedire alle regole. Inoltre, se tutti rispetteranno la deviazione, il confronto resterà equo. Seguiamo la rotta autorizzata e avvisiamo l'organizzazione se ci sarà un altro problema.",
+      "role": "M",
+      "cue": [
+        44.685,
+        60.505
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Na parte final, as equipes receberam a mesma compensação de tempo pela alteração da rota. Caio reconheceu que a preocupação anterior não tinha fundamento. André pensou que a competição ficava mais interessante quando a regra permitia comparar comportamentos, não apenas a velocidade.",
+      "tr": "",
+      "it": "Nella parte finale, le squadre ricevettero la stessa compensazione di tempo per la modifica dell'itinerario. Caio riconobbe che la preoccupazione iniziale non era fondata. André pensò che la competizione diventava più interessante quando la regola permetteva di confrontare comportamenti, non soltanto la velocità.",
+      "role": "N",
+      "cue": [
+        60.965,
+        76.957
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Entendi. Por causa daquela placa, a gente já evitou um erro em Paraty. Agora também vamos chegar bem. O resto se resolve depois.",
+      "tr": "",
+      "it": "Ho capito. Grazie a quel cartello abbiamo già evitato un errore a Paraty. Anche stavolta arriveremo bene. Il resto si risolve dopo.",
+      "role": "C",
+      "cue": [
+        77.417,
+        85.443
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Por que você mudou o plano?",
+      "tr": "",
+      "it": "Perché hai cambiato il piano?",
+      "role": "N",
+      "cue": [
+        0.22,
+        1.833
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Porque estava chovendo.",
+      "tr": "",
+      "it": "Perché stava piovendo.",
+      "role": "N",
+      "cue": [
+        2.293,
+        3.7
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Por causa da obra, a rua fechou.",
+      "tr": "",
+      "it": "A causa dei lavori la strada ha chiuso.",
+      "role": "N",
+      "cue": [
+        4.16,
+        6.551
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Como era tarde, voltamos.",
+      "tr": "",
+      "it": "Siccome era tardi, siamo tornati.",
+      "role": "N",
+      "cue": [
+        7.011,
+        8.998
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Por isso, chegamos depois.",
+      "tr": "",
+      "it": "Per questo siamo arrivati dopo.",
+      "role": "N",
+      "cue": [
+        9.458,
+        11.552
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Qual foi o motivo do atraso?",
+      "tr": "",
+      "it": "Qual è stato il motivo del ritardo?",
+      "role": "N",
+      "cue": [
+        12.012,
+        14.076
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não vale a pena correr o risco.",
+      "tr": "",
+      "it": "Non vale la pena correre il rischio.",
+      "role": "N",
+      "cue": [
+        14.536,
+        16.405
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Além disso, fica mais barato.",
+      "tr": "",
+      "it": "Inoltre costa meno.",
+      "role": "N",
+      "cue": [
+        16.865,
+        18.971
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ela tem razão.",
+      "tr": "",
+      "it": "Ha ragione.",
+      "role": "N",
+      "cue": [
+        19.431,
+        20.556
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O problema se resolve depois.",
+      "tr": "",
+      "it": "Il problema si risolve dopo.",
+      "role": "N",
+      "cue": [
+        21.016,
+        22.975
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A comparação é justa.",
+      "tr": "",
+      "it": "Il confronto è equo.",
+      "role": "N",
+      "cue": [
+        23.435,
+        25.046
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Foi por isso que eu parei.",
+      "tr": "",
+      "it": "È per questo che mi sono fermato.",
+      "role": "N",
+      "cue": [
+        25.506,
+        27.122
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O equipamento necessita de manutenção.",
+      "tr": "",
+      "it": "L'attrezzatura necessita di manutenzione.",
+      "role": "N",
+      "cue": [
+        27.582,
+        30.196
+      ]
+    },
+    {
+      "who": "M13 · Richiamo",
+      "ru": "Conferi duas vezes.",
+      "tr": "",
+      "it": "Ho controllato due volte.",
+      "role": "N",
+      "cue": [
+        30.656,
+        32.308
+      ]
+    },
+    {
+      "who": "M11 · Richiamo",
+      "ru": "Preciso devolver o equipamento.",
+      "tr": "",
+      "it": "Devo restituire l'attrezzatura.",
+      "role": "N",
+      "cue": [
+        32.768,
+        34.626
+      ]
+    },
+    {
+      "who": "M07 · Richiamo",
+      "ru": "Fiquei sem ouvir uma parte.",
+      "tr": "",
+      "it": "Non sono riuscito ad ascoltare una parte.",
+      "role": "N",
+      "cue": [
+        35.086,
+        36.796
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Como eu estava doente, não fui ao trabalho.",
+      "tr": "",
+      "it": "Siccome ero malato, non sono andato al lavoro.",
+      "choices": [
+        "Mi sono ammalato al lavoro.",
+        "Siccome ero malato, non sono andato al lavoro.",
+        "Sono andato al lavoro anche se ero malato."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.819
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O jogo foi adiado por causa do temporal.",
+      "tr": "",
+      "it": "La partita è stata rinviata a causa del temporale.",
+      "choices": [
+        "Il temporale è arrivato dopo la partita.",
+        "La partita è cominciata durante il temporale.",
+        "La partita è stata rinviata a causa del temporale."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        3.279,
+        5.937
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não dormi bem, por isso estou cansado.",
+      "tr": "",
+      "it": "Non ho dormito bene, perciò sono stanco.",
+      "choices": [
+        "Ero stanco e ho dormito molto.",
+        "Non ho dormito bene, perciò sono stanco.",
+        "Non dormo perché sono stanco."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        6.397,
+        8.92
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ele saiu cedo porque tinha uma reunião.",
+      "tr": "",
+      "it": "È uscito presto perché aveva una riunione.",
+      "choices": [
+        "La riunione è stata rinviata perché è uscito.",
+        "È uscito dopo la riunione.",
+        "È uscito presto perché aveva una riunione."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        9.38,
+        11.745
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Além disso, o serviço é mais rápido.",
+      "tr": "",
+      "it": "Inoltre il servizio è più rapido.",
+      "choices": [
+        "Il servizio è rapido solo per questo.",
+        "Inoltre il servizio è più rapido.",
+        "Il servizio è meno rapido di prima."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        12.205,
+        14.749
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não vale a pena comprar outro agora.",
+      "tr": "",
+      "it": "Non vale la pena comprarne un altro adesso.",
+      "choices": [
+        "Vale la pena comprarne un altro adesso.",
+        "Non si può comprarne un altro adesso.",
+        "Non vale la pena comprarne un altro adesso."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        15.209,
+        17.408
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A empresa mudou por causa de um problema.",
+      "tr": "",
+      "it": "L'azienda è cambiata a causa di un problema.",
+      "choices": [
+        "L'azienda è cambiata a causa di un problema.",
+        "L'azienda non è cambiata nonostante il problema.",
+        "L'azienda ha provocato un problema dopo il cambiamento."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        17.868,
+        20.178
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Como eu não tinha internet, liguei para você.",
+      "tr": "",
+      "it": "Siccome non avevo internet, ti ho telefonato.",
+      "choices": [
+        "Siccome non avevo internet, ti ho telefonato.",
+        "Ho usato internet per telefonarti.",
+        "Ti ho telefonato per sapere di internet."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        20.638,
+        23.478
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Foi por isso que cancelaram a viagem.",
+      "tr": "",
+      "it": "È per questo che hanno annullato il viaggio.",
+      "choices": [
+        "È per questo che hanno annullato il viaggio.",
+        "Hanno annullato il viaggio prima di saperlo.",
+        "Non si sa perché hanno annullato il viaggio."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        23.938,
+        26.224
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela não veio porque precisava descansar.",
+      "tr": "",
+      "it": "Non è venuta perché doveva riposare.",
+      "choices": [
+        "Non è venuta perché non aveva tempo per dormire.",
+        "Non è venuta perché doveva riposare.",
+        "È venuta perché voleva riposare."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        26.684,
+        29.181
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Caio",
+      "ru": "Por que você não veio ontem?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega un imprevisto quotidiano.",
+      "answer": "Não fui porque o ônibus atrasou e eu tinha outra reunião.",
+      "role": "C",
+      "cue": [
+        0.22,
+        11.883
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Qual foi o motivo da mudança de rota?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega causa e conseguenza.",
+      "answer": "Por causa da obra, a rua está fechada. Por isso vamos por outro caminho.",
+      "role": "D",
+      "cue": [
+        12.343,
+        25.899
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Você acha que vale a pena arriscar?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rifiuta motivatamente.",
+      "answer": "Não, porque a segurança é mais importante do que alguns minutos.",
+      "role": "J",
+      "cue": [
+        26.359,
+        38.924
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Por que você escolheu esse hotel?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega due vantaggi usando além disso.",
+      "answer": "Fica perto da estação. Além disso, custa menos.",
+      "role": "B",
+      "cue": [
+        39.384,
+        51.891
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Como você resolveu o problema?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega che hai chiesto aiuto perché non sapevi.",
+      "answer": "Como eu não sabia resolver, pedi ajuda.",
+      "role": "I",
+      "cue": [
+        52.351,
+        63.368
+      ]
+    }
+  ]
+}

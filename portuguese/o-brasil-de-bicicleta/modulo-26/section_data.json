@@ -1,0 +1,531 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "De volta a Belo Horizonte, a organização promoveu uma reunião com as equipes e os apoiadores. Vento Sul ficou em terceiro na pontuação esportiva da região, mas em primeiro na avaliação comunitária. O resultado atraiu Renato, representante de uma empresa interessada em apoiar o projeto, que pediu uma conversa com André.",
+      "tr": "",
+      "it": "Tornata a Belo Horizonte, l'organizzazione tenne una riunione con le squadre e i sostenitori. Vento Sul finì terza nel punteggio sportivo della regione, ma prima nella valutazione comunitaria. Il risultato attirò Renato, rappresentante di un'azienda interessata a sostenere il progetto, che chiese di parlare con André.",
+      "role": "N",
+      "cue": [
+        0.22,
+        18.774
+      ]
+    },
+    {
+      "who": "Renato",
+      "ru": "Acho que vocês terão bastante visibilidade nas próximas semanas. Nossa empresa poderá ajudar com os deslocamentos e o material das oficinas. Se o projeto crescer, talvez a campanha chegue a milhares de pessoas. Mas ainda precisamos avaliar as condições do apoio.",
+      "tr": "",
+      "it": "Penso che avrete molta visibilità nelle prossime settimane. La nostra azienda potrebbe aiutare con gli spostamenti e il materiale delle officine. Se il progetto crescerà, forse la campagna raggiungerà migliaia di persone. Dobbiamo ancora valutare le condizioni del sostegno.",
+      "role": "R",
+      "cue": [
+        19.234,
+        35.186
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "É uma proposta interessante. A gente terá dois encontros grandes pela frente, no Nordeste e no Sul. O apoio reduziria bastante nossas despesas, mas não sabemos quanto vamos precisar até o fim. Posso pedir que vocês façam uma proposta por escrito, com o valor, o prazo e as responsabilidades?",
+      "tr": "",
+      "it": "È una proposta interessante. Avremo ancora due grandi incontri davanti, nel Nordest e nel Sud. Il sostegno ridurrebbe molto le spese, ma non sappiamo quanto ci servirà fino alla fine. Posso chiedere che facciate una proposta scritta con somma, scadenza e responsabilità?",
+      "role": "M",
+      "cue": [
+        35.646,
+        53.245
+      ]
+    },
+    {
+      "who": "Renato",
+      "ru": "Claro. Enviaremos uma proposta até amanhã. Provavelmente aparecerão algumas condições de divulgação, porque precisamos mostrar o impacto da parceria. Também imagino que vocês quererão manter liberdade para decidir como usar o material comunitário.",
+      "tr": "",
+      "it": "Certo. Invieremo una proposta entro domani. Probabilmente ci saranno alcune condizioni di comunicazione, perché dobbiamo mostrare l'impatto della collaborazione. Immagino anche che vorrete mantenere libertà nel decidere come usare il materiale comunitario.",
+      "role": "R",
+      "cue": [
+        53.705,
+        68.467
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Antes de aceitar qualquer coisa, vamos separar previsão de compromisso. Uma empresa pode dizer que vai alcançar muita gente, mas não existe garantia. O que importa é aquilo que ela se compromete a entregar e em que condições. A gente pode agradecer sem prometer uma resposta imediata.",
+      "tr": "",
+      "it": "Prima di accettare qualcosa, separiamo previsione e impegno. Un'azienda può dire che raggiungerà molte persone, ma non esiste garanzia. Ciò che conta è quel che si impegna a consegnare e a quali condizioni. Possiamo ringraziare senza promettere una risposta immediata.",
+      "role": "B",
+      "cue": [
+        68.927,
+        84.667
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "André encerrou a reunião com um pedido claro: precisava de uma proposta verificável, não de uma estimativa otimista. Renato concordou. No caminho de volta, a equipe começou a imaginar o que seria possível fazer com recursos adicionais, mas decidiu não gastar nada antes de ter o acordo definido.",
+      "tr": "",
+      "it": "André concluse la riunione con una richiesta chiara: aveva bisogno di una proposta verificabile, non di una stima ottimistica. Renato acconsentì. Sulla via del ritorno, la squadra cominciò a immaginare cosa avrebbe potuto fare con fondi aggiuntivi, ma decise di non spendere nulla prima di aver definito l'accordo.",
+      "role": "N",
+      "cue": [
+        85.127,
+        102.451
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Teremos mais informações amanhã.",
+      "tr": "",
+      "it": "Avremo più informazioni domani.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.178
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A empresa poderá ajudar.",
+      "tr": "",
+      "it": "L'azienda potrà aiutare.",
+      "role": "N",
+      "cue": [
+        2.638,
+        4.379
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Provavelmente vai crescer.",
+      "tr": "",
+      "it": "Probabilmente crescerà.",
+      "role": "N",
+      "cue": [
+        4.839,
+        6.476
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ainda não sabemos o valor final.",
+      "tr": "",
+      "it": "Non conosciamo ancora l'importo finale.",
+      "role": "N",
+      "cue": [
+        6.936,
+        9.129
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Qual será o prazo de entrega?",
+      "tr": "",
+      "it": "Quale sarà la scadenza di consegna?",
+      "role": "N",
+      "cue": [
+        9.589,
+        11.541
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Enviaremos a proposta amanhã.",
+      "tr": "",
+      "it": "Invieremo la proposta domani.",
+      "role": "N",
+      "cue": [
+        12.001,
+        13.861
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O apoio reduziria as despesas.",
+      "tr": "",
+      "it": "Il sostegno ridurrebbe le spese.",
+      "role": "N",
+      "cue": [
+        14.321,
+        16.715
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não existe garantia de resultado.",
+      "tr": "",
+      "it": "Non esiste garanzia di risultato.",
+      "role": "N",
+      "cue": [
+        17.175,
+        19.176
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vamos separar previsão de compromisso.",
+      "tr": "",
+      "it": "Separiamo previsione e impegno.",
+      "role": "N",
+      "cue": [
+        19.636,
+        21.747
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O que poderá acontecer depois?",
+      "tr": "",
+      "it": "Che cosa potrebbe succedere dopo?",
+      "role": "N",
+      "cue": [
+        22.207,
+        24.179
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O projeto terá novas etapas.",
+      "tr": "",
+      "it": "Il progetto avrà nuove tappe.",
+      "role": "N",
+      "cue": [
+        24.639,
+        26.845
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não assumiremos um compromisso agora.",
+      "tr": "",
+      "it": "Non assumeremo un impegno adesso.",
+      "role": "N",
+      "cue": [
+        27.305,
+        29.511
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Gostaria de uma previsão realista.",
+      "tr": "",
+      "it": "Vorrei una previsione realistica.",
+      "role": "N",
+      "cue": [
+        29.971,
+        32.026
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se tudo correr bem, teremos tempo.",
+      "tr": "",
+      "it": "Se tutto va bene avremo tempo.",
+      "role": "N",
+      "cue": [
+        32.486,
+        34.674
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Pode haver condições adicionais.",
+      "tr": "",
+      "it": "Potrebbero esserci condizioni ulteriori.",
+      "role": "N",
+      "cue": [
+        35.134,
+        37.01
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "É difícil estimar o custo total agora.",
+      "tr": "",
+      "it": "È difficile stimare il costo complessivo adesso.",
+      "role": "N",
+      "cue": [
+        37.47,
+        39.967
+      ]
+    },
+    {
+      "who": "M25 · Richiamo",
+      "ru": "Não quero exagerar o resultado.",
+      "tr": "",
+      "it": "Non voglio esagerare il risultato.",
+      "role": "N",
+      "cue": [
+        40.427,
+        42.341
+      ]
+    },
+    {
+      "who": "M23 · Richiamo",
+      "ru": "Preciso que ele me ajude.",
+      "tr": "",
+      "it": "Ho bisogno che lui mi aiuti.",
+      "role": "N",
+      "cue": [
+        42.801,
+        44.289
+      ]
+    },
+    {
+      "who": "M19 · Richiamo",
+      "ru": "Vamos revisar juntos.",
+      "tr": "",
+      "it": "Rivediamo insieme.",
+      "role": "N",
+      "cue": [
+        44.749,
+        46.2
+      ]
+    },
+    {
+      "who": "M12 · Richiamo",
+      "ru": "Não esqueça de me responder.",
+      "tr": "",
+      "it": "Non dimenticare di rispondermi.",
+      "role": "N",
+      "cue": [
+        46.66,
+        48.38
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "O contrato será enviado na segunda-feira.",
+      "tr": "",
+      "it": "Il contratto verrà inviato lunedì.",
+      "choices": [
+        "Il contratto è stato inviato lunedì.",
+        "Il contratto verrà inviato lunedì.",
+        "Il contratto verrà firmato martedì."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        0.22,
+        3.043
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Provavelmente os preços vão aumentar.",
+      "tr": "",
+      "it": "Probabilmente i prezzi aumenteranno.",
+      "choices": [
+        "Probabilmente i prezzi diminuiranno.",
+        "Probabilmente i prezzi aumenteranno.",
+        "Sicuramente i prezzi sono diminuiti."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        3.503,
+        5.587
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ainda não podemos prever o custo total.",
+      "tr": "",
+      "it": "Non possiamo ancora prevedere il costo complessivo.",
+      "choices": [
+        "Abbiamo già calcolato il costo totale.",
+        "Non vogliamo conoscere il costo.",
+        "Non possiamo ancora prevedere il costo complessivo."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        6.047,
+        8.425
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eles terão direito a duas semanas de férias.",
+      "tr": "",
+      "it": "Avranno diritto a due settimane di ferie.",
+      "choices": [
+        "Hanno avuto due settimane di ferie.",
+        "Avranno due giorni di ferie.",
+        "Avranno diritto a due settimane di ferie."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        8.885,
+        11.559
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O serviço poderá ficar indisponível amanhã.",
+      "tr": "",
+      "it": "Il servizio potrebbe essere indisponibile domani.",
+      "choices": [
+        "Il servizio è già indisponibile oggi.",
+        "Il servizio sarà certamente disponibile domani.",
+        "Il servizio potrebbe essere indisponibile domani."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        12.019,
+        14.601
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A gente vai confirmar depois da reunião.",
+      "tr": "",
+      "it": "Confermeremo dopo la riunione.",
+      "choices": [
+        "Abbiamo confermato ieri.",
+        "Confermeremo dopo la riunione.",
+        "Confermeremo prima della riunione."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        15.061,
+        17.243
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O apoio financeiro não está garantido.",
+      "tr": "",
+      "it": "Il sostegno finanziario non è garantito.",
+      "choices": [
+        "Il sostegno finanziario è stato rifiutato.",
+        "Il sostegno è già confermato.",
+        "Il sostegno finanziario non è garantito."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        17.703,
+        20.071
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A empresa se comprometeu a entregar o material.",
+      "tr": "",
+      "it": "L'azienda si è impegnata a consegnare il materiale.",
+      "choices": [
+        "L'azienda ha previsto che consegnerà il materiale.",
+        "L'azienda si è impegnata a consegnare il materiale.",
+        "L'azienda non ha fatto impegni."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        20.531,
+        23.25
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você terá tempo de revisar o documento?",
+      "tr": "",
+      "it": "Avrai tempo di rivedere il documento?",
+      "choices": [
+        "Hai riveduto il documento oggi?",
+        "Hai avuto tempo di rivedere il documento?",
+        "Avrai tempo di rivedere il documento?"
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        23.71,
+        26.114
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se a previsão estiver certa, vai chover amanhã.",
+      "tr": "",
+      "it": "Se la previsione sarà corretta, domani pioverà.",
+      "choices": [
+        "La previsione di ieri è stata corretta.",
+        "Anche se la previsione è sbagliata, pioverà oggi.",
+        "Se la previsione sarà corretta, domani pioverà."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        26.574,
+        29.38
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Renato",
+      "ru": "Que resultados vocês esperam nos próximos meses?",
+      "tr": "",
+      "it": "",
+      "prompt": "Distingui obiettivo e previsione.",
+      "answer": "Queremos ampliar o projeto, mas ainda não sabemos quantas pessoas serão atendidas.",
+      "role": "R",
+      "cue": [
+        0.22,
+        14.827
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Será que a gente terá dinheiro suficiente?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rispondi con una stima prudente.",
+      "answer": "Provavelmente teremos, se os custos ficarem dentro do previsto.",
+      "role": "B",
+      "cue": [
+        15.287,
+        28.185
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Quando a proposta será enviada?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica il termine e prometti solo ciò che sai.",
+      "answer": "Eles disseram que enviarão até amanhã; ainda precisamos confirmar.",
+      "role": "C",
+      "cue": [
+        28.645,
+        40.704
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Podemos anunciar o apoio agora?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rifiuta, perché manca conferma scritta.",
+      "answer": "Ainda não. O apoio não está garantido até o acordo ser confirmado.",
+      "role": "D",
+      "cue": [
+        41.164,
+        53.541
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "O que poderá mudar com novos recursos?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica un vantaggio possibile.",
+      "answer": "Poderemos comprar mais ferramentas e reduzir despesas de transporte.",
+      "role": "I",
+      "cue": [
+        54.001,
+        66.861
+      ]
+    }
+  ]
+}

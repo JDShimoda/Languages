@@ -1,0 +1,531 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "O traslado programado levou os participantes a Recife, onde o último encontro do Nordeste começaria com uma reunião. Havia representantes das equipes e dos grupos locais. A pauta era curta, mas o assunto importante: como registrar ações de colaboração sem favorecer as equipes que tinham mais material ou recursos.",
+      "tr": "",
+      "it": "Il trasferimento programmato condusse i partecipanti a Recife, dove l'ultimo incontro del Nordest sarebbe iniziato con una riunione. C'erano rappresentanti delle squadre e dei gruppi locali. L'ordine del giorno era breve, ma la questione importante: come registrare le azioni di collaborazione senza favorire le squadre che avevano più materiale o risorse.",
+      "role": "N",
+      "cue": [
+        0.22,
+        19.421
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Antes de discutir os números, queria ouvir as experiências de cada pessoa. Quem quiser acrescentar alguma coisa pode levantar a mão. Vamos começar pelo que aconteceu na Chapada e depois retomar os critérios.",
+      "tr": "",
+      "it": "Prima di discutere i numeri, vorrei ascoltare le esperienze di ciascuno. Chi desidera aggiungere qualcosa può alzare la mano. Cominciamo da ciò che è successo nella Chapada, poi riprendiamo i criteri.",
+      "role": "D",
+      "cue": [
+        19.881,
+        33.471
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Posso interromper por um instante? A Horizonte registrou algumas horas de trabalho voluntário, mas percebi que o formulário pede o número de atividades, não o de horas. Gostaria de esclarecer se as duas medidas entram na avaliação.",
+      "tr": "",
+      "it": "Posso interrompere un attimo? Horizonte ha registrato alcune ore di volontariato, ma mi sono accorta che il modulo chiede il numero di attività, non delle ore. Vorrei chiarire se le due misure rientrano nella valutazione.",
+      "role": "J",
+      "cue": [
+        33.931,
+        46.603
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Se eu entendi bem, você está perguntando como transformar o trabalho em pontuação. Quero acrescentar que uma atividade com dez pessoas pode exigir uma preparação diferente de dez atividades rápidas. Talvez seja melhor analisar os critérios publicados em vez de improvisar outra fórmula agora.",
+      "tr": "",
+      "it": "Se ho capito bene, stai chiedendo come trasformare il lavoro in punteggio. Voglio aggiungere che un'attività con dieci persone può richiedere una preparazione diversa da dieci attività rapide. Forse è meglio analizzare i criteri pubblicati anziché improvvisare un'altra formula adesso.",
+      "role": "M",
+      "cue": [
+        47.063,
+        63.403
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Deixa eu resumir: existem três informações distintas, horas, participantes e atividades. Precisamos separar as três no relatório. A pontuação oficial, porém, deve obedecer às regras anunciadas antes da viagem. Alguém tem outra interpretação?",
+      "tr": "",
+      "it": "Lasciatemi riassumere: esistono tre informazioni distinte, ore, partecipanti e attività. Dobbiamo separarle nel rapporto. Il punteggio ufficiale, però, deve rispettare le regole annunciate prima del viaggio. Qualcuno ha un'altra interpretazione?",
+      "role": "B",
+      "cue": [
+        63.863,
+        78.307
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "A reunião prosseguiu sem resolver tudo de imediato. Davi anotou a dúvida e prometeu conferir os documentos até o dia seguinte. A equipe deixou a sala com uma tarefa clara, e André percebeu que uma boa pergunta tinha sido mais útil do que uma resposta apressada.",
+      "tr": "",
+      "it": "La riunione proseguì senza risolvere tutto immediatamente. Davi annotò il dubbio e promise di verificare i documenti entro il giorno seguente. La squadra lasciò la sala con un compito chiaro, e André capì che una buona domanda era stata più utile di una risposta affrettata.",
+      "role": "N",
+      "cue": [
+        78.767,
+        93.632
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Posso interromper por um instante?",
+      "tr": "",
+      "it": "Posso interrompere un attimo?",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.074
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Queria acrescentar uma coisa.",
+      "tr": "",
+      "it": "Vorrei aggiungere una cosa.",
+      "role": "N",
+      "cue": [
+        2.534,
+        4.383
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Deixa eu terminar, por favor.",
+      "tr": "",
+      "it": "Lasciami finire, per favore.",
+      "role": "N",
+      "cue": [
+        4.843,
+        6.762
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Você pode explicar melhor?",
+      "tr": "",
+      "it": "Puoi spiegare meglio?",
+      "role": "N",
+      "cue": [
+        7.222,
+        8.796
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se entendi bem, você quer dizer que...",
+      "tr": "",
+      "it": "Se ho capito bene, vuoi dire che...",
+      "role": "N",
+      "cue": [
+        9.256,
+        11.549
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vamos retomar o assunto anterior.",
+      "tr": "",
+      "it": "Riprendiamo l'argomento precedente.",
+      "role": "N",
+      "cue": [
+        12.009,
+        13.971
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Gostaria de esclarecer uma dúvida.",
+      "tr": "",
+      "it": "Vorrei chiarire un dubbio.",
+      "role": "N",
+      "cue": [
+        14.431,
+        16.388
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Qual é a sua interpretação?",
+      "tr": "",
+      "it": "Qual è la tua interpretazione?",
+      "role": "N",
+      "cue": [
+        16.848,
+        18.716
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vou resumir os pontos principais.",
+      "tr": "",
+      "it": "Riassumerò i punti principali.",
+      "role": "N",
+      "cue": [
+        19.176,
+        21.316
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não quero tirar uma conclusão apressada.",
+      "tr": "",
+      "it": "Non voglio trarre una conclusione affrettata.",
+      "role": "N",
+      "cue": [
+        21.776,
+        24.212
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Podemos voltar a esse ponto depois?",
+      "tr": "",
+      "it": "Possiamo tornare su questo punto dopo?",
+      "role": "N",
+      "cue": [
+        24.672,
+        26.877
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Alguém quer comentar?",
+      "tr": "",
+      "it": "Qualcuno vuole commentare?",
+      "role": "N",
+      "cue": [
+        27.337,
+        28.77
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não era exatamente isso que eu quis dizer.",
+      "tr": "",
+      "it": "Non era esattamente questo che intendevo.",
+      "role": "N",
+      "cue": [
+        29.23,
+        31.52
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vamos separar os dois assuntos.",
+      "tr": "",
+      "it": "Separiamo i due argomenti.",
+      "role": "N",
+      "cue": [
+        31.98,
+        33.992
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ficou alguma questão em aberto?",
+      "tr": "",
+      "it": "È rimasta qualche questione aperta?",
+      "role": "N",
+      "cue": [
+        34.452,
+        36.424
+      ]
+    },
+    {
+      "who": "M38 · Richiamo",
+      "ru": "Ainda que não seja perfeito, funciona.",
+      "tr": "",
+      "it": "Anche se non è perfetto, funziona.",
+      "role": "N",
+      "cue": [
+        36.884,
+        39.65
+      ]
+    },
+    {
+      "who": "M36 · Richiamo",
+      "ru": "É um problema cuja solução leva tempo.",
+      "tr": "",
+      "it": "È un problema la cui soluzione richiede tempo.",
+      "role": "N",
+      "cue": [
+        40.11,
+        42.421
+      ]
+    },
+    {
+      "who": "M32 · Richiamo",
+      "ru": "Quando cheguei, ela já tinha saído.",
+      "tr": "",
+      "it": "Quando sono arrivato lei era già uscita.",
+      "role": "N",
+      "cue": [
+        42.881,
+        45.25
+      ]
+    },
+    {
+      "who": "M25 · Richiamo",
+      "ru": "Qual necessidade é mais urgente?",
+      "tr": "",
+      "it": "Quale bisogno è più urgente?",
+      "role": "N",
+      "cue": [
+        45.71,
+        47.941
+      ]
+    },
+    {
+      "who": "M09 · Richiamo",
+      "ru": "Não é tão caro quanto parece.",
+      "tr": "",
+      "it": "Non è caro quanto sembra.",
+      "role": "N",
+      "cue": [
+        48.401,
+        50.38
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Deixa eu concluir antes de você responder.",
+      "tr": "",
+      "it": "Lasciami concludere prima che tu risponda.",
+      "choices": [
+        "Non voglio rispondere.",
+        "Lasciami concludere prima che tu risponda.",
+        "Rispondi prima che io concluda."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.594
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela pediu que retomássemos o ponto anterior.",
+      "tr": "",
+      "it": "Ha chiesto di riprendere il punto precedente.",
+      "choices": [
+        "Ha chiesto di riprendere il punto precedente.",
+        "Ha chiesto di terminare l'incontro.",
+        "Ha chiesto di passare al punto successivo."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        3.054,
+        5.59
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Posso fazer um comentário sobre o prazo?",
+      "tr": "",
+      "it": "Posso fare un commento sulla scadenza?",
+      "choices": [
+        "Posso modificare la scadenza?",
+        "Posso fare una domanda sul prezzo?",
+        "Posso fare un commento sulla scadenza?"
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        6.05,
+        8.236
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não foi isso que eu quis sugerir.",
+      "tr": "",
+      "it": "Non era questo che volevo suggerire.",
+      "choices": [
+        "Non era questo che volevo suggerire.",
+        "Era proprio questo che volevo suggerire.",
+        "Non volevo ascoltare il suggerimento."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        8.696,
+        10.584
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A reunião ainda tem uma questão em aberto.",
+      "tr": "",
+      "it": "La riunione ha ancora una questione aperta.",
+      "choices": [
+        "La riunione ha ancora una questione aperta.",
+        "La riunione ha concluso tutte le questioni.",
+        "La riunione non è ancora iniziata."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        11.044,
+        13.425
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você poderia reformular sua pergunta?",
+      "tr": "",
+      "it": "Potresti riformulare la tua domanda?",
+      "choices": [
+        "Potresti riformulare la tua domanda?",
+        "Potresti rispondere alla mia domanda?",
+        "Potresti scrivere la risposta?"
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        13.885,
+        16.12
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Vamos ouvir todos antes de votar.",
+      "tr": "",
+      "it": "Ascoltiamo tutti prima di votare.",
+      "choices": [
+        "Ascolteremo soltanto chi ha votato.",
+        "Ascoltiamo tutti prima di votare.",
+        "Votiamo prima di ascoltare tutti."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        16.58,
+        18.664
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Pelo que entendi, faltam dois documentos.",
+      "tr": "",
+      "it": "Da quello che ho capito mancano due documenti.",
+      "choices": [
+        "Da quello che ho capito mancano due documenti.",
+        "So che tutti i documenti ci sono.",
+        "Ci sono due documenti in più."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        19.124,
+        21.701
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O assunto principal ficou para amanhã.",
+      "tr": "",
+      "it": "L'argomento principale è stato rinviato a domani.",
+      "choices": [
+        "L'argomento principale è stato discusso ieri.",
+        "La riunione di domani è stata annullata.",
+        "L'argomento principale è stato rinviato a domani."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        22.161,
+        24.349
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ele acrescentou um detalhe que não conhecíamos.",
+      "tr": "",
+      "it": "Ha aggiunto un dettaglio che non conoscevamo.",
+      "choices": [
+        "Ha aggiunto un dettaglio che non conoscevamo.",
+        "Non ha aggiunto alcun dettaglio.",
+        "Ha cancellato un dettaglio già noto."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        24.809,
+        27.508
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Davi",
+      "ru": "Você quer dizer mais alguma coisa?",
+      "tr": "",
+      "it": "",
+      "prompt": "Aggiungi una riserva concreta.",
+      "answer": "Sim, queria acrescentar que ainda não confirmamos o preço.",
+      "role": "D",
+      "cue": [
+        0.22,
+        12.351
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Entendeu o meu argumento?",
+      "tr": "",
+      "it": "",
+      "prompt": "Riformulalo con tue parole.",
+      "answer": "Se entendi bem, você quer mudar o horário, não o local.",
+      "role": "J",
+      "cue": [
+        12.811,
+        24.543
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Podemos passar ao próximo ponto?",
+      "tr": "",
+      "it": "",
+      "prompt": "Chiedi di concludere prima.",
+      "answer": "Só um instante, deixa eu concluir esta ideia.",
+      "role": "B",
+      "cue": [
+        25.003,
+        36.294
+      ]
+    },
+    {
+      "who": "Renato",
+      "ru": "Qual foi o resultado da reunião?",
+      "tr": "",
+      "it": "",
+      "prompt": "Riassumi due punti.",
+      "answer": "Confirmamos a data, mas a questão do custo ainda está em aberto.",
+      "role": "R",
+      "cue": [
+        36.754,
+        49.474
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "O que devemos fazer agora?",
+      "tr": "",
+      "it": "",
+      "prompt": "Proponi un seguito preciso.",
+      "answer": "Vamos verificar os documentos e retomar o assunto amanhã.",
+      "role": "C",
+      "cue": [
+        49.934,
+        61.105
+      ]
+    }
+  ]
+}

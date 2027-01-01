@@ -1,0 +1,16 @@
+{
+  "title": "A primeira subida",
+  "italianTitle": "La prima salita",
+  "nativeTitle": "A primeira subida",
+  "module": 5,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Raccontare un'esperienza passata e indicare una sequenza.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 14,
+    "palestra": 10,
+    "missione": 5
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "A última atividade do primeiro encontro foi uma feira de bairro. As equipes receberam uma verba igual para comprar materiais destinados às oficinas comunitárias. Não ganharia quem gastasse mais; o objetivo era escolher produtos úteis, respeitar o orçamento e explicar as decisões à comunidade.",
+      "tr": "",
+      "it": "L'ultima attività del primo incontro fu una fiera di quartiere. Le squadre ricevettero una somma uguale per comprare materiali destinati alle officine comunitarie. Non avrebbe vinto chi avesse speso di più; l'obiettivo era scegliere prodotti utili, rispettare il bilancio e spiegare le decisioni alla comunità.",
+      "role": "N",
+      "cue": [
+        0.22,
+        17.479
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Quanto custa esse conjunto de ferramentas? Se a gente levar dois, tem desconto? Queremos comprar itens que sirvam para várias bicicletas, não só para o nosso equipamento. Também precisamos guardar uma parte para peças de reposição.",
+      "tr": "",
+      "it": "Quanto costa questo set di attrezzi? Se ne prendiamo due c'è uno sconto? Vogliamo acquistare articoli che servano a varie bici, non solo alla nostra attrezzatura. Dobbiamo anche tenere una parte per i ricambi.",
+      "role": "M",
+      "cue": [
+        17.939,
+        32.017
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Olha a diferença: aquele conjunto custa mais, mas vem com cinco peças extras. Este aqui tem o essencial. Se a gente comprar o mais caro, fica sem dinheiro para os pneus que a Nina recomendou. Eu escolheria o mais simples.",
+      "tr": "",
+      "it": "Guarda la differenza: quel set costa di più, ma comprende cinque pezzi extra. Questo qui ha l'essenziale. Se compriamo il più caro, resteremo senza soldi per le gomme che Nina ha consigliato. Sceglierei quello più semplice.",
+      "role": "B",
+      "cue": [
+        32.477,
+        44.605
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Concordo. Vamos calcular antes de pagar. Posso pedir a nota fiscal e conferir o troco? Depois a gente registra as despesas no grupo. Não quero que ninguém tenha dúvida de onde foi parar o dinheiro.",
+      "tr": "",
+      "it": "Sono d'accordo. Calcoliamo prima di pagare. Posso chiedere la fattura e controllare il resto? Poi registreremo le spese nel gruppo. Non voglio che nessuno abbia dubbi su dove siano finiti i soldi.",
+      "role": "C",
+      "cue": [
+        45.065,
+        56.238
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "A equipe apresentou a compra aos moradores e ouviu sugestões. Um menino mostrou uma bicicleta sem pedal; uma mãe explicou que o filho usava a bicicleta para chegar à escola. André acrescentou pedais simples à lista com o dinheiro restante. A decisão valeu pontos de utilidade comunitária.",
+      "tr": "",
+      "it": "La squadra presentò gli acquisti agli abitanti e ascoltò i suggerimenti. Un bambino mostrò una bici senza pedale; una madre spiegò che suo figlio la usava per andare a scuola. André aggiunse pedali semplici all'elenco con il denaro residuo. La decisione valse punti di utilità comunitaria.",
+      "role": "N",
+      "cue": [
+        56.698,
+        74.377
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Resultado do primeiro encontro: Horizonte, noventa e dois pontos; Vento Sul, oitenta e seis. Parabéns às duas equipes. A diferença é pequena, e ainda temos quatro encontros pela frente. Lembrem: os pontos comunitários valem tanto quanto os esportivos.",
+      "tr": "",
+      "it": "Risultato del primo incontro: Horizonte novantadue punti, Vento Sul ottantasei. Congratulazioni a entrambe le squadre. La differenza è piccola e abbiamo ancora quattro incontri davanti. Ricordate: i punti comunitari valgono tanto quanto quelli sportivi.",
+      "role": "D",
+      "cue": [
+        74.837,
+        95.395
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Quanto custa esse conjunto?",
+      "tr": "",
+      "it": "Quanto costa questo set?",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.148
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Tem desconto se eu levar dois?",
+      "tr": "",
+      "it": "C'è uno sconto se ne prendo due?",
+      "role": "N",
+      "cue": [
+        2.608,
+        4.556
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Esse aqui é mais barato.",
+      "tr": "",
+      "it": "Questo qui è più economico.",
+      "role": "N",
+      "cue": [
+        5.016,
+        6.475
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Aquele vem com acessórios.",
+      "tr": "",
+      "it": "Quello comprende accessori.",
+      "role": "N",
+      "cue": [
+        6.935,
+        8.821
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vou levar este.",
+      "tr": "",
+      "it": "Prenderò questo.",
+      "role": "N",
+      "cue": [
+        9.281,
+        10.382
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Prefiro pagar no cartão.",
+      "tr": "",
+      "it": "Preferisco pagare con la carta.",
+      "role": "N",
+      "cue": [
+        10.842,
+        12.54
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Pode me dar a nota fiscal?",
+      "tr": "",
+      "it": "Può darmi la fattura/scontrino fiscale?",
+      "role": "N",
+      "cue": [
+        13.0,
+        14.929
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Preciso conferir o troco.",
+      "tr": "",
+      "it": "Devo controllare il resto.",
+      "role": "N",
+      "cue": [
+        15.389,
+        16.995
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não cabe no orçamento.",
+      "tr": "",
+      "it": "Non rientra nel bilancio.",
+      "role": "N",
+      "cue": [
+        17.455,
+        19.066
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Qual é o valor total?",
+      "tr": "",
+      "it": "Qual è l'importo totale?",
+      "role": "N",
+      "cue": [
+        19.526,
+        20.906
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ainda sobra algum dinheiro.",
+      "tr": "",
+      "it": "Avanza ancora un po' di denaro.",
+      "role": "N",
+      "cue": [
+        21.366,
+        23.164
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vale a pena este gasto?",
+      "tr": "",
+      "it": "Vale la pena questa spesa?",
+      "role": "N",
+      "cue": [
+        23.624,
+        25.272
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Você vende esse produto pela internet?",
+      "tr": "",
+      "it": "Vendi questo prodotto su Internet?",
+      "role": "N",
+      "cue": [
+        25.732,
+        28.131
+      ]
+    },
+    {
+      "who": "M09 · Richiamo",
+      "ru": "A cor tanto faz.",
+      "tr": "",
+      "it": "Il colore è indifferente.",
+      "role": "N",
+      "cue": [
+        28.591,
+        30.042
+      ]
+    },
+    {
+      "who": "M07 · Richiamo",
+      "ru": "Aconteceu alguma coisa estranha.",
+      "tr": "",
+      "it": "È successo qualcosa di strano.",
+      "role": "N",
+      "cue": [
+        30.502,
+        32.635
+      ]
+    },
+    {
+      "who": "M03 · Richiamo",
+      "ru": "Atravesse na faixa de pedestres.",
+      "tr": "",
+      "it": "Attraversa sulle strisce.",
+      "role": "N",
+      "cue": [
+        33.095,
+        35.271
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Esse livro custa vinte reais.",
+      "tr": "",
+      "it": "Questo libro costa venti reais.",
+      "choices": [
+        "Quel libro costa trenta reais.",
+        "Due libri costano venti reais.",
+        "Questo libro costa venti reais."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.432
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O desconto vale até amanhã.",
+      "tr": "",
+      "it": "Lo sconto vale fino a domani.",
+      "choices": [
+        "Lo sconto vale fino a domani.",
+        "Lo sconto comincia domani.",
+        "Lo sconto è finito ieri."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        2.892,
+        4.606
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Vou pagar em dinheiro, não no cartão.",
+      "tr": "",
+      "it": "Pagherò in contanti, non con carta.",
+      "choices": [
+        "Pagherò con carta, non in contanti.",
+        "Ho già pagato in contanti.",
+        "Pagherò in contanti, non con carta."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        5.066,
+        7.455
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O preço está fora do nosso orçamento.",
+      "tr": "",
+      "it": "Il prezzo è fuori dal nostro bilancio.",
+      "choices": [
+        "Il prezzo è fuori dal nostro bilancio.",
+        "Il prezzo è dentro il nostro bilancio.",
+        "Abbiamo già pagato il prezzo."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        7.915,
+        10.304
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Quero trocar esta camisa por aquela.",
+      "tr": "",
+      "it": "Voglio scambiare questa camicia con quella.",
+      "choices": [
+        "Voglio scambiare questa camicia con quella.",
+        "Voglio comprare entrambe le camicie.",
+        "Voglio riportare quella camicia senza cambio."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        10.764,
+        12.97
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você tem troco para cinquenta reais?",
+      "tr": "",
+      "it": "Hai da cambiare cinquanta reais?",
+      "choices": [
+        "Hai da cambiare cinquanta reais?",
+        "Il resto è di cinquanta reais?",
+        "Hai cinquanta reais da prestare?"
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        13.43,
+        15.692
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não vou levar nenhum dos dois.",
+      "tr": "",
+      "it": "Non prenderò nessuno dei due.",
+      "choices": [
+        "Prenderò il secondo.",
+        "Prenderò entrambi.",
+        "Non prenderò nessuno dei due."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        16.152,
+        17.903
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O total ficou em cento e dez reais.",
+      "tr": "",
+      "it": "Il totale è risultato di centodieci reais.",
+      "choices": [
+        "Il totale è risultato di centodieci reais.",
+        "Il totale è di centoventi reais.",
+        "Il totale è di centouno reais."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        18.363,
+        20.753
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ainda sobraram quinze reais.",
+      "tr": "",
+      "it": "Sono avanzati ancora quindici reais.",
+      "choices": [
+        "Mancano ancora quindici reais.",
+        "Ho speso quindici reais.",
+        "Sono avanzati ancora quindici reais."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        21.213,
+        23.212
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela quer saber se pode parcelar.",
+      "tr": "",
+      "it": "Vuole sapere se può pagare a rate.",
+      "choices": [
+        "Vuole pagare tutto in contanti.",
+        "Vuole sapere se può cancellare l'acquisto.",
+        "Vuole sapere se può pagare a rate."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        23.672,
+        25.719
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Nina",
+      "ru": "Vai querer mais alguma coisa?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rifiuta e chiedi l'importo totale.",
+      "answer": "Não, obrigado. Qual é o valor total?",
+      "role": "I",
+      "cue": [
+        0.22,
+        11.816
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Aquele conjunto não é caro demais?",
+      "tr": "",
+      "it": "",
+      "prompt": "Confronta prezzo e utilità.",
+      "answer": "É mais caro, mas tem peças que a gente precisa.",
+      "role": "C",
+      "cue": [
+        12.276,
+        24.135
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "A gente pode pagar à vista?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega che preferisci la carta e chiedi condizioni.",
+      "answer": "Prefiro pagar no cartão. Tem desconto à vista?",
+      "role": "B",
+      "cue": [
+        24.595,
+        36.169
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Você acha que vale a pena comprar dois?",
+      "tr": "",
+      "it": "",
+      "prompt": "Giustifica una scelta secondo le necessità.",
+      "answer": "Acho que não, porque precisamos guardar dinheiro para outras peças.",
+      "role": "J",
+      "cue": [
+        36.629,
+        49.337
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Quanto sobrou do orçamento?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rispondi con una cifra e un uso concreto.",
+      "answer": "Sobraram trinta reais. Vamos guardar para o transporte.",
+      "role": "D",
+      "cue": [
+        49.797,
+        61.779
+      ]
+    }
+  ]
+}

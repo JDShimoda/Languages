@@ -1,0 +1,520 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Enquanto aguardavam a resposta da empresa, os três fizeram uma caminhada tranquila perto de uma praça. André ainda seguia as orientações que tinha recebido para não forçar o joelho. Pela primeira vez desde o começo do desafio, ele quis falar sobre uma possibilidade que evitava: e se sua participação nas etapas mais longas tivesse de mudar?",
+      "tr": "",
+      "it": "Mentre aspettavano la risposta dell'azienda, i tre fecero una passeggiata tranquilla vicino a una piazza. André seguiva ancora le indicazioni ricevute per non forzare il ginocchio. Per la prima volta dall'inizio della sfida volle parlare di una possibilità che evitava: e se la sua partecipazione alle tappe più lunghe dovesse cambiare?",
+      "role": "N",
+      "cue": [
+        0.22,
+        19.681
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Se eu pudesse voltar ao primeiro encontro, faria algumas coisas de outro jeito. Se tivesse treinado com mais calma e ouvido vocês desde o começo, talvez não estivesse tão preocupado agora. Às vezes penso que seria melhor eu ajudar nos bastidores e deixar outro ciclista assumir a parte esportiva.",
+      "tr": "",
+      "it": "Se potessi tornare al primo incontro, farei alcune cose in modo diverso. Se mi fossi allenato con più calma e vi avessi ascoltato fin dall'inizio, forse adesso non sarei così preoccupato. A volte penso che sarebbe meglio aiutare dietro le quinte e lasciare che un altro ciclista si occupi della parte sportiva.",
+      "role": "M",
+      "cue": [
+        20.141,
+        37.112
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Se você fosse responsável só pela classificação, talvez essa ideia fizesse sentido. Mas o projeto não depende de uma única função. Se a sua participação precisasse mudar, a gente reorganizaria as tarefas, consultando a organização e respeitando as regras.",
+      "tr": "",
+      "it": "Se fossi responsabile soltanto della classifica, forse questa idea avrebbe senso. Ma il progetto non dipende da una sola funzione. Se la tua partecipazione dovesse cambiare, riorganizzeremmo le attività consultando l'organizzazione e rispettando le regole.",
+      "role": "B",
+      "cue": [
+        37.572,
+        52.8
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Eu também faria isso. Se um dia eu não pudesse pedalar, gostaria de continuar ajudando com as fotos e as entrevistas. Não sou obrigado a cumprir sempre o mesmo papel. Seria estranho abandonar a equipe só porque um plano mudou.",
+      "tr": "",
+      "it": "Anch'io farei così. Se un giorno non potessi pedalare vorrei continuare ad aiutare con foto e interviste. Non sono obbligato a svolgere sempre lo stesso ruolo. Sarebbe strano abbandonare la squadra solo perché un piano è cambiato.",
+      "role": "C",
+      "cue": [
+        53.26,
+        66.301
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "André percebeu que tinha tratado uma hipótese como se fosse uma derrota definitiva. Bia propôs consultar o regulamento sobre atividades alternativas; Caio ofereceu apoio para reorganizar a próxima viagem. Nenhum deles precisava decidir naquele instante. A conversa deixou espaço para uma mudança possível, não para uma declaração de fracasso.",
+      "tr": "",
+      "it": "André si accorse di aver trattato un'ipotesi come se fosse una sconfitta definitiva. Bia propose di consultare il regolamento sulle attività alternative; Caio offrì aiuto per riorganizzare il prossimo viaggio. Nessuno doveva decidere in quel momento. La conversazione lasciò spazio a un cambiamento possibile, non a una dichiarazione di fallimento.",
+      "role": "N",
+      "cue": [
+        66.761,
+        87.12
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Obrigado. Se eu não tivesse contado o que estava pensando, teria continuado preocupado sozinho. Agora a gente tem mais de uma opção, e isso já ajuda bastante.",
+      "tr": "",
+      "it": "Grazie. Se non vi avessi detto a cosa stavo pensando, avrei continuato a preoccuparmi da solo. Ora abbiamo più di un'opzione e questo aiuta già molto.",
+      "role": "M",
+      "cue": [
+        87.58,
+        97.454
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Se eu pudesse, faria diferente.",
+      "tr": "",
+      "it": "Se potessi, farei diversamente.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.3
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se tivesse tempo, viajaria mais.",
+      "tr": "",
+      "it": "Se avessi tempo, viaggerei di più.",
+      "role": "N",
+      "cue": [
+        2.76,
+        5.287
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se fosse possível, eu aceitaria.",
+      "tr": "",
+      "it": "Se fosse possibile, accetterei.",
+      "role": "N",
+      "cue": [
+        5.747,
+        8.193
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu gostaria que você me ajudasse.",
+      "tr": "",
+      "it": "Vorrei che mi aiutassi.",
+      "role": "N",
+      "cue": [
+        8.653,
+        10.576
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se precisasse mudar, eu mudaria.",
+      "tr": "",
+      "it": "Se dovessi cambiare, cambierei.",
+      "role": "N",
+      "cue": [
+        11.036,
+        13.403
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "No seu lugar, faria a mesma coisa.",
+      "tr": "",
+      "it": "Al tuo posto farei la stessa cosa.",
+      "role": "N",
+      "cue": [
+        13.863,
+        16.102
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Seria melhor esperar um pouco.",
+      "tr": "",
+      "it": "Sarebbe meglio aspettare un po'.",
+      "role": "N",
+      "cue": [
+        16.562,
+        18.5
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se soubesse a resposta, te diria.",
+      "tr": "",
+      "it": "Se sapessi la risposta, te la direi.",
+      "role": "N",
+      "cue": [
+        18.96,
+        21.282
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O que você faria nessa situação?",
+      "tr": "",
+      "it": "Cosa faresti in questa situazione?",
+      "role": "N",
+      "cue": [
+        21.742,
+        23.906
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se a gente tivesse mais recursos...",
+      "tr": "",
+      "it": "Se avessimo più risorse...",
+      "role": "N",
+      "cue": [
+        24.366,
+        26.592
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não trataria isso como uma derrota.",
+      "tr": "",
+      "it": "Non la considererei una sconfitta.",
+      "role": "N",
+      "cue": [
+        27.052,
+        29.163
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se eu tivesse avisado antes...",
+      "tr": "",
+      "it": "Se avessi avvisato prima...",
+      "role": "N",
+      "cue": [
+        29.623,
+        31.58
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Teria evitado um problema maior.",
+      "tr": "",
+      "it": "Avrei evitato un problema più grande.",
+      "role": "N",
+      "cue": [
+        32.04,
+        33.881
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Gostaria que houvesse outra opção.",
+      "tr": "",
+      "it": "Vorrei che ci fosse un'altra opzione.",
+      "role": "N",
+      "cue": [
+        34.341,
+        36.423
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não precisamos decidir neste instante.",
+      "tr": "",
+      "it": "Non dobbiamo decidere in questo istante.",
+      "role": "N",
+      "cue": [
+        36.883,
+        39.237
+      ]
+    },
+    {
+      "who": "M27 · Richiamo",
+      "ru": "Antes de assinar, quero revisar.",
+      "tr": "",
+      "it": "Prima di firmare voglio rivedere.",
+      "role": "N",
+      "cue": [
+        39.697,
+        41.749
+      ]
+    },
+    {
+      "who": "M25 · Richiamo",
+      "ru": "Por outro, custa mais.",
+      "tr": "",
+      "it": "Dall'altro costa di più.",
+      "role": "N",
+      "cue": [
+        42.209,
+        44.096
+      ]
+    },
+    {
+      "who": "M21 · Richiamo",
+      "ru": "Acredito que estamos preparados.",
+      "tr": "",
+      "it": "Credo che siamo preparati.",
+      "role": "N",
+      "cue": [
+        44.556,
+        46.813
+      ]
+    },
+    {
+      "who": "M14 · Richiamo",
+      "ru": "Como era tarde, voltamos.",
+      "tr": "",
+      "it": "Siccome era tardi, siamo tornati.",
+      "role": "N",
+      "cue": [
+        47.273,
+        49.26
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Se eu tivesse dinheiro, compraria uma bicicleta melhor.",
+      "tr": "",
+      "it": "Se avessi soldi comprerei una bicicletta migliore.",
+      "choices": [
+        "Se avessi soldi comprerei una bicicletta migliore.",
+        "Se avessi avuto soldi avrei comprato una bici ieri.",
+        "Ho soldi e comprerò sicuramente una bici."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        0.22,
+        3.322
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se você pudesse mudar o horário, o que faria?",
+      "tr": "",
+      "it": "Se potessi cambiare l'orario, che cosa faresti?",
+      "choices": [
+        "Cambierai sicuramente l'orario domani?",
+        "Hai cambiato l'orario, che cosa hai fatto?",
+        "Se potessi cambiare l'orario, che cosa faresti?"
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        3.782,
+        6.344
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela gostaria que eu estivesse presente.",
+      "tr": "",
+      "it": "Vorrebbe che fossi presente.",
+      "choices": [
+        "Vorrebbe che fossi presente.",
+        "Vorrei che lei fosse presente.",
+        "Lei è presente e ne è contenta."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        6.804,
+        9.039
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se eles soubessem disso, não aceitariam.",
+      "tr": "",
+      "it": "Se lo sapessero non accetterebbero.",
+      "choices": [
+        "Se lo sapessero non accetterebbero.",
+        "Non lo sapevano e accettarono.",
+        "Lo sanno e non accetteranno."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        9.499,
+        12.235
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se eu fosse você, pediria ajuda.",
+      "tr": "",
+      "it": "Se fossi in te chiederei aiuto.",
+      "choices": [
+        "Se fossi in te rifiuterei aiuto.",
+        "Se fossi in te chiederei aiuto.",
+        "Ti ho chiesto aiuto ieri."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        12.695,
+        15.18
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se tivesse chegado antes, teria visto o começo.",
+      "tr": "",
+      "it": "Se fossi arrivato prima, avrei visto l'inizio.",
+      "choices": [
+        "Se arrivassi prima vedrei l'inizio domani.",
+        "Sono arrivato prima e ho visto tutto.",
+        "Se fossi arrivato prima, avrei visto l'inizio."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        15.64,
+        18.698
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Seria melhor que o ônibus passasse mais cedo.",
+      "tr": "",
+      "it": "Sarebbe meglio che l'autobus passasse prima.",
+      "choices": [
+        "Sarebbe meglio prendere l'autobus più tardi.",
+        "L'autobus è passato prima.",
+        "Sarebbe meglio che l'autobus passasse prima."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        19.158,
+        21.91
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se a gente morasse lá, iria a pé.",
+      "tr": "",
+      "it": "Se abitassimo lì andremmo a piedi.",
+      "choices": [
+        "Abitiamo lì e andiamo a piedi.",
+        "Abitavamo lì e andavamo a piedi.",
+        "Se abitassimo lì andremmo a piedi."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        22.37,
+        24.695
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu não teria escolhido isso sem informação.",
+      "tr": "",
+      "it": "Non l'avrei scelto senza informazioni.",
+      "choices": [
+        "Non lo sceglierei mai con informazioni.",
+        "L'ho scelto senza informazioni.",
+        "Non l'avrei scelto senza informazioni."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        25.155,
+        27.555
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se fosse necessário, poderíamos mudar de ideia.",
+      "tr": "",
+      "it": "Se fosse necessario, potremmo cambiare idea.",
+      "choices": [
+        "È necessario cambiare idea adesso.",
+        "Se fosse necessario, potremmo cambiare idea.",
+        "Abbiamo cambiato idea ieri."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        28.015,
+        31.091
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Joana",
+      "ru": "O que você faria se tivesse mais tempo livre?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rispondi con un'ipotesi personale.",
+      "answer": "Se eu tivesse mais tempo, estudaria outra língua e faria mais viagens.",
+      "role": "J",
+      "cue": [
+        0.22,
+        14.015
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "E se a gente não pudesse seguir o plano original?",
+      "tr": "",
+      "it": "",
+      "prompt": "Proponi un'alternativa ipotetica.",
+      "answer": "A gente reorganizaria as tarefas e buscaria outra opção.",
+      "role": "B",
+      "cue": [
+        14.475,
+        27.079
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "O que você mudaria na última viagem?",
+      "tr": "",
+      "it": "",
+      "prompt": "Parla di una scelta passata ipotetica.",
+      "answer": "Se eu tivesse conferido a mochila, teria evitado o problema com a carteira.",
+      "role": "C",
+      "cue": [
+        27.539,
+        40.486
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Você prefere que eu participe da reunião?",
+      "tr": "",
+      "it": "",
+      "prompt": "Usa gostaria que + congiuntivo imperfetto.",
+      "answer": "Sim, gostaria que você participasse para explicar as regras.",
+      "role": "D",
+      "cue": [
+        40.946,
+        53.484
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Se você fosse responsável pelo projeto, o que faria?",
+      "tr": "",
+      "it": "",
+      "prompt": "Formula due priorità.",
+      "answer": "Eu manteria a segurança e ouviria as pessoas antes de decidir.",
+      "role": "I",
+      "cue": [
+        53.944,
+        67.112
+      ]
+    }
+  ]
+}

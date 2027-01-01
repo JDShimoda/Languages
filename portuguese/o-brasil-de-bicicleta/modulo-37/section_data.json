@@ -1,0 +1,520 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Na manhã da etapa na Chapada, a previsão indicava temperatura alta e pouca sombra. A coordenação avisou que o percurso longo seria mantido apenas para quem cumprisse os critérios de segurança. Havia pontos de apoio e uma alternativa autorizada de menor distância. André sentiu a vontade de provar que ainda era capaz de seguir com os primeiros.",
+      "tr": "",
+      "it": "La mattina della tappa nella Chapada, le previsioni indicavano temperature alte e poca ombra. Il coordinamento avvisò che il percorso lungo sarebbe rimasto disponibile solo a chi soddisfacesse i criteri di sicurezza. C'erano punti di assistenza e un'alternativa autorizzata più breve. André sentì il desiderio di provare che era ancora in grado di stare con i primi.",
+      "role": "N",
+      "cue": [
+        0.22,
+        20.714
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Por causa do calor, a equipe deve ajustar o ritmo e seguir as orientações dos responsáveis. A mudança de percurso não significa perder a competição: a gente avalia o conjunto do desempenho. Se as condições piorarem, interromperemos a atividade.",
+      "tr": "",
+      "it": "A causa del caldo, la squadra deve adattare il ritmo e seguire le indicazioni dei responsabili. Il cambiamento di percorso non significa perdere la gara: valutiamo l'insieme della prestazione. Se le condizioni peggiorano, interromperemo l'attività.",
+      "role": "D",
+      "cue": [
+        21.174,
+        40.342
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Eu me lembro do que aconteceu com o Caio. Quero evitar outro problema, portanto vou escolher o percurso indicado para mim. Isso pode reduzir nossa pontuação de velocidade, mas aumenta a possibilidade de chegarmos juntos.",
+      "tr": "",
+      "it": "Ricordo ciò che è successo a Caio. Voglio evitare un altro problema, quindi sceglierò il percorso indicato per me. Questo può ridurre il nostro punteggio di velocità, ma aumenta la possibilità di arrivare insieme.",
+      "role": "M",
+      "cue": [
+        40.802,
+        52.59
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "A Horizonte fez a mesma escolha. Uma consequência boa é que poderemos ter mais tempo na atividade comunitária. O resultado de hoje não depende só dos quilômetros. Afinal, o desafio existe para aproximar pessoas, não para prejudicar ninguém.",
+      "tr": "",
+      "it": "Horizonte ha fatto la stessa scelta. Una conseguenza positiva è che potremo avere più tempo nell'attività comunitaria. Il risultato di oggi non dipende solo dai chilometri. In fondo la sfida esiste per avvicinare le persone, non per danneggiare nessuno.",
+      "role": "J",
+      "cue": [
+        53.05,
+        66.784
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "A mudança permitiu que as equipes chegassem antes do horário previsto. Elas ajudaram a organizar a oficina da tarde, de modo que mais moradores puderam participar. André percebeu a relação entre uma decisão pequena e um resultado grande: não precisava vencer cada minuto para fazer a viagem valer a pena.",
+      "tr": "",
+      "it": "Il cambiamento consentì alle squadre di arrivare prima dell'orario previsto. Aiutarono a organizzare l'officina del pomeriggio, cosicché più abitanti poterono partecipare. André comprese il legame tra una piccola decisione e un grande risultato: non doveva vincere ogni minuto per rendere il viaggio importante.",
+      "role": "N",
+      "cue": [
+        67.244,
+        85.125
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Por causa da chuva, ficamos em casa.",
+      "tr": "",
+      "it": "A causa della pioggia siamo rimasti a casa.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.755
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Estava tarde, por isso liguei.",
+      "tr": "",
+      "it": "Era tardi, perciò ho telefonato.",
+      "role": "N",
+      "cue": [
+        3.215,
+        5.18
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não temos tempo, portanto vamos decidir agora.",
+      "tr": "",
+      "it": "Non abbiamo tempo, quindi decidiamo ora.",
+      "role": "N",
+      "cue": [
+        5.64,
+        8.553
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Isso pode provocar um atraso.",
+      "tr": "",
+      "it": "Questo può causare un ritardo.",
+      "role": "N",
+      "cue": [
+        9.013,
+        10.915
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Qual foi a consequência da decisão?",
+      "tr": "",
+      "it": "Qual è stata la conseguenza della decisione?",
+      "role": "N",
+      "cue": [
+        11.375,
+        13.582
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O problema afetou muitas pessoas.",
+      "tr": "",
+      "it": "Il problema ha interessato molte persone.",
+      "role": "N",
+      "cue": [
+        14.042,
+        16.263
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Precisamos evitar despesas desnecessárias.",
+      "tr": "",
+      "it": "Dobbiamo evitare spese inutili.",
+      "role": "N",
+      "cue": [
+        16.723,
+        19.781
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A mudança melhorou a situação.",
+      "tr": "",
+      "it": "Il cambiamento ha migliorato la situazione.",
+      "role": "N",
+      "cue": [
+        20.241,
+        22.313
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O preço alto reduziu a procura.",
+      "tr": "",
+      "it": "Il prezzo alto ha ridotto la domanda.",
+      "role": "N",
+      "cue": [
+        22.773,
+        24.917
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Fale mais devagar, de modo que todos entendam.",
+      "tr": "",
+      "it": "Parla più lentamente, affinché tutti capiscano.",
+      "role": "N",
+      "cue": [
+        25.377,
+        28.636
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ela ficou doente, então cancelou a viagem.",
+      "tr": "",
+      "it": "Si è ammalata, quindi ha annullato il viaggio.",
+      "role": "N",
+      "cue": [
+        29.096,
+        32.001
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Isso não depende apenas de mim.",
+      "tr": "",
+      "it": "Questo non dipende soltanto da me.",
+      "role": "N",
+      "cue": [
+        32.461,
+        34.233
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A medida deu resultado.",
+      "tr": "",
+      "it": "La misura ha dato risultati.",
+      "role": "N",
+      "cue": [
+        34.693,
+        36.445
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "No fim, a decisão valeu a pena.",
+      "tr": "",
+      "it": "Alla fine la decisione ne è valsa la pena.",
+      "role": "N",
+      "cue": [
+        36.905,
+        39.305
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não quero prejudicar ninguém.",
+      "tr": "",
+      "it": "Non voglio danneggiare nessuno.",
+      "role": "N",
+      "cue": [
+        39.765,
+        41.561
+      ]
+    },
+    {
+      "who": "M36 · Richiamo",
+      "ru": "É uma coisa que tem várias funções.",
+      "tr": "",
+      "it": "È una cosa che ha varie funzioni.",
+      "role": "N",
+      "cue": [
+        42.021,
+        44.329
+      ]
+    },
+    {
+      "who": "M34 · Richiamo",
+      "ru": "Precisamos respeitar o aviso.",
+      "tr": "",
+      "it": "Dobbiamo rispettare l'avviso.",
+      "role": "N",
+      "cue": [
+        44.789,
+        46.62
+      ]
+    },
+    {
+      "who": "M30 · Richiamo",
+      "ru": "Podemos melhorar juntos.",
+      "tr": "",
+      "it": "Possiamo migliorare insieme.",
+      "role": "N",
+      "cue": [
+        47.08,
+        48.623
+      ]
+    },
+    {
+      "who": "M23 · Richiamo",
+      "ru": "É importante que todo mundo saiba.",
+      "tr": "",
+      "it": "È importante che tutti sappiano.",
+      "role": "N",
+      "cue": [
+        49.083,
+        51.186
+      ]
+    },
+    {
+      "who": "M07 · Richiamo",
+      "ru": "Eu não sabia como resolver.",
+      "tr": "",
+      "it": "Non sapevo come risolvere.",
+      "role": "N",
+      "cue": [
+        51.646,
+        53.443
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Por causa do trânsito, chegamos uma hora depois.",
+      "tr": "",
+      "it": "A causa del traffico siamo arrivati un'ora dopo.",
+      "choices": [
+        "Siamo partiti un'ora dopo.",
+        "Abbiamo evitato il traffico arrivando un'ora prima.",
+        "A causa del traffico siamo arrivati un'ora dopo."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        0.22,
+        3.508
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O arquivo estava pesado, por isso não abriu.",
+      "tr": "",
+      "it": "Il file era pesante, perciò non si è aperto.",
+      "choices": [
+        "Non ha aperto il file perché non voleva.",
+        "Il file era pesante, perciò non si è aperto.",
+        "Il file si è aperto lentamente."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        3.968,
+        6.654
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O aumento do aluguel afetou vários negócios.",
+      "tr": "",
+      "it": "L'aumento dell'affitto ha colpito varie attività.",
+      "choices": [
+        "Varie attività hanno ridotto l'affitto.",
+        "L'aumento dell'affitto ha colpito varie attività.",
+        "La riduzione dell'affitto ha favorito i negozi."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        7.114,
+        9.879
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela falou baixo de modo que ninguém ouviu.",
+      "tr": "",
+      "it": "Ha parlato piano, così nessuno ha sentito.",
+      "choices": [
+        "Ha parlato piano affinché tutti sentissero.",
+        "Ha parlato piano, così nessuno ha sentito.",
+        "Non ha parlato affatto."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        10.339,
+        12.764
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A alteração evitou gastos extras.",
+      "tr": "",
+      "it": "Il cambiamento ha evitato spese extra.",
+      "choices": [
+        "Le spese hanno impedito il cambiamento.",
+        "Il cambiamento ha evitato spese extra.",
+        "Il cambiamento ha aumentato le spese."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        13.224,
+        15.606
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O resultado depende da quantidade de participantes.",
+      "tr": "",
+      "it": "Il risultato dipende dal numero di partecipanti.",
+      "choices": [
+        "Il numero di partecipanti dipende dal risultato.",
+        "Il risultato dipende dal numero di partecipanti.",
+        "Il risultato non dipende dai partecipanti."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        16.066,
+        19.337
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Perdeu o ônibus, então pediu um carro.",
+      "tr": "",
+      "it": "Ha perso l'autobus, quindi ha chiamato un'auto.",
+      "choices": [
+        "Ha perso l'autobus, quindi ha chiamato un'auto.",
+        "Ha preso l'autobus dopo l'auto.",
+        "Ha perso l'auto e preso l'autobus."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        19.797,
+        22.325
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O erro prejudicou o atendimento.",
+      "tr": "",
+      "it": "L'errore ha danneggiato il servizio.",
+      "choices": [
+        "Il servizio ha corretto l'errore.",
+        "Il servizio è migliorato.",
+        "L'errore ha danneggiato il servizio."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        22.785,
+        24.902
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não havia espaço, portanto mudamos de sala.",
+      "tr": "",
+      "it": "Non c'era spazio, quindi abbiamo cambiato stanza.",
+      "choices": [
+        "Non c'era spazio, quindi abbiamo cambiato stanza.",
+        "Abbiamo cambiato stanza prima che si riempisse.",
+        "La stanza era abbastanza grande."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        25.362,
+        28.197
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A conversa ajudou a reduzir o conflito.",
+      "tr": "",
+      "it": "La conversazione ha aiutato a ridurre il conflitto.",
+      "choices": [
+        "La conversazione ha aiutato a ridurre il conflitto.",
+        "La conversazione ha provocato il conflitto.",
+        "Il conflitto ha impedito la conversazione."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        28.657,
+        30.996
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Joana",
+      "ru": "Por que você chegou atrasado?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega causa e conseguenza concreta.",
+      "answer": "Perdi o trem, por isso tive que esperar o próximo.",
+      "role": "J",
+      "cue": [
+        0.22,
+        11.401
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Qual foi o efeito dessa decisão?",
+      "tr": "",
+      "it": "",
+      "prompt": "Descrivi un risultato positivo.",
+      "answer": "A gente economizou tempo e conseguiu ajudar mais pessoas.",
+      "role": "D",
+      "cue": [
+        11.861,
+        23.748
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Como podemos evitar esse problema?",
+      "tr": "",
+      "it": "",
+      "prompt": "Proponi una misura e il suo effetto.",
+      "answer": "Podemos confirmar os horários antes, de modo que ninguém espere.",
+      "role": "B",
+      "cue": [
+        24.208,
+        36.125
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Valeu a pena mudar de plano?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rispondi e motiva.",
+      "answer": "Sim, porque a mudança reduziu os custos.",
+      "role": "C",
+      "cue": [
+        36.585,
+        47.829
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "O que acontece se não houver material?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega conseguenza e alternativa.",
+      "answer": "O trabalho vai atrasar, portanto teremos que reorganizar a equipe.",
+      "role": "I",
+      "cue": [
+        48.289,
+        60.494
+      ]
+    }
+  ]
+}

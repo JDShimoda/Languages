@@ -1,0 +1,16 @@
+{
+  "title": "Se eu pudesse voltar",
+  "italianTitle": "Se potessi tornare indietro",
+  "nativeTitle": "Se eu pudesse voltar",
+  "module": 28,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Parlare di ipotesi e scelte controfattuali con congiuntivo imperfetto e condizionale.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 19,
+    "palestra": 10,
+    "missione": 5
+  }
+}

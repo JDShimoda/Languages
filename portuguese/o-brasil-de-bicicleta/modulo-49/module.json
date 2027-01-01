@@ -1,0 +1,16 @@
+{
+  "title": "A última curva",
+  "italianTitle": "L'ultima curva",
+  "nativeTitle": "A última curva",
+  "module": 49,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Sintetizzare gli eventi e valutare un risultato senza esagerazione.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 5,
+    "blocchi": 22,
+    "palestra": 10,
+    "missione": 5
+  }
+}

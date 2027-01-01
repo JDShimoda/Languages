@@ -1,0 +1,16 @@
+{
+  "title": "O que dizem os números",
+  "italianTitle": "Ciò che dicono i numeri",
+  "nativeTitle": "O que dizem os números",
+  "module": 43,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Comprendere e riassumere una fonte di informazione.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 5,
+    "blocchi": 20,
+    "palestra": 10,
+    "missione": 5
+  }
+}

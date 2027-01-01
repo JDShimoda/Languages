@@ -1,0 +1,476 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Enquanto as equipes descansavam num pátio perto da chegada, André observou um menino que tentava encher o pneu de uma bicicleta pequena. Nina, que também participava do apoio mecânico do desafio, aproximou-se para ajudá-lo. Caio perguntou como ela tinha começado a trabalhar com bicicletas.",
+      "tr": "",
+      "it": "Mentre le squadre riposavano in un cortile vicino all'arrivo, André osservò un bambino che cercava di gonfiare la ruota di una bicicletta piccola. Nina, che partecipava anche all'assistenza meccanica della sfida, si avvicinò per aiutarlo. Caio chiese come avesse cominciato a lavorare con le biciclette.",
+      "role": "N",
+      "cue": [
+        0.22,
+        17.184
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Quando eu era criança, meu pai tinha uma oficina. Eu ficava lá depois da escola, observava os clientes e aprendia aos poucos. Todo sábado a gente consertava as bicicletas dos vizinhos. Não havia muito dinheiro, mas sempre tinha alguém disposto a ensinar.",
+      "tr": "",
+      "it": "Quando ero bambina, mio padre aveva un'officina. Restavo lì dopo la scuola, osservavo i clienti e imparavo poco a poco. Ogni sabato riparavamo le biciclette dei vicini. Non c'erano molti soldi, ma c'era sempre qualcuno disposto a insegnare.",
+      "role": "I",
+      "cue": [
+        17.644,
+        31.753
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Eu morava num bairro onde quase todo mundo usava bicicleta. Costumava sair com meus amigos e voltar só quando escurecia. Depois comecei a trabalhar demais; passava o dia inteiro sentado ou resolvendo problemas dos outros. Parecia que nunca sobrava tempo para mim.",
+      "tr": "",
+      "it": "Abitavo in un quartiere dove quasi tutti usavano la bicicletta. Ero solito uscire con gli amici e tornare solo quando faceva buio. Poi cominciai a lavorare troppo; trascorrevo giornate intere seduto o risolvendo i problemi degli altri. Sembrava che non mi restasse mai tempo per me.",
+      "role": "M",
+      "cue": [
+        32.213,
+        47.231
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Na minha escola acontecia uma coisa parecida. Alguns alunos queriam pedalar, mas as bicicletas ficavam quebradas durante meses. Quando alguém ajudava, eles voltavam a brincar juntos. É por isso que esse projeto faz sentido para mim.",
+      "tr": "",
+      "it": "Nella mia scuola succedeva qualcosa di simile. Alcuni alunni volevano pedalare, ma le biciclette restavano rotte per mesi. Quando qualcuno aiutava, tornavano a giocare insieme. È per questo che il progetto ha senso per me.",
+      "role": "B",
+      "cue": [
+        47.691,
+        60.705
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "O menino terminou de encher o pneu e saiu pedalando. André percebeu o contraste entre o entusiasmo dele e a própria preocupação com os minutos perdidos na competição. Antes de ir embora, Caio gravou uma breve entrevista com Nina, depois de pedir sua autorização.",
+      "tr": "",
+      "it": "Il bambino finì di gonfiare la gomma e partì pedalando. André percepì il contrasto tra il suo entusiasmo e la propria preoccupazione per i minuti persi nella competizione. Prima di andare via, Caio registrò una breve intervista con Nina, dopo averle chiesto il permesso.",
+      "role": "N",
+      "cue": [
+        61.165,
+        76.461
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Quando a gente contar essa história, quero mostrar mais do que a nossa classificação. Quero que as pessoas entendam por que a gente está aqui.",
+      "tr": "",
+      "it": "Quando racconteremo questa storia, voglio mostrare più della nostra classifica. Voglio che le persone capiscano perché siamo qui.",
+      "role": "C",
+      "cue": [
+        76.921,
+        84.719
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Quando eu era criança...",
+      "tr": "",
+      "it": "Quando ero bambino/a...",
+      "role": "N",
+      "cue": [
+        0.22,
+        1.635
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu morava nesse bairro.",
+      "tr": "",
+      "it": "Abitavo in questo quartiere.",
+      "role": "N",
+      "cue": [
+        2.095,
+        3.62
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Costumava sair aos domingos.",
+      "tr": "",
+      "it": "Ero solito uscire la domenica.",
+      "role": "N",
+      "cue": [
+        4.08,
+        5.874
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Meu pai trabalhava numa oficina.",
+      "tr": "",
+      "it": "Mio padre lavorava in un'officina.",
+      "role": "N",
+      "cue": [
+        6.334,
+        8.233
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A gente brincava na rua.",
+      "tr": "",
+      "it": "Giocavamo per strada.",
+      "role": "N",
+      "cue": [
+        8.693,
+        10.366
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não havia muito dinheiro.",
+      "tr": "",
+      "it": "Non c'erano molti soldi.",
+      "role": "N",
+      "cue": [
+        10.826,
+        12.449
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Sempre tinha alguém por perto.",
+      "tr": "",
+      "it": "C'era sempre qualcuno nei paraggi.",
+      "role": "N",
+      "cue": [
+        12.909,
+        14.806
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu passava horas estudando.",
+      "tr": "",
+      "it": "Trascorrevo ore a studiare.",
+      "role": "N",
+      "cue": [
+        15.266,
+        17.203
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Antes, eu não tinha tempo.",
+      "tr": "",
+      "it": "Prima non avevo tempo.",
+      "role": "N",
+      "cue": [
+        17.663,
+        19.727
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "As coisas eram diferentes.",
+      "tr": "",
+      "it": "Le cose erano diverse.",
+      "role": "N",
+      "cue": [
+        20.187,
+        22.104
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ela queria aprender a nadar.",
+      "tr": "",
+      "it": "Voleva imparare a nuotare.",
+      "role": "N",
+      "cue": [
+        22.564,
+        24.357
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Todo dia eu voltava cedo.",
+      "tr": "",
+      "it": "Ogni giorno tornavo presto.",
+      "role": "N",
+      "cue": [
+        24.817,
+        26.647
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Antigamente, quase todo mundo comprava aqui.",
+      "tr": "",
+      "it": "Una volta quasi tutti compravano qui.",
+      "role": "N",
+      "cue": [
+        27.107,
+        30.02
+      ]
+    },
+    {
+      "who": "M05 · Richiamo",
+      "ru": "Precisei descansar um pouco.",
+      "tr": "",
+      "it": "Ho avuto bisogno di riposare un po'.",
+      "role": "N",
+      "cue": [
+        30.48,
+        32.408
+      ]
+    },
+    {
+      "who": "M03 · Richiamo",
+      "ru": "Vamos passar no mercado.",
+      "tr": "",
+      "it": "Passiamo al mercato.",
+      "role": "N",
+      "cue": [
+        32.868,
+        34.363
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Antes, ela trabalhava à noite.",
+      "tr": "",
+      "it": "Prima lavorava di notte.",
+      "choices": [
+        "Ieri ha lavorato di notte.",
+        "Prima lavorava di notte.",
+        "Da domani lavorerà di notte."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.502
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Quando a gente era jovem, viajava muito.",
+      "tr": "",
+      "it": "Quando eravamo giovani viaggiavamo molto.",
+      "choices": [
+        "Quando saremo giovani viaggeremo molto.",
+        "Quando eravamo giovani viaggiavamo molto.",
+        "Da giovani abbiamo fatto un viaggio."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        2.962,
+        5.441
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ele morava perto da escola.",
+      "tr": "",
+      "it": "Abitava vicino alla scuola.",
+      "choices": [
+        "Abitava vicino alla scuola.",
+        "Si è trasferito vicino alla scuola.",
+        "Abiterà vicino alla scuola."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        5.901,
+        7.895
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Chovia bastante naquela época.",
+      "tr": "",
+      "it": "In quel periodo pioveva molto.",
+      "choices": [
+        "Ieri è piovuto molto.",
+        "Tra poco pioverà molto.",
+        "In quel periodo pioveva molto."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        8.355,
+        10.436
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu ia a pé para o trabalho todos os dias.",
+      "tr": "",
+      "it": "Andavo al lavoro a piedi tutti i giorni.",
+      "choices": [
+        "Sono andato a piedi al lavoro ieri.",
+        "Andavo al lavoro a piedi tutti i giorni.",
+        "Andrò a piedi al lavoro domani."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        10.896,
+        13.572
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A loja fechava às seis.",
+      "tr": "",
+      "it": "Il negozio chiudeva alle sei.",
+      "choices": [
+        "Il negozio ha chiuso ieri alle sei.",
+        "Il negozio apre alle sei.",
+        "Il negozio chiudeva alle sei."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        14.032,
+        15.737
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela sempre trazia comida para nós.",
+      "tr": "",
+      "it": "Portava sempre da mangiare per noi.",
+      "choices": [
+        "Noi le portavamo da mangiare.",
+        "Portava sempre da mangiare per noi.",
+        "Ha portato del cibo ieri."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        16.197,
+        18.416
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você sabia o nome dele?",
+      "tr": "",
+      "it": "Sapevi il suo nome?",
+      "choices": [
+        "Sapevi il suo nome?",
+        "Conosci il suo indirizzo?",
+        "Hai appena scoperto il suo nome?"
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        18.876,
+        20.489
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não tinha ninguém em casa.",
+      "tr": "",
+      "it": "Non c'era nessuno in casa.",
+      "choices": [
+        "Non c'è ancora nessuno in casa.",
+        "Non sono tornato a casa.",
+        "Non c'era nessuno in casa."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        20.949,
+        22.646
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu ficava cansado depois do treino.",
+      "tr": "",
+      "it": "Mi stancavo dopo l'allenamento.",
+      "choices": [
+        "Mi sono stancato durante l'allenamento.",
+        "Mi stancavo dopo l'allenamento.",
+        "Mi stancherò prima dell'allenamento."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        23.106,
+        25.449
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Nina",
+      "ru": "Como era o bairro onde você cresceu?",
+      "tr": "",
+      "it": "",
+      "prompt": "Descrivi il tuo quartiere da bambino con due dettagli.",
+      "answer": "Era tranquilo e tinha muitos espaços para brincar.",
+      "role": "I",
+      "cue": [
+        0.22,
+        11.903
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "O que você costumava fazer aos domingos?",
+      "tr": "",
+      "it": "",
+      "prompt": "Descrivi un'abitudine passata.",
+      "answer": "Eu costumava passear com os amigos.",
+      "role": "C",
+      "cue": [
+        12.363,
+        23.416
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Você tinha muito tempo livre antes?",
+      "tr": "",
+      "it": "",
+      "prompt": "Confronta prima e ora.",
+      "answer": "Antes não tinha muito tempo, mas agora consigo organizar melhor meu dia.",
+      "role": "B",
+      "cue": [
+        23.876,
+        36.478
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Onde você trabalhava cinco anos atrás?",
+      "tr": "",
+      "it": "",
+      "prompt": "Descrivi una situazione passata.",
+      "answer": "Eu trabalhava numa empresa pequena, perto da minha casa.",
+      "role": "D",
+      "cue": [
+        36.938,
+        49.289
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Por que você gostava daquela escola?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega una ragione e un'abitudine.",
+      "answer": "Gostava porque os professores eram ótimos e a gente aprendia brincando.",
+      "role": "J",
+      "cue": [
+        49.749,
+        62.115
+      ]
+    }
+  ]
+}

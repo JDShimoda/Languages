@@ -1,0 +1,16 @@
+{
+  "title": "A subida precisa de um plano",
+  "italianTitle": "La salita ha bisogno di un piano",
+  "nativeTitle": "A subida precisa de um plano",
+  "module": 23,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Esprimere desideri, richieste e necessità che coinvolgono altre persone.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 20,
+    "palestra": 10,
+    "missione": 5
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Uma ajuda inesperada",
+  "italianTitle": "Un aiuto inatteso",
+  "nativeTitle": "Uma ajuda inesperada",
+  "module": 8,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Chiedere e offrire aiuto, usare potere, dovere e necessità.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 15,
+    "palestra": 10,
+    "missione": 5
+  }
+}

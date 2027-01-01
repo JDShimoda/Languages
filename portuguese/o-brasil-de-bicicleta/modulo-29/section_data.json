@@ -1,0 +1,520 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "A resposta da empresa ainda não tinha chegado quando a equipe começou a organizar o quarto encontro, na Bahia. As bicicletas viajariam num transporte autorizado; as pessoas usariam o deslocamento combinado pela organização e voltariam ao trabalho entre os blocos. O próximo trecho exigia planejamento com antecedência, principalmente por causa do calor.",
+      "tr": "",
+      "it": "La risposta dell'azienda non era ancora arrivata quando la squadra cominciò a organizzare il quarto incontro, in Bahia. Le bici avrebbero viaggiato con un trasporto autorizzato; le persone avrebbero usato lo spostamento concordato dall'organizzazione e sarebbero tornate al lavoro fra i blocchi. Il prossimo tratto richiedeva pianificazione anticipata, soprattutto per il caldo.",
+      "role": "N",
+      "cue": [
+        0.22,
+        20.269
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Quando a resposta chegar, vou ler todas as condições. Se a empresa aceitar nossa contraproposta, a gente confirma os gastos adicionais. Se não aceitar, vamos reduzir as despesas e manter só o que for essencial para viajar com segurança.",
+      "tr": "",
+      "it": "Quando arriverà la risposta, leggerò tutte le condizioni. Se l'azienda accetterà la controproposta, confermeremo le spese aggiuntive. Se non accetterà, ridurremo le spese mantenendo soltanto l'essenziale per viaggiare in sicurezza.",
+      "role": "B",
+      "cue": [
+        20.729,
+        34.068
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Quando eu souber os horários do transporte, vou organizar a filmagem. Assim que as bicicletas estiverem prontas, posso fazer a lista de verificação. Se vocês tiverem alguma mudança, me avisem antes de fechar a reserva.",
+      "tr": "",
+      "it": "Quando saprò gli orari del trasporto, organizzerò le riprese. Appena le bici saranno pronte potrò fare la checklist. Se avrete modifiche avvisatemi prima di chiudere la prenotazione.",
+      "role": "C",
+      "cue": [
+        34.528,
+        47.248
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Eu fui orientado a voltar aos treinos de forma gradual, e vou seguir isso. Quando eu estiver confortável e quando o responsável pela etapa liberar minha participação, a gente vai decidir o percurso. Se for preciso escolher a rota curta de novo, faremos isso sem vergonha.",
+      "tr": "",
+      "it": "Mi è stato consigliato di tornare gradualmente agli allenamenti e seguirò l'indicazione. Quando starò bene e quando il responsabile della tappa autorizzerà la mia partecipazione, decideremo il percorso. Se sarà necessario scegliere di nuovo quello breve, lo faremo senza vergogna.",
+      "role": "M",
+      "cue": [
+        47.708,
+        62.329
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Perto do almoço, Renato enviou a nova versão da proposta. A empresa concordava com a participação das outras equipes e com a independência editorial, mas reduzia o valor financeiro. Bia conferiu a cláusula, Caio verificou o prazo, e André consultou o orçamento. A ajuda ainda cobria parte do transporte sem exigir uma publicidade enganosa.",
+      "tr": "",
+      "it": "Verso l'ora di pranzo Renato inviò la nuova versione della proposta. L'azienda accettava la partecipazione delle altre squadre e l'indipendenza editoriale, ma riduceva l'importo economico. Bia controllò la clausola, Caio verificò la scadenza, André consultò il bilancio. L'aiuto copriva ancora parte del trasporto senza richiedere pubblicità ingannevole.",
+      "role": "N",
+      "cue": [
+        62.789,
+        84.26
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Quando todos lerem e concordarem, vamos assinar. Depois que o apoio for confirmado, a gente atualiza o plano. Não somos obrigados a aceitar tudo para fazer alguma coisa acontecer.",
+      "tr": "",
+      "it": "Quando tutti avranno letto e saranno d'accordo, firmeremo. Dopo che il sostegno sarà confermato aggiorneremo il piano. Non siamo obbligati ad accettare tutto per far succedere qualcosa.",
+      "role": "M",
+      "cue": [
+        84.72,
+        95.51
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Quando a resposta chegar, aviso você.",
+      "tr": "",
+      "it": "Quando arriverà la risposta ti avviso.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.632
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Assim que eu souber, te mando.",
+      "tr": "",
+      "it": "Appena saprò te lo mando.",
+      "role": "N",
+      "cue": [
+        3.092,
+        5.2
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se você tiver tempo, me liga.",
+      "tr": "",
+      "it": "Se avrai tempo chiamami.",
+      "role": "N",
+      "cue": [
+        5.66,
+        7.782
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quando estiver pronto, podemos sair.",
+      "tr": "",
+      "it": "Quando sarà pronto possiamo uscire.",
+      "role": "N",
+      "cue": [
+        8.242,
+        10.496
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se houver mudança, eu aviso.",
+      "tr": "",
+      "it": "Se ci sarà un cambiamento avviso.",
+      "role": "N",
+      "cue": [
+        10.956,
+        13.039
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se for necessário, faremos isso.",
+      "tr": "",
+      "it": "Se sarà necessario lo faremo.",
+      "role": "N",
+      "cue": [
+        13.499,
+        15.63
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Logo que você chegar, conversamos.",
+      "tr": "",
+      "it": "Non appena arriverai parleremo.",
+      "role": "N",
+      "cue": [
+        16.09,
+        18.279
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Depois que tudo for confirmado...",
+      "tr": "",
+      "it": "Dopo che tutto sarà confermato...",
+      "role": "N",
+      "cue": [
+        18.739,
+        20.911
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quando a gente fizer a reserva...",
+      "tr": "",
+      "it": "Quando faremo la prenotazione...",
+      "role": "N",
+      "cue": [
+        21.371,
+        23.091
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se eles aceitarem, vamos assinar.",
+      "tr": "",
+      "it": "Se accetteranno firmeremo.",
+      "role": "N",
+      "cue": [
+        23.551,
+        25.698
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Faça o que for possível.",
+      "tr": "",
+      "it": "Fai ciò che sarà possibile.",
+      "role": "N",
+      "cue": [
+        26.158,
+        27.837
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Até quando o prazo estiver aberto.",
+      "tr": "",
+      "it": "Finché la scadenza sarà aperta.",
+      "role": "N",
+      "cue": [
+        28.297,
+        30.381
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quando eu puder, vou ajudar.",
+      "tr": "",
+      "it": "Quando potrò aiuterò.",
+      "role": "N",
+      "cue": [
+        30.841,
+        32.612
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Se vocês quiserem, eu posso ir.",
+      "tr": "",
+      "it": "Se vorrete posso andare.",
+      "role": "N",
+      "cue": [
+        33.072,
+        35.065
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quando todos concordarem, decidimos.",
+      "tr": "",
+      "it": "Quando tutti saranno d'accordo decidiamo.",
+      "role": "N",
+      "cue": [
+        35.525,
+        38.181
+      ]
+    },
+    {
+      "who": "M28 · Richiamo",
+      "ru": "Se eu pudesse, faria diferente.",
+      "tr": "",
+      "it": "Se potessi, farei diversamente.",
+      "role": "N",
+      "cue": [
+        38.641,
+        40.721
+      ]
+    },
+    {
+      "who": "M26 · Richiamo",
+      "ru": "Teremos mais informações amanhã.",
+      "tr": "",
+      "it": "Avremo più informazioni domani.",
+      "role": "N",
+      "cue": [
+        41.181,
+        43.139
+      ]
+    },
+    {
+      "who": "M22 · Richiamo",
+      "ru": "A gente ainda não confirmou.",
+      "tr": "",
+      "it": "Non abbiamo ancora confermato.",
+      "role": "N",
+      "cue": [
+        43.599,
+        45.203
+      ]
+    },
+    {
+      "who": "M15 · Richiamo",
+      "ru": "Tem disponibilidade para sexta?",
+      "tr": "",
+      "it": "Avete disponibilità per venerdì?",
+      "role": "N",
+      "cue": [
+        45.663,
+        47.785
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Quando eu tiver certeza, vou informar você.",
+      "tr": "",
+      "it": "Quando avrò certezza ti informerò.",
+      "choices": [
+        "Quando avevo certezza ti informavo.",
+        "Quando avrò certezza ti informerò.",
+        "Ti ho informato perché ero sicuro."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.729
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se você precisar, me chama.",
+      "tr": "",
+      "it": "Se ne avrai bisogno chiamami.",
+      "choices": [
+        "Se non hai bisogno chiamami.",
+        "Mi chiami perché hai bisogno adesso.",
+        "Se ne avrai bisogno chiamami."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        3.189,
+        5.172
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Assim que o documento chegar, vou revisar.",
+      "tr": "",
+      "it": "Appena arriverà il documento lo rivedrò.",
+      "choices": [
+        "Ho rivisto il documento prima che arrivasse.",
+        "Il documento è arrivato ma non lo rivedrò.",
+        "Appena arriverà il documento lo rivedrò."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        5.632,
+        8.117
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se eles forem amanhã, iremos juntos.",
+      "tr": "",
+      "it": "Se andranno domani andremo insieme.",
+      "choices": [
+        "Andremo domani indipendentemente da loro.",
+        "Se andavano ieri siamo andati insieme.",
+        "Se andranno domani andremo insieme."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        8.577,
+        10.99
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Quando ela fizer o pagamento, envie o comprovante.",
+      "tr": "",
+      "it": "Quando farà il pagamento, invii la ricevuta.",
+      "choices": [
+        "Invii la ricevuta prima del pagamento.",
+        "Lei ha fatto il pagamento e inviato la ricevuta.",
+        "Quando farà il pagamento, invii la ricevuta."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        11.45,
+        14.418
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se houver problema, procure atendimento.",
+      "tr": "",
+      "it": "Se ci sarà un problema cerchi assistenza.",
+      "choices": [
+        "Cerchi assistenza perché c'è già un problema.",
+        "Se ci sarà un problema cerchi assistenza.",
+        "Non cerchi assistenza se c'è un problema."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        14.878,
+        17.413
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Vou esperar até que todos estejam prontos.",
+      "tr": "",
+      "it": "Aspetterò finché tutti saranno pronti.",
+      "choices": [
+        "Non aspetterò che tutti siano pronti.",
+        "Aspetterò finché tutti saranno pronti.",
+        "Aspetterò dopo che tutti saranno pronti."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        17.873,
+        20.651
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Quando souberem o valor, vamos negociar.",
+      "tr": "",
+      "it": "Quando sapranno il valore, negozieremo.",
+      "choices": [
+        "Quando sapranno il valore, negozieremo.",
+        "Non sapranno il valore dopo la negoziazione.",
+        "Abbiamo negoziato prima di sapere il valore."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        21.111,
+        23.682
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se eu puder terminar hoje, envio amanhã.",
+      "tr": "",
+      "it": "Se riuscirò a finire oggi invierò domani.",
+      "choices": [
+        "Ho finito ieri e inviato oggi.",
+        "Se non finirò oggi invierò comunque domani.",
+        "Se riuscirò a finire oggi invierò domani."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        24.142,
+        26.787
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Logo que você sair, feche a porta.",
+      "tr": "",
+      "it": "Non appena uscirai chiudi la porta.",
+      "choices": [
+        "Apri la porta quando rientri.",
+        "Non appena uscirai chiudi la porta.",
+        "Chiudi la porta prima di uscire e non uscire."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        27.247,
+        29.562
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Caio",
+      "ru": "Quando você vai confirmar a viagem?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica la condizione necessaria prima.",
+      "answer": "Quando receber a resposta, vou confirmar a viagem.",
+      "role": "C",
+      "cue": [
+        0.22,
+        11.887
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "E se a empresa não aceitar?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega come modificheremo il piano.",
+      "answer": "Se não aceitar, a gente vai manter só as despesas essenciais.",
+      "role": "B",
+      "cue": [
+        12.347,
+        24.56
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "O que você fará se sentir dor de novo?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rispondi con un'azione prudente.",
+      "answer": "Se sentir dor de novo, vou parar e procurar a equipe de apoio.",
+      "role": "J",
+      "cue": [
+        25.02,
+        37.651
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Pode me avisar quando souber o horário?",
+      "tr": "",
+      "it": "",
+      "prompt": "Prometti con un blocco naturale.",
+      "answer": "Claro. Assim que eu souber, te aviso.",
+      "role": "D",
+      "cue": [
+        38.111,
+        49.734
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Quando a gente começa a revisão?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica una condizione relativa agli strumenti.",
+      "answer": "Quando todas as ferramentas estiverem prontas, começamos.",
+      "role": "I",
+      "cue": [
+        50.194,
+        62.261
+      ]
+    }
+  ]
+}

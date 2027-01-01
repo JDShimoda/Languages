@@ -1,0 +1,465 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "De volta ao alojamento, André recebeu uma mensagem da oficina. Nina, a mecânica que tinha ajudado na praia, podia revisar as bicicletas no sábado seguinte. Era uma oportunidade importante, porque a primeira etapa oficial estava marcada para dali a duas semanas.",
+      "tr": "",
+      "it": "Di ritorno all'alloggio, André ricevette un messaggio dall'officina. Nina, la meccanica che aveva aiutato sulla spiaggia, poteva revisionare le biciclette il sabato seguente. Era un'opportunità importante, perché la prima tappa ufficiale era fissata tra due settimane.",
+      "role": "N",
+      "cue": [
+        0.22,
+        16.653
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Oi, André! Posso atender vocês às oito da manhã, mas preciso que tragam as três bicicletas juntas. A revisão vai levar aproximadamente duas horas. Se o horário não servir, me avisem até quinta, por favor.",
+      "tr": "",
+      "it": "Ciao, André! Posso ricevervi alle otto del mattino, ma ho bisogno che portiate insieme le tre biciclette. La revisione durerà circa due ore. Se l'orario non va bene, avvisatemi entro giovedì, per favore.",
+      "role": "I",
+      "cue": [
+        17.113,
+        28.853
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Perfeito, vou confirmar com os dois. Talvez seja cedo demais para o Caio, que trabalha à noite. Você teria outro horário disponível? A gente consegue chegar às dez, se não houver problema.",
+      "tr": "",
+      "it": "Perfetto, confermerò con gli altri due. Forse è troppo presto per Caio, che lavora di notte. Avresti un altro orario disponibile? Possiamo arrivare alle dieci, se non ci sono problemi.",
+      "role": "M",
+      "cue": [
+        29.313,
+        41.243
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Foi mal, eu tinha esquecido que vou fotografar um evento na sexta. Às oito não dá, mas às dez eu consigo. Posso ficar responsável por levar as bicicletas e volto para buscar vocês depois da revisão.",
+      "tr": "",
+      "it": "Scusate, avevo dimenticato che venerdì fotograferò un evento. Alle otto non riesco, ma alle dieci sì. Posso occuparmi di portare le biciclette e tornare a prendervi dopo la revisione.",
+      "role": "C",
+      "cue": [
+        41.703,
+        53.562
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Então vou reservar o horário das dez. André, manda uma mensagem para a Nina e confirma tudo. Se alguém se atrasar, avisa no grupo. Não vamos correr nem ficar preocupados por causa de uma hora.",
+      "tr": "",
+      "it": "Allora prenoterò l'orario delle dieci. André, manda un messaggio a Nina e conferma tutto. Se qualcuno fa tardi, avvisi nel gruppo. Non correremo né ci preoccuperemo per un'ora.",
+      "role": "B",
+      "cue": [
+        54.022,
+        64.928
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "No sábado, a equipe chegou dez minutos antes do combinado. Nina sorriu ao ver as três bicicletas alinhadas, com os acessórios separados. O pequeno acordo funcionou e André começou a confiar naquela equipe que mal conhecia.",
+      "tr": "",
+      "it": "Sabato, la squadra arrivò dieci minuti prima del previsto. Nina sorrise vedendo le tre biciclette allineate, con gli accessori separati. Il piccolo accordo funzionò e André cominciò a fidarsi di quella squadra che conosceva appena.",
+      "role": "N",
+      "cue": [
+        65.388,
+        79.286
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Vamos marcar para sábado.",
+      "tr": "",
+      "it": "Fissiamo per sabato.",
+      "role": "N",
+      "cue": [
+        0.22,
+        1.804
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Esse horário serve para você?",
+      "tr": "",
+      "it": "Questo orario ti va bene?",
+      "role": "N",
+      "cue": [
+        2.264,
+        4.05
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Às oito não dá.",
+      "tr": "",
+      "it": "Alle otto non riesco.",
+      "role": "N",
+      "cue": [
+        4.51,
+        5.716
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Você tem outro horário disponível?",
+      "tr": "",
+      "it": "Hai un altro orario disponibile?",
+      "role": "N",
+      "cue": [
+        6.176,
+        8.176
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Posso chegar um pouco mais tarde?",
+      "tr": "",
+      "it": "Posso arrivare un po' più tardi?",
+      "role": "N",
+      "cue": [
+        8.636,
+        10.576
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vou confirmar com ela.",
+      "tr": "",
+      "it": "Confermerò con lei.",
+      "role": "N",
+      "cue": [
+        11.036,
+        12.479
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Me avisa se mudar alguma coisa.",
+      "tr": "",
+      "it": "Avvisami se cambia qualcosa.",
+      "role": "N",
+      "cue": [
+        12.939,
+        15.113
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Desculpa pelo atraso.",
+      "tr": "",
+      "it": "Scusa per il ritardo.",
+      "role": "N",
+      "cue": [
+        15.573,
+        17.141
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Cheguei antes do combinado.",
+      "tr": "",
+      "it": "Sono arrivato prima del previsto.",
+      "role": "N",
+      "cue": [
+        17.601,
+        19.283
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A reunião foi adiada.",
+      "tr": "",
+      "it": "La riunione è stata rinviata.",
+      "role": "N",
+      "cue": [
+        19.743,
+        21.679
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ainda está de pé?",
+      "tr": "",
+      "it": "È ancora confermato?",
+      "role": "N",
+      "cue": [
+        22.139,
+        23.431
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A gente se fala amanhã.",
+      "tr": "",
+      "it": "Ci sentiamo domani.",
+      "role": "N",
+      "cue": [
+        23.891,
+        25.323
+      ]
+    },
+    {
+      "who": "M03 · Richiamo",
+      "ru": "Fica do outro lado da rua.",
+      "tr": "",
+      "it": "È dall'altro lato della strada.",
+      "role": "N",
+      "cue": [
+        25.783,
+        27.672
+      ]
+    },
+    {
+      "who": "M01 · Richiamo",
+      "ru": "Ainda dá tempo.",
+      "tr": "",
+      "it": "Siamo ancora in tempo.",
+      "role": "N",
+      "cue": [
+        28.132,
+        29.327
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "O médico tem horário às três.",
+      "tr": "",
+      "it": "Il medico ha un orario disponibile alle tre.",
+      "choices": [
+        "Il medico arriva alle tre.",
+        "Il medico chiude alle tre.",
+        "Il medico ha un orario disponibile alle tre."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.061
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A gente vai se encontrar depois do almoço.",
+      "tr": "",
+      "it": "Ci incontreremo dopo pranzo.",
+      "choices": [
+        "Abbiamo già pranzato insieme.",
+        "Ci incontreremo dopo pranzo.",
+        "Ci incontriamo prima di pranzo."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        2.521,
+        4.964
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não vou conseguir chegar a tempo.",
+      "tr": "",
+      "it": "Non riuscirò ad arrivare in tempo.",
+      "choices": [
+        "Non ho ancora tempo di partire.",
+        "Arriverò prima del previsto.",
+        "Non riuscirò ad arrivare in tempo."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        5.424,
+        7.274
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você pode remarcar para quarta?",
+      "tr": "",
+      "it": "Puoi spostare a mercoledì?",
+      "choices": [
+        "Puoi annullare mercoledì?",
+        "Puoi confermare per martedì?",
+        "Puoi spostare a mercoledì?"
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        7.734,
+        9.476
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O encontro ainda está de pé.",
+      "tr": "",
+      "it": "L'incontro è ancora confermato.",
+      "choices": [
+        "L'incontro non è ancora fissato.",
+        "L'incontro è ancora confermato.",
+        "L'incontro è stato annullato."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        9.936,
+        11.767
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu tinha combinado às dez.",
+      "tr": "",
+      "it": "Avevo fissato alle dieci.",
+      "choices": [
+        "Sono arrivato alle dieci.",
+        "Fisserò alle dieci.",
+        "Avevo fissato alle dieci."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        12.227,
+        13.97
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Me liga quando chegar.",
+      "tr": "",
+      "it": "Chiamami quando arrivi.",
+      "choices": [
+        "Chiamami se non arrivi.",
+        "Chiamami quando arrivi.",
+        "Chiamami prima di partire."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        14.43,
+        15.859
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eles vão sair mais cedo amanhã.",
+      "tr": "",
+      "it": "Domani partiranno prima.",
+      "choices": [
+        "Domani partiranno prima.",
+        "Ieri sono partiti prima.",
+        "Domani arriveranno più tardi."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        16.319,
+        18.076
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O horário mudou por causa da chuva.",
+      "tr": "",
+      "it": "L'orario è cambiato a causa della pioggia.",
+      "choices": [
+        "La pioggia è prevista a quell'ora.",
+        "L'orario non è cambiato.",
+        "L'orario è cambiato a causa della pioggia."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        18.536,
+        20.525
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O ônibus atrasou quinze minutos.",
+      "tr": "",
+      "it": "L'autobus ha fatto quindici minuti di ritardo.",
+      "choices": [
+        "L'autobus ha fatto quindici minuti di ritardo.",
+        "L'autobus è partito un quarto d'ora prima.",
+        "L'autobus arriva tra quindici minuti."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        20.985,
+        23.258
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Nina",
+      "ru": "Você consegue vir às oito?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rifiuta con gentilezza, proponi le dieci.",
+      "answer": "Às oito não consigo. Pode ser às dez?",
+      "role": "I",
+      "cue": [
+        0.22,
+        11.711
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "O encontro ainda está de pé?",
+      "tr": "",
+      "it": "",
+      "prompt": "Conferma e specifica il luogo.",
+      "answer": "Sim, está confirmado. A gente se encontra na oficina.",
+      "role": "B",
+      "cue": [
+        12.171,
+        24.299
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Você já falou com a Nina?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dì che lo farai prima di giovedì.",
+      "answer": "Ainda não, mas vou falar com ela antes de quinta.",
+      "role": "C",
+      "cue": [
+        24.759,
+        35.773
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Vou me atrasar dez minutos, tudo bem?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rassicura e proponi di aspettare.",
+      "answer": "Tudo bem. Vou esperar você aqui.",
+      "role": "J",
+      "cue": [
+        36.233,
+        47.789
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Quando vocês vão começar a viagem?",
+      "tr": "",
+      "it": "",
+      "prompt": "Descrivi un piano prossimo con giorno e ora.",
+      "answer": "A gente vai sair sábado às sete da manhã.",
+      "role": "D",
+      "cue": [
+        48.249,
+        59.393
+      ]
+    }
+  ]
+}

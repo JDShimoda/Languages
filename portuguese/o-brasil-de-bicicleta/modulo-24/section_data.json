@@ -1,0 +1,520 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "A prova da serra começou cedo. André manteve o ritmo combinado durante quase toda a primeira subida, mas uma dor leve no joelho apareceu quando tentou acelerar. Parou no ponto de apoio e falou com a equipe. Depois da avaliação local, recebeu a orientação de não forçar naquele trecho.",
+      "tr": "",
+      "it": "La prova della serra cominciò presto. André mantenne il ritmo stabilito per quasi tutta la prima salita, ma apparve un lieve dolore al ginocchio quando tentò di accelerare. Si fermò al punto di supporto e parlò con la squadra. Dopo una valutazione locale ricevette l'indicazione di non forzare in quel tratto.",
+      "role": "N",
+      "cue": [
+        0.22,
+        16.91
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Eu gostaria de continuar, mas não quero piorar a situação. Talvez a gente pudesse reduzir a distância usando a opção curta prevista no regulamento. O que vocês acham? Sei que a pontuação esportiva seria menor, porém não quero transformar uma prova numa semana sem conseguir trabalhar.",
+      "tr": "",
+      "it": "Vorrei proseguire, ma non voglio peggiorare la situazione. Forse potremmo ridurre la distanza usando l'opzione breve prevista dal regolamento. Che ne pensate? So che il punteggio sportivo sarebbe minore, però non voglio trasformare una prova in una settimana senza riuscire a lavorare.",
+      "role": "M",
+      "cue": [
+        17.37,
+        33.282
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Eu sugeriria exatamente isso. A gente poderia completar a parte comunitária e deixar a subida mais longa para uma próxima ocasião. Seria melhor conversar com Davi antes da bifurcação, para não perder a autorização.",
+      "tr": "",
+      "it": "Suggerirei esattamente questo. Potremmo completare la parte comunitaria e lasciare la salita più lunga per un'altra occasione. Sarebbe meglio parlare con Davi prima della biforcazione, per non perdere l'autorizzazione.",
+      "role": "B",
+      "cue": [
+        33.742,
+        46.5
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Se fosse a minha equipe, eu faria o mesmo. Vocês poderiam acompanhar o André pelo caminho curto e, depois, participar da oficina comunitária. Não é uma desistência; é uma escolha dentro das regras. Posso ajudar a confirmar o trajeto.",
+      "tr": "",
+      "it": "Se fosse la mia squadra farei lo stesso. Potreste accompagnare André sul percorso breve e poi partecipare all'officina comunitaria. Non è un ritiro; è una scelta prevista dalle regole. Posso aiutare a confermare l'itinerario.",
+      "role": "J",
+      "cue": [
+        46.96,
+        60.235
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "André esperava ouvir decepção, mas encontrou soluções. A equipe seguiu a opção curta, com autorização registrada, e chegou à atividade comunitária sem pressa. Lá, encontrou jovens de uma escola que estavam aprendendo a cuidar das próprias bicicletas. Caio filmou, Bia organizou os grupos e André ajudou com explicações simples.",
+      "tr": "",
+      "it": "André si aspettava delusione, ma trovò soluzioni. La squadra seguì l'opzione breve con autorizzazione registrata e arrivò all'attività comunitaria senza fretta. Lì incontrò giovani di una scuola che stavano imparando a prendersi cura delle loro bici. Caio filmò, Bia organizzò i gruppi e André aiutò con spiegazioni semplici.",
+      "role": "N",
+      "cue": [
+        60.695,
+        82.363
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Se eu tivesse seguido sozinho, talvez tivesse piorado o problema. Gostaria de agradecer a vocês por pensarem em uma alternativa em vez de me cobrar o resultado.",
+      "tr": "",
+      "it": "Se avessi proseguito da solo, forse avrei aggravato il problema. Vorrei ringraziarvi per aver pensato a un'alternativa invece di pretendere da me il risultato.",
+      "role": "M",
+      "cue": [
+        82.823,
+        91.893
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Eu gostaria de sugerir outra opção.",
+      "tr": "",
+      "it": "Vorrei suggerire un'altra opzione.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.205
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A gente poderia mudar o horário.",
+      "tr": "",
+      "it": "Potremmo cambiare l'orario.",
+      "role": "N",
+      "cue": [
+        2.665,
+        4.38
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Seria melhor conversar primeiro.",
+      "tr": "",
+      "it": "Sarebbe meglio parlare prima.",
+      "role": "N",
+      "cue": [
+        4.84,
+        6.823
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu faria o mesmo no seu lugar.",
+      "tr": "",
+      "it": "Farei lo stesso al tuo posto.",
+      "role": "N",
+      "cue": [
+        7.283,
+        9.079
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O que vocês acham dessa alternativa?",
+      "tr": "",
+      "it": "Che ne pensate di questa alternativa?",
+      "role": "N",
+      "cue": [
+        9.539,
+        11.868
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Posso ajudar a encontrar uma solução.",
+      "tr": "",
+      "it": "Posso aiutare a trovare una soluzione.",
+      "role": "N",
+      "cue": [
+        12.328,
+        14.497
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Talvez fosse melhor esperar.",
+      "tr": "",
+      "it": "Forse sarebbe meglio aspettare.",
+      "role": "N",
+      "cue": [
+        14.957,
+        16.731
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Você poderia me explicar?",
+      "tr": "",
+      "it": "Potresti spiegarmi?",
+      "role": "N",
+      "cue": [
+        17.191,
+        18.639
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu preferiria não arriscar.",
+      "tr": "",
+      "it": "Preferirei non rischiare.",
+      "role": "N",
+      "cue": [
+        19.099,
+        20.993
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não é uma desistência.",
+      "tr": "",
+      "it": "Non è una rinuncia.",
+      "role": "N",
+      "cue": [
+        21.453,
+        23.291
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vamos considerar a opção mais curta.",
+      "tr": "",
+      "it": "Consideriamo l'opzione più breve.",
+      "role": "N",
+      "cue": [
+        23.751,
+        25.842
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O ideal seria começar mais cedo.",
+      "tr": "",
+      "it": "L'ideale sarebbe cominciare prima.",
+      "role": "N",
+      "cue": [
+        26.302,
+        28.384
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu aconselharia verificar isso.",
+      "tr": "",
+      "it": "Consiglierei di verificarlo.",
+      "role": "N",
+      "cue": [
+        28.844,
+        30.81
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Gostaria de agradecer sua ajuda.",
+      "tr": "",
+      "it": "Vorrei ringraziarti per il tuo aiuto.",
+      "role": "N",
+      "cue": [
+        31.27,
+        33.223
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Seria possível mudar o plano?",
+      "tr": "",
+      "it": "Sarebbe possibile modificare il piano?",
+      "role": "N",
+      "cue": [
+        33.683,
+        35.615
+      ]
+    },
+    {
+      "who": "M23 · Richiamo",
+      "ru": "Será necessário que tragam água.",
+      "tr": "",
+      "it": "Sarà necessario che portino acqua.",
+      "role": "N",
+      "cue": [
+        36.075,
+        38.251
+      ]
+    },
+    {
+      "who": "M21 · Richiamo",
+      "ru": "Gostaria de ouvir sua opinião.",
+      "tr": "",
+      "it": "Vorrei sentire la tua opinione.",
+      "role": "N",
+      "cue": [
+        38.711,
+        40.451
+      ]
+    },
+    {
+      "who": "M17 · Richiamo",
+      "ru": "Salva uma cópia.",
+      "tr": "",
+      "it": "Salva una copia.",
+      "role": "N",
+      "cue": [
+        40.911,
+        42.188
+      ]
+    },
+    {
+      "who": "M10 · Richiamo",
+      "ru": "Você vende esse produto pela internet?",
+      "tr": "",
+      "it": "Vendi questo prodotto su Internet?",
+      "role": "N",
+      "cue": [
+        42.648,
+        45.047
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu poderia chegar às nove, se servir.",
+      "tr": "",
+      "it": "Potrei arrivare alle nove, se va bene.",
+      "choices": [
+        "Devo arrivare alle nove, qualunque cosa accada.",
+        "Potrei arrivare alle nove, se va bene.",
+        "Sono arrivato alle nove."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.749
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Seria melhor levar menos bagagem.",
+      "tr": "",
+      "it": "Sarebbe meglio portare meno bagaglio.",
+      "choices": [
+        "È impossibile portare bagaglio.",
+        "Sarebbe meglio portare più bagaglio.",
+        "Sarebbe meglio portare meno bagaglio."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        3.209,
+        5.399
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você gostaria de participar da reunião?",
+      "tr": "",
+      "it": "Vorresti partecipare alla riunione?",
+      "choices": [
+        "Devi partecipare alla riunione?",
+        "Hai partecipato alla riunione?",
+        "Vorresti partecipare alla riunione?"
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        5.859,
+        8.001
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu sugeriria um caminho diferente.",
+      "tr": "",
+      "it": "Suggerirei un percorso diverso.",
+      "choices": [
+        "Non suggerirei nessun percorso.",
+        "Ho suggerito lo stesso percorso.",
+        "Suggerirei un percorso diverso."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        8.461,
+        10.27
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A gente poderia economizar usando o transporte público.",
+      "tr": "",
+      "it": "Potremmo risparmiare usando il trasporto pubblico.",
+      "choices": [
+        "Non possiamo usare il trasporto pubblico.",
+        "Abbiamo speso di più usando il trasporto pubblico.",
+        "Potremmo risparmiare usando il trasporto pubblico."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        10.73,
+        13.833
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "No seu lugar, eu esperaria a resposta.",
+      "tr": "",
+      "it": "Al tuo posto aspetterei la risposta.",
+      "choices": [
+        "Al tuo posto aspetterei la risposta.",
+        "Al tuo posto invierei la risposta.",
+        "Non ho aspettato la risposta."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        14.293,
+        16.777
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O ideal seria terminar amanhã.",
+      "tr": "",
+      "it": "L'ideale sarebbe finire domani.",
+      "choices": [
+        "L'ideale sarebbe finire domani.",
+        "Domani è impossibile finire.",
+        "L'ideale sarebbe iniziare domani."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        17.237,
+        19.106
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você poderia baixar um pouco o preço?",
+      "tr": "",
+      "it": "Potrebbe abbassare un po' il prezzo?",
+      "choices": [
+        "Potrebbe abbassare un po' il prezzo?",
+        "Potrebbe confermare il costo totale?",
+        "Potrebbe aumentare il prezzo?"
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        19.566,
+        21.798
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não seria melhor conversar pessoalmente?",
+      "tr": "",
+      "it": "Non sarebbe meglio parlare di persona?",
+      "choices": [
+        "Non sarebbe meglio scrivere un messaggio?",
+        "Non è possibile parlare di persona.",
+        "Non sarebbe meglio parlare di persona?"
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        22.258,
+        24.74
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu preferiria ficar em casa hoje.",
+      "tr": "",
+      "it": "Preferirei restare a casa oggi.",
+      "choices": [
+        "Sono rimasto a casa ieri.",
+        "Preferisco uscire di casa oggi.",
+        "Preferirei restare a casa oggi."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        25.2,
+        27.247
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Joana",
+      "ru": "O que você faria no meu lugar?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dai un consiglio gentile, senza imporlo.",
+      "answer": "Eu procuraria outra opção e conversaria com o grupo.",
+      "role": "J",
+      "cue": [
+        0.22,
+        11.366
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Você prefere a etapa longa ou a curta?",
+      "tr": "",
+      "it": "",
+      "prompt": "Proponi la corta e spiega il motivo.",
+      "answer": "A gente poderia escolher a curta porque é mais segura.",
+      "role": "D",
+      "cue": [
+        11.826,
+        24.363
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Quer marcar uma consulta para amanhã?",
+      "tr": "",
+      "it": "",
+      "prompt": "Accetta chiedendo orario alternativo.",
+      "answer": "Gostaria sim. Seria possível mais cedo?",
+      "role": "I",
+      "cue": [
+        24.823,
+        36.634
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Você tem alguma sugestão para reduzir o custo?",
+      "tr": "",
+      "it": "",
+      "prompt": "Fai una proposta realistica.",
+      "answer": "A gente poderia dividir o transporte com outra equipe.",
+      "role": "C",
+      "cue": [
+        37.094,
+        49.416
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Gostaria de explicar o motivo da sua escolha?",
+      "tr": "",
+      "it": "",
+      "prompt": "Ringrazia e spiega che eviti rischi.",
+      "answer": "Gostaria, sim. Prefiro não transformar um problema pequeno em um problema maior.",
+      "role": "B",
+      "cue": [
+        49.876,
+        63.526
+      ]
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Durante os dias seguintes em Salvador, a oficina comunitária continuou funcionando com o apoio de Lívia e dos professores locais. André voltou a pedalar trechos curtos quando autorizado, Bia acompanhou a organização e Caio passou a conversar com trabalhadores que usavam bicicleta diariamente. A equipe descobria problemas parecidos em lugares diferentes.",
+      "tr": "",
+      "it": "Nei giorni seguenti a Salvador l'officina comunitaria continuò a funzionare con l'aiuto di Lívia e degli insegnanti locali. André tornò a pedalare tratti brevi quando autorizzato, Bia seguì l'organizzazione e Caio cominciò a parlare con lavoratori che usavano la bici quotidianamente. La squadra scopriva problemi simili in luoghi differenti.",
+      "role": "N",
+      "cue": [
+        0.22,
+        20.249
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Tenho conversado com muita gente ultimamente. Alguns têm usado a bicicleta para reduzir os gastos com transporte. Outros têm enfrentado dificuldades porque as peças estão caras. A gente tem ouvido relatos parecidos, mas cada bairro tem suas próprias necessidades.",
+      "tr": "",
+      "it": "Ultimamente ho parlato con tante persone. Alcuni usano la bici per ridurre le spese di trasporto. Altri stanno affrontando difficoltà perché i ricambi sono cari. Stiamo sentendo resoconti simili, ma ogni quartiere ha le proprie necessità.",
+      "role": "C",
+      "cue": [
+        20.709,
+        36.021
+      ]
+    },
+    {
+      "who": "Lívia",
+      "ru": "É verdade. Nós temos recebido pedidos de ajuda toda semana. A gente começou com encontros pequenos, e tem crescido aos poucos. Porém não adianta divulgar apenas os casos que funcionaram; também precisamos entender por que algumas pessoas não conseguem voltar.",
+      "tr": "",
+      "it": "È vero. Riceviamo richieste di aiuto ogni settimana. Abbiamo iniziato con incontri piccoli e cresciamo a poco a poco. Però non ha senso divulgare solo i casi che hanno funzionato; dobbiamo anche capire perché alcune persone non riescono a tornare.",
+      "role": "L",
+      "cue": [
+        36.481,
+        51.841
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Eu tenho treinado com mais calma e tenho percebido a diferença. Ontem fiz uma volta curta e consegui terminar bem. Não quero dizer que já voltei ao nível anterior; só posso afirmar que tenho seguido um processo mais consistente.",
+      "tr": "",
+      "it": "Mi alleno con più calma e noto la differenza. Ieri ho fatto un giro breve e sono riuscito a finire bene. Non voglio dire di essere già tornato al livello precedente; posso soltanto dire che sto seguendo un processo più costante.",
+      "role": "M",
+      "cue": [
+        52.301,
+        64.879
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Então vamos anotar os dois tipos de resultado: o que aconteceu num dia específico e o que vem acontecendo ao longo das semanas. Isso vai ajudar a explicar o impacto da oficina. Não quero confundir uma reparação bem-sucedida com uma mudança na vida de todo mundo.",
+      "tr": "",
+      "it": "Allora annotiamo i due tipi di risultato: ciò che è avvenuto in un giorno specifico e ciò che continua a succedere nel corso delle settimane. Aiuterà a spiegare l'impatto dell'officina. Non voglio confondere una riparazione riuscita con un cambiamento nella vita di tutti.",
+      "role": "B",
+      "cue": [
+        65.339,
+        80.336
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Ao fim daquela semana, a oficina registrou dez atendimentos e quatro novos interessados em aprender. Era um começo, não uma transformação completa. Pela primeira vez, o relatório da equipe trazia informações sobre continuidade, em vez de apenas fotografias da chegada e números da competição.",
+      "tr": "",
+      "it": "Alla fine di quella settimana l'officina registrò dieci interventi e quattro nuove persone interessate a imparare. Era un inizio, non una trasformazione completa. Per la prima volta, il rapporto della squadra riportava informazioni sulla continuità, invece di sole foto dell'arrivo e numeri della gara.",
+      "role": "N",
+      "cue": [
+        80.796,
+        98.872
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Tenho trabalhado bastante ultimamente.",
+      "tr": "",
+      "it": "Ultimamente sto lavorando molto.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.475
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A gente tem aprendido aos poucos.",
+      "tr": "",
+      "it": "Stiamo imparando a poco a poco.",
+      "role": "N",
+      "cue": [
+        2.935,
+        5.086
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eles têm enfrentado dificuldades.",
+      "tr": "",
+      "it": "Stanno affrontando difficoltà.",
+      "role": "N",
+      "cue": [
+        5.546,
+        7.703
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Tenho recebido mensagens toda semana.",
+      "tr": "",
+      "it": "Ricevo messaggi ogni settimana.",
+      "role": "N",
+      "cue": [
+        8.163,
+        10.656
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ontem recebi uma mensagem.",
+      "tr": "",
+      "it": "Ieri ho ricevuto un messaggio.",
+      "role": "N",
+      "cue": [
+        11.116,
+        13.071
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Tenho percebido uma diferença.",
+      "tr": "",
+      "it": "Sto notando una differenza.",
+      "role": "N",
+      "cue": [
+        13.531,
+        15.428
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "As coisas têm melhorado.",
+      "tr": "",
+      "it": "Le cose stanno migliorando.",
+      "role": "N",
+      "cue": [
+        15.888,
+        17.613
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ainda não terminei o processo.",
+      "tr": "",
+      "it": "Non ho ancora terminato il processo.",
+      "role": "N",
+      "cue": [
+        18.073,
+        20.102
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Venho tentando resolver isso.",
+      "tr": "",
+      "it": "Sto cercando di risolverlo da tempo.",
+      "role": "N",
+      "cue": [
+        20.562,
+        22.437
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O trabalho continua até hoje.",
+      "tr": "",
+      "it": "Il lavoro continua fino a oggi.",
+      "role": "N",
+      "cue": [
+        22.897,
+        24.936
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Isso tem acontecido com frequência.",
+      "tr": "",
+      "it": "Questo accade frequentemente.",
+      "role": "N",
+      "cue": [
+        25.396,
+        27.559
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Precisamos acompanhar ao longo do tempo.",
+      "tr": "",
+      "it": "Dobbiamo monitorare nel tempo.",
+      "role": "N",
+      "cue": [
+        28.019,
+        30.437
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Foi um resultado específico.",
+      "tr": "",
+      "it": "È stato un risultato specifico.",
+      "role": "N",
+      "cue": [
+        30.897,
+        32.799
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não significa que tudo mudou.",
+      "tr": "",
+      "it": "Non significa che tutto sia cambiato.",
+      "role": "N",
+      "cue": [
+        33.259,
+        35.262
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O que vem acontecendo ultimamente?",
+      "tr": "",
+      "it": "Che cosa sta accadendo ultimamente?",
+      "role": "N",
+      "cue": [
+        35.722,
+        37.99
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Tenho conversado com ela frequentemente.",
+      "tr": "",
+      "it": "Ultimamente parlo spesso con lei.",
+      "role": "N",
+      "cue": [
+        38.45,
+        40.78
+      ]
+    },
+    {
+      "who": "M32 · Richiamo",
+      "ru": "Quando liguei, eles já tinham resolvido.",
+      "tr": "",
+      "it": "Quando ho chiamato avevano già risolto.",
+      "role": "N",
+      "cue": [
+        41.24,
+        43.61
+      ]
+    },
+    {
+      "who": "M30 · Richiamo",
+      "ru": "Para cada pessoa saber o que fazer...",
+      "tr": "",
+      "it": "Affinché ciascuna persona sappia cosa fare...",
+      "role": "N",
+      "cue": [
+        44.07,
+        45.985
+      ]
+    },
+    {
+      "who": "M26 · Richiamo",
+      "ru": "Vamos separar previsão de compromisso.",
+      "tr": "",
+      "it": "Separiamo previsione e impegno.",
+      "role": "N",
+      "cue": [
+        46.445,
+        48.556
+      ]
+    },
+    {
+      "who": "M19 · Richiamo",
+      "ru": "Já enviei os anexos.",
+      "tr": "",
+      "it": "Ho già inviato gli allegati.",
+      "role": "N",
+      "cue": [
+        49.016,
+        50.609
+      ]
+    },
+    {
+      "who": "M03 · Richiamo",
+      "ru": "Dá para chegar de bicicleta.",
+      "tr": "",
+      "it": "Si può arrivare in bicicletta.",
+      "role": "N",
+      "cue": [
+        51.069,
+        52.971
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Tenho estudado português nas últimas semanas.",
+      "tr": "",
+      "it": "Studio portoghese da qualche settimana.",
+      "choices": [
+        "Studio portoghese da qualche settimana.",
+        "Non studio più portoghese.",
+        "Ho studiato portoghese ieri soltanto."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.815
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ontem estudei duas horas.",
+      "tr": "",
+      "it": "Ieri ho studiato due ore.",
+      "choices": [
+        "Ieri ho studiato due ore.",
+        "Studio due ore ogni giorno da ieri.",
+        "Studierò due ore domani."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        3.275,
+        5.137
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela tem chegado atrasada com frequência.",
+      "tr": "",
+      "it": "Arriva spesso in ritardo ultimamente.",
+      "choices": [
+        "È arrivata in ritardo una volta ieri.",
+        "Arriva spesso in ritardo ultimamente.",
+        "Arriva sempre in anticipo."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        5.597,
+        8.034
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "As vendas têm aumentado nos últimos meses.",
+      "tr": "",
+      "it": "Le vendite sono in aumento negli ultimi mesi.",
+      "choices": [
+        "Le vendite sono in aumento negli ultimi mesi.",
+        "Le vendite sono aumentate soltanto ieri.",
+        "Le vendite diminuivano negli ultimi mesi."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        8.494,
+        11.161
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O cliente enviou o arquivo hoje cedo.",
+      "tr": "",
+      "it": "Il cliente ha inviato il file stamattina presto.",
+      "choices": [
+        "Il cliente invierà il file domattina.",
+        "Il cliente ha inviato il file stamattina presto.",
+        "Il cliente invia file ogni mattina."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        11.621,
+        13.841
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A equipe tem feito reuniões toda sexta.",
+      "tr": "",
+      "it": "La squadra tiene riunioni ogni venerdì ultimamente.",
+      "choices": [
+        "La squadra tiene riunioni ogni venerdì ultimamente.",
+        "La squadra non fa più riunioni.",
+        "La squadra ha tenuto una sola riunione venerdì."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        14.301,
+        17.043
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Tenho sentido menos cansaço ultimamente.",
+      "tr": "",
+      "it": "Ultimamente mi sento meno stanco.",
+      "choices": [
+        "Nel futuro mi sentirò stanco.",
+        "Ieri sono stato stanchissimo.",
+        "Ultimamente mi sento meno stanco."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        17.503,
+        20.036
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela terminou o curso no ano passado.",
+      "tr": "",
+      "it": "Ha terminato il corso l'anno scorso.",
+      "choices": [
+        "Sta terminando il corso da un anno.",
+        "Ha terminato il corso l'anno scorso.",
+        "Inizierà il corso l'anno prossimo."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        20.496,
+        22.872
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A gente vem procurando uma solução há meses.",
+      "tr": "",
+      "it": "Cerchiamo una soluzione da mesi.",
+      "choices": [
+        "Abbiamo trovato una soluzione mesi fa.",
+        "Cercheremo una soluzione tra qualche mese.",
+        "Cerchiamo una soluzione da mesi."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        23.332,
+        26.007
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O problema aconteceu uma vez, não tem acontecido sempre.",
+      "tr": "",
+      "it": "Il problema è successo una volta, non si ripete sempre.",
+      "choices": [
+        "Il problema non è mai successo.",
+        "Il problema è successo una volta, non si ripete sempre.",
+        "Il problema è successo ogni volta."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        26.467,
+        29.961
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Lívia",
+      "ru": "O que vocês têm feito nas últimas semanas?",
+      "tr": "",
+      "it": "",
+      "prompt": "Descrivi due attività ripetute.",
+      "answer": "Temos ouvido moradores e ajudado a organizar as oficinas.",
+      "role": "L",
+      "cue": [
+        0.22,
+        13.001
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "O que aconteceu ontem especificamente?",
+      "tr": "",
+      "it": "",
+      "prompt": "Descrivi un singolo evento concluso.",
+      "answer": "Ontem a gente recebeu materiais e consertou duas bicicletas.",
+      "role": "B",
+      "cue": [
+        13.461,
+        26.606
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Você tem percebido alguma mudança?",
+      "tr": "",
+      "it": "",
+      "prompt": "Esprimi un cambiamento graduale.",
+      "answer": "Tenho percebido que as pessoas participam mais das atividades.",
+      "role": "C",
+      "cue": [
+        27.066,
+        39.196
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Como você tem se preparado para a próxima etapa?",
+      "tr": "",
+      "it": "",
+      "prompt": "Descrivi un'abitudine recente e un limite.",
+      "answer": "Tenho treinado com calma e respeitado o tempo de descanso.",
+      "role": "J",
+      "cue": [
+        39.656,
+        52.341
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Esse resultado significa que o problema foi resolvido?",
+      "tr": "",
+      "it": "",
+      "prompt": "Distingui risultato singolo e andamento.",
+      "answer": "Não necessariamente. Foi um bom resultado, mas precisamos observar o que tem acontecido depois.",
+      "role": "D",
+      "cue": [
+        52.801,
+        69.053
+      ]
+    }
+  ]
+}

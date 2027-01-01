@@ -1,0 +1,454 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Às onze, os três abriram o formulário de inscrição num café perto do parque. André encontrou uma dúzia de campos obrigatórios, mas o que realmente o preocupava era o custo da viagem. Bia tinha uma planilha aberta; Caio procurava o calendário das etapas.",
+      "tr": "",
+      "it": "Alle undici, i tre aprirono il modulo d'iscrizione in un caffè vicino al parco. André trovò una dozzina di campi obbligatori, ma ciò che lo preoccupava davvero era il costo del viaggio. Bia aveva aperto un foglio di calcolo; Caio cercava il calendario delle tappe.",
+      "role": "N",
+      "cue": [
+        0.22,
+        15.775
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Você sabe quanto custa a inscrição? E pode me dizer se a gente precisa participar de todos os encontros? Eu quero confirmar as condições antes de pagar. Também preciso saber quando começa a viagem.",
+      "tr": "",
+      "it": "Sai quanto costa l'iscrizione? E puoi dirmi se dobbiamo partecipare a tutti gli incontri? Voglio confermare le condizioni prima di pagare. Devo anche sapere quando comincia il viaggio.",
+      "role": "M",
+      "cue": [
+        16.235,
+        27.36
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "O valor inclui o seguro das etapas e o apoio mecânico. A hospedagem e o transporte entre regiões ficam por nossa conta. Não precisa fazer tudo de uma vez; são cinco blocos ao longo de quatro meses, com pausas para trabalhar e descansar.",
+      "tr": "",
+      "it": "Il costo comprende l'assicurazione delle tappe e l'assistenza meccanica. Alloggio e trasporto tra regioni sono a carico nostro. Non bisogna fare tutto in una volta; sono cinque blocchi in quattro mesi, con pause per lavorare e riposare.",
+      "role": "B",
+      "cue": [
+        27.82,
+        41.367
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Boa tarde! Aqui é o Davi, da organização. Para receber o número da equipe, vocês precisam enviar o comprovante de pagamento e os contatos de emergência. Se tiverem dúvidas, podem falar comigo pelo aplicativo durante o horário comercial.",
+      "tr": "",
+      "it": "Buon pomeriggio! Sono Davi, dell'organizzazione. Per ricevere il numero della squadra dovete inviare la ricevuta di pagamento e i contatti d'emergenza. Se avete dubbi, potete parlarmi tramite l'app durante l'orario d'ufficio.",
+      "role": "D",
+      "cue": [
+        41.827,
+        57.252
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Entendi. Vou anotar tudo e conferir os dados antes de enviar. André, verifica seu documento, por favor; Bia, confirma o telefone. Depois a gente faz um orçamento realista, sem gastar dinheiro que não tem.",
+      "tr": "",
+      "it": "Capito. Segnerò tutto e controllerò i dati prima di inviarli. André, per favore verifica il tuo documento; Bia, conferma il telefono. Poi faremo un bilancio realistico, senza spendere soldi che non abbiamo.",
+      "role": "C",
+      "cue": [
+        57.712,
+        69.838
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "No fim da tarde, chegou a confirmação: Vento Sul, equipe número dezessete. Na lista, a equipe Horizonte tinha o maior número de participações anteriores. André ficou curioso, mas preferiu não se comparar antes de conhecer os concorrentes.",
+      "tr": "",
+      "it": "Nel tardo pomeriggio arrivò la conferma: Vento Sul, squadra numero diciassette. Nell'elenco, la squadra Horizonte aveva il maggior numero di partecipazioni precedenti. André si incuriosì, ma preferì non fare confronti prima di conoscere i concorrenti.",
+      "role": "N",
+      "cue": [
+        70.298,
+        84.989
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Você sabe quanto custa?",
+      "tr": "",
+      "it": "Sai quanto costa?",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.052
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Pode me dizer onde fica?",
+      "tr": "",
+      "it": "Puoi dirmi dove si trova?",
+      "role": "N",
+      "cue": [
+        2.512,
+        4.052
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quero confirmar os detalhes.",
+      "tr": "",
+      "it": "Voglio confermare i dettagli.",
+      "role": "N",
+      "cue": [
+        4.512,
+        6.353
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Antes de pagar, vou conferir.",
+      "tr": "",
+      "it": "Prima di pagare controllerò.",
+      "role": "N",
+      "cue": [
+        6.813,
+        8.606
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O valor inclui o seguro.",
+      "tr": "",
+      "it": "Il costo include l'assicurazione.",
+      "role": "N",
+      "cue": [
+        9.066,
+        10.79
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Fica por nossa conta.",
+      "tr": "",
+      "it": "È a carico nostro.",
+      "role": "N",
+      "cue": [
+        11.25,
+        12.811
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Qual é o horário de atendimento?",
+      "tr": "",
+      "it": "Qual è l'orario di servizio?",
+      "role": "N",
+      "cue": [
+        13.271,
+        15.267
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Tenho uma dúvida sobre isso.",
+      "tr": "",
+      "it": "Ho un dubbio su questo.",
+      "role": "N",
+      "cue": [
+        15.727,
+        17.422
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vou enviar o comprovante.",
+      "tr": "",
+      "it": "Invierò la ricevuta.",
+      "role": "N",
+      "cue": [
+        17.882,
+        19.568
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Preciso saber se está certo.",
+      "tr": "",
+      "it": "Devo sapere se è corretto.",
+      "role": "N",
+      "cue": [
+        20.028,
+        21.979
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não encontrei essa informação.",
+      "tr": "",
+      "it": "Non ho trovato quest'informazione.",
+      "role": "N",
+      "cue": [
+        22.439,
+        24.378
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Obrigado pelo esclarecimento.",
+      "tr": "",
+      "it": "Grazie per il chiarimento.",
+      "role": "N",
+      "cue": [
+        24.838,
+        26.759
+      ]
+    },
+    {
+      "who": "M01 · Richiamo",
+      "ru": "No meu tempo livre, gosto de pedalar.",
+      "tr": "",
+      "it": "Nel tempo libero mi piace pedalare.",
+      "role": "N",
+      "cue": [
+        27.219,
+        29.612
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Queria saber se a consulta está confirmada.",
+      "tr": "",
+      "it": "Vorrei sapere se la visita è confermata.",
+      "choices": [
+        "Volevo cancellare la visita.",
+        "Vorrei sapere se la visita è confermata.",
+        "Vorrei confermare una nuova visita."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.907
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O preço não inclui a entrega.",
+      "tr": "",
+      "it": "Il prezzo non comprende la consegna.",
+      "choices": [
+        "Il prezzo non comprende la consegna.",
+        "La consegna è già stata fatta.",
+        "La consegna è gratuita."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        3.367,
+        5.413
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Pode conferir o endereço para mim?",
+      "tr": "",
+      "it": "Puoi controllare l'indirizzo per me?",
+      "choices": [
+        "Puoi cercare un indirizzo nuovo?",
+        "Puoi controllare l'indirizzo per me?",
+        "Puoi cambiare indirizzo per me?"
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        5.873,
+        7.715
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não sei quando eles chegam.",
+      "tr": "",
+      "it": "Non so quando arrivano.",
+      "choices": [
+        "Non so se arriveranno.",
+        "Non so quando arrivano.",
+        "Non so da dove arrivano."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        8.175,
+        9.735
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O atendimento termina às seis.",
+      "tr": "",
+      "it": "Il servizio termina alle sei.",
+      "choices": [
+        "Il servizio termina alle sei.",
+        "L'appuntamento è alle sei.",
+        "Il servizio comincia alle sei."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        10.195,
+        12.106
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Já recebi o comprovante.",
+      "tr": "",
+      "it": "Ho già ricevuto la ricevuta.",
+      "choices": [
+        "Devo ancora ricevere la ricevuta.",
+        "Ho già inviato la ricevuta.",
+        "Ho già ricevuto la ricevuta."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        12.566,
+        14.341
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela perguntou quanto tempo demora.",
+      "tr": "",
+      "it": "Ha chiesto quanto tempo ci vuole.",
+      "choices": [
+        "Ha detto che era in ritardo.",
+        "Ha chiesto quanto tempo ci vuole.",
+        "Ha chiesto quando si parte."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        14.801,
+        16.975
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A hospedagem fica por conta deles.",
+      "tr": "",
+      "it": "L'alloggio è a carico loro.",
+      "choices": [
+        "L'alloggio è a carico nostro.",
+        "L'alloggio è a carico loro.",
+        "L'alloggio è gratuito."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        17.435,
+        19.61
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você sabe se o ônibus passa aqui?",
+      "tr": "",
+      "it": "Sai se l'autobus passa qui?",
+      "choices": [
+        "Sai quanto costa l'autobus?",
+        "Sai se l'autobus passa qui?",
+        "Sai dove si trova l'autobus?"
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        20.07,
+        22.213
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Vou verificar os dados antes de confirmar.",
+      "tr": "",
+      "it": "Controllerò i dati prima di confermare.",
+      "choices": [
+        "Controllerò i dati prima di confermare.",
+        "Ho controllato i dati dopo la conferma.",
+        "Confermerò senza controllare i dati."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        22.673,
+        25.119
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Davi",
+      "ru": "Tem alguma dúvida sobre o formulário?",
+      "tr": "",
+      "it": "",
+      "prompt": "Chiedi se il pagamento può essere fatto domani.",
+      "answer": "Queria saber se posso fazer o pagamento amanhã.",
+      "role": "D",
+      "cue": [
+        0.22,
+        11.48
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "O preço inclui a hospedagem?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega che non è inclusa e rispondi con una precisazione.",
+      "answer": "Não, a hospedagem fica por nossa conta.",
+      "role": "B",
+      "cue": [
+        11.94,
+        23.086
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Você já encontrou o endereço?",
+      "tr": "",
+      "it": "",
+      "prompt": "Chiedi un'indicazione esatta.",
+      "answer": "Ainda não. Pode me dizer onde fica a oficina?",
+      "role": "I",
+      "cue": [
+        23.546,
+        35.372
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Quando a gente precisa enviar os dados?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dì che vuoi confermare l'orario prima.",
+      "answer": "Quero confirmar o horário antes de enviar os dados.",
+      "role": "C",
+      "cue": [
+        35.832,
+        47.361
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Você pode me ajudar com a inscrição?",
+      "tr": "",
+      "it": "",
+      "prompt": "Accetta, chiedendo quale campo manca.",
+      "answer": "Posso, claro. Qual informação está faltando?",
+      "role": "J",
+      "cue": [
+        47.821,
+        59.554
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "O pedido que abre uma porta",
+  "italianTitle": "La richiesta che apre una porta",
+  "nativeTitle": "O pedido que abre uma porta",
+  "module": 45,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Scrivere una richiesta formale e verificare i prossimi passi.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 5,
+    "blocchi": 21,
+    "palestra": 10,
+    "missione": 5
+  }
+}

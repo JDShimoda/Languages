@@ -1,0 +1,520 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Na volta a Curitiba, Bia encontrou uma notícia sobre um estudo de mobilidade urbana. O texto dizia que muitos trajetos curtos poderiam ser feitos de bicicleta, mas chamava atenção para as diferenças entre bairros. A matéria não apresentava os dados completos. Ela decidiu procurar o relatório original antes de usar a informação na apresentação final.",
+      "tr": "",
+      "it": "Al ritorno a Curitiba, Bia trovò una notizia su uno studio di mobilità urbana. Il testo diceva che molti tragitti brevi potevano essere percorsi in bici, ma richiamava l'attenzione sulle differenze fra quartieri. L'articolo non presentava tutti i dati. Decise di cercare il rapporto originale prima di usare l'informazione nella presentazione finale.",
+      "role": "N",
+      "cue": [
+        0.22,
+        21.881
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Segundo a notícia, o estudo comparou trajetos e condições de acesso, mas não afirmou que todas as pessoas poderiam trocar de transporte. O resumo é útil, porém precisamos entender a fonte. Onde foi feita a pesquisa? Quem participou? Quais foram as perguntas?",
+      "tr": "",
+      "it": "Secondo la notizia, lo studio ha confrontato tragitti e condizioni d'accesso, ma non ha affermato che tutti potessero cambiare mezzo. Il riassunto è utile, ma dobbiamo capire la fonte. Dove è stata svolta la ricerca? Chi ha partecipato? Quali erano le domande?",
+      "role": "B",
+      "cue": [
+        22.341,
+        37.4
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Vou procurar a publicação completa. Se a informação estiver disponível, podemos apresentar o contexto e os limites. Não quero colocar um número grande num vídeo sem saber o que ele significa. Isso pode dar uma impressão errada do trabalho que estamos fazendo.",
+      "tr": "",
+      "it": "Cercherò la pubblicazione completa. Se l'informazione sarà disponibile, potremo presentare il contesto e i limiti. Non voglio mettere un numero grande in un video senza sapere cosa significhi. Potrebbe dare un'impressione sbagliata del lavoro che facciamo.",
+      "role": "C",
+      "cue": [
+        37.86,
+        52.92
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Então nossa apresentação deve distinguir o que foi observado durante a viagem e o que veio de uma pesquisa externa. Para resumir: em alguns lugares, as pessoas pediram acesso a ferramentas; em outros, pediram horários melhores ou formação. Não significa que todo o Brasil tenha as mesmas necessidades.",
+      "tr": "",
+      "it": "Allora la nostra presentazione deve distinguere ciò che è stato osservato durante il viaggio e ciò che proviene da una ricerca esterna. Per riassumere: in alcuni posti le persone hanno chiesto accesso agli attrezzi; in altri, orari migliori o formazione. Non significa che tutto il Brasile abbia le stesse esigenze.",
+      "role": "M",
+      "cue": [
+        53.38,
+        71.943
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "O grupo organizou as informações em três partes: registros próprios, observações dos parceiros e fontes externas devidamente identificadas. Bia deixou de usar o número chamativo da notícia até ter condições de verificar sua origem. O relatório ficou menos espetacular, mas muito mais fácil de compreender.",
+      "tr": "",
+      "it": "Il gruppo organizzò le informazioni in tre parti: registri propri, osservazioni dei partner e fonti esterne debitamente identificate. Bia rinunciò a usare il numero appariscente della notizia finché non fosse in grado di verificarne l'origine. Il rapporto divenne meno spettacolare, ma molto più facile da comprendere.",
+      "role": "N",
+      "cue": [
+        72.403,
+        91.139
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Li uma notícia sobre o assunto.",
+      "tr": "",
+      "it": "Ho letto una notizia sull'argomento.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.239
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Segundo a reportagem, a situação mudou.",
+      "tr": "",
+      "it": "Secondo il servizio, la situazione è cambiata.",
+      "role": "N",
+      "cue": [
+        2.699,
+        5.479
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Você conhece a fonte dessa informação?",
+      "tr": "",
+      "it": "Conosci la fonte di questa informazione?",
+      "role": "N",
+      "cue": [
+        5.939,
+        8.262
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Gostaria de ler o relatório completo.",
+      "tr": "",
+      "it": "Vorrei leggere il rapporto completo.",
+      "role": "N",
+      "cue": [
+        8.722,
+        10.832
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O estudo foi publicado recentemente.",
+      "tr": "",
+      "it": "Lo studio è stato pubblicato di recente.",
+      "role": "N",
+      "cue": [
+        11.292,
+        13.613
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A pesquisa comparou dois grupos.",
+      "tr": "",
+      "it": "La ricerca ha confrontato due gruppi.",
+      "role": "N",
+      "cue": [
+        14.073,
+        16.133
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Os dados não mostram tudo.",
+      "tr": "",
+      "it": "I dati non mostrano tutto.",
+      "role": "N",
+      "cue": [
+        16.593,
+        18.517
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Em resumo, precisamos de mais informações.",
+      "tr": "",
+      "it": "In sintesi, abbiamo bisogno di più informazioni.",
+      "role": "N",
+      "cue": [
+        18.977,
+        21.953
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Isso não significa que seja verdade para todos.",
+      "tr": "",
+      "it": "Questo non significa che sia vero per tutti.",
+      "role": "N",
+      "cue": [
+        22.413,
+        25.228
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O artigo menciona algumas dificuldades.",
+      "tr": "",
+      "it": "L'articolo menziona alcune difficoltà.",
+      "role": "N",
+      "cue": [
+        25.688,
+        28.249
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vou verificar onde a pesquisa foi realizada.",
+      "tr": "",
+      "it": "Verificherò dove è stata svolta la ricerca.",
+      "role": "N",
+      "cue": [
+        28.709,
+        31.14
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ainda não conhecemos o contexto.",
+      "tr": "",
+      "it": "Non conosciamo ancora il contesto.",
+      "role": "N",
+      "cue": [
+        31.6,
+        33.674
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A informação está disponível na internet.",
+      "tr": "",
+      "it": "L'informazione è disponibile su Internet.",
+      "role": "N",
+      "cue": [
+        34.134,
+        36.531
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Podemos comparar os resultados.",
+      "tr": "",
+      "it": "Possiamo confrontare i risultati.",
+      "role": "N",
+      "cue": [
+        36.991,
+        39.016
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não quero repetir uma informação sem verificar.",
+      "tr": "",
+      "it": "Non voglio ripetere un'informazione senza verificarla.",
+      "role": "N",
+      "cue": [
+        39.476,
+        42.01
+      ]
+    },
+    {
+      "who": "M42 · Richiamo",
+      "ru": "Valeu a pena ter tentado.",
+      "tr": "",
+      "it": "È valsa la pena averci provato.",
+      "role": "N",
+      "cue": [
+        42.47,
+        44.327
+      ]
+    },
+    {
+      "who": "M40 · Richiamo",
+      "ru": "Vamos deixar isso registrado.",
+      "tr": "",
+      "it": "Mettiamolo a verbale.",
+      "role": "N",
+      "cue": [
+        44.787,
+        46.732
+      ]
+    },
+    {
+      "who": "M36 · Richiamo",
+      "ru": "A empresa para a qual trabalho é pequena.",
+      "tr": "",
+      "it": "L'azienda per cui lavoro è piccola.",
+      "role": "N",
+      "cue": [
+        47.192,
+        49.578
+      ]
+    },
+    {
+      "who": "M29 · Richiamo",
+      "ru": "Quando eu puder, vou ajudar.",
+      "tr": "",
+      "it": "Quando potrò aiuterò.",
+      "role": "N",
+      "cue": [
+        50.038,
+        51.809
+      ]
+    },
+    {
+      "who": "M13 · Richiamo",
+      "ru": "A informação está desatualizada.",
+      "tr": "",
+      "it": "L'informazione è obsoleta.",
+      "role": "N",
+      "cue": [
+        52.269,
+        54.319
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "A notícia não apresentou a fonte dos dados.",
+      "tr": "",
+      "it": "La notizia non ha presentato la fonte dei dati.",
+      "choices": [
+        "La fonte ha smentito la notizia.",
+        "La notizia ha presentato tutti i dati.",
+        "La notizia non ha presentato la fonte dei dati."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.933
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O estudo foi realizado em apenas duas cidades.",
+      "tr": "",
+      "it": "Lo studio è stato svolto in sole due città.",
+      "choices": [
+        "Lo studio è stato svolto in sole due città.",
+        "Lo studio è stato svolto in oltre due città.",
+        "Lo studio non ha riguardato città."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        3.393,
+        6.37
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Segundo o relatório, a procura aumentou.",
+      "tr": "",
+      "it": "Secondo il rapporto, la domanda è aumentata.",
+      "choices": [
+        "Secondo il rapporto, la domanda è diminuita.",
+        "Il rapporto è ancora da pubblicare.",
+        "Secondo il rapporto, la domanda è aumentata."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        6.83,
+        9.538
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O resultado vale para o grupo analisado.",
+      "tr": "",
+      "it": "Il risultato vale per il gruppo analizzato.",
+      "choices": [
+        "Il gruppo non è stato analizzato.",
+        "Il risultato vale per ogni persona.",
+        "Il risultato vale per il gruppo analizzato."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        9.998,
+        12.375
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A matéria resume uma pesquisa mais extensa.",
+      "tr": "",
+      "it": "L'articolo riassume una ricerca più ampia.",
+      "choices": [
+        "L'articolo contiene l'intera ricerca.",
+        "La ricerca riassume un articolo.",
+        "L'articolo riassume una ricerca più ampia."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        12.835,
+        15.622
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela retirou o número porque não conhecia sua origem.",
+      "tr": "",
+      "it": "Ha tolto il numero perché non ne conosceva l'origine.",
+      "choices": [
+        "Ha inserito il numero dopo averlo verificato.",
+        "Ha tolto il numero perché non ne conosceva l'origine.",
+        "Ha tolto il numero perché era troppo grande."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        16.082,
+        18.91
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Os responsáveis publicaram os critérios de avaliação.",
+      "tr": "",
+      "it": "I responsabili hanno pubblicato i criteri di valutazione.",
+      "choices": [
+        "I responsabili hanno pubblicato i criteri di valutazione.",
+        "I criteri devono ancora essere pubblicati.",
+        "I responsabili hanno cancellato i criteri."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        19.37,
+        22.497
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O texto distingue opiniões de fatos observados.",
+      "tr": "",
+      "it": "Il testo distingue opinioni da fatti osservati.",
+      "choices": [
+        "Il testo distingue opinioni da fatti osservati.",
+        "Il testo presenta soltanto opinioni.",
+        "Il testo confonde opinioni e fatti."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        22.957,
+        26.009
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A pesquisa considera os custos de transporte.",
+      "tr": "",
+      "it": "La ricerca considera i costi di trasporto.",
+      "choices": [
+        "La ricerca esclude i costi di trasporto.",
+        "La ricerca considera solo i tempi.",
+        "La ricerca considera i costi di trasporto."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        26.469,
+        29.323
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Precisamos conhecer os limites antes de usar o resultado.",
+      "tr": "",
+      "it": "Dobbiamo conoscere i limiti prima di usare il risultato.",
+      "choices": [
+        "Dobbiamo conoscere i limiti prima di usare il risultato.",
+        "Non serve conoscere i limiti.",
+        "Dobbiamo usare il risultato prima di conoscere i limiti."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        29.783,
+        33.093
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Caio",
+      "ru": "Qual é a fonte dessa afirmação?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica cosa sai e cosa devi verificare.",
+      "answer": "Li uma reportagem, mas ainda preciso consultar o estudo original.",
+      "role": "C",
+      "cue": [
+        0.22,
+        12.805
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Pode resumir o que você leu?",
+      "tr": "",
+      "it": "",
+      "prompt": "Riassumi senza esagerazione.",
+      "answer": "O texto diz que houve uma melhora em algumas cidades, não em todas.",
+      "role": "B",
+      "cue": [
+        13.265,
+        25.463
+      ]
+    },
+    {
+      "who": "Renato",
+      "ru": "Podemos usar esse número na apresentação?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega quando sì.",
+      "answer": "Só depois de confirmar de onde ele veio e o que representa.",
+      "role": "R",
+      "cue": [
+        25.923,
+        38.298
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Como vamos organizar os dados?",
+      "tr": "",
+      "it": "",
+      "prompt": "Proponi categorie.",
+      "answer": "Vamos separar os registros próprios das informações externas.",
+      "role": "D",
+      "cue": [
+        38.758,
+        50.413
+      ]
+    },
+    {
+      "who": "Lívia",
+      "ru": "O que está faltando na notícia?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica una lacuna.",
+      "answer": "Faltam detalhes sobre quem participou da pesquisa.",
+      "role": "L",
+      "cue": [
+        50.873,
+        62.338
+      ]
+    }
+  ]
+}

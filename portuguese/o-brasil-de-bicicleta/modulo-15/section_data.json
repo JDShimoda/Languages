@@ -1,0 +1,509 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "O grupo precisava reservar o transporte até a etapa seguinte, em Niterói. Davi havia indicado horários em que era possível levar as bicicletas com autorização, mas a pousada de Caio ficava longe do ponto de encontro. Bia ligou para a recepção para encontrar uma opção melhor.",
+      "tr": "",
+      "it": "Il gruppo doveva prenotare il trasporto fino alla tappa successiva, a Niterói. Davi aveva indicato orari in cui era possibile portare le bici con autorizzazione, ma la pensione di Caio era lontana dal punto d'incontro. Bia chiamò la reception per trovare un'opzione migliore.",
+      "role": "N",
+      "cue": [
+        0.22,
+        16.307
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Boa tarde. Gostaria de reservar um quarto para três pessoas, de sexta a domingo. A gente precisa de um lugar para guardar bicicletas e de uma saída cedo no domingo. Vocês aceitam encomendas ou bagagem esportiva?",
+      "tr": "",
+      "it": "Buon pomeriggio. Vorrei prenotare una camera per tre, da venerdì a domenica. Abbiamo bisogno di un posto per le biciclette e di poter uscire presto domenica. Accettate pacchi o bagagli sportivi?",
+      "role": "B",
+      "cue": [
+        16.767,
+        29.05
+      ]
+    },
+    {
+      "who": "Recepcionista",
+      "ru": "Temos um quarto triplo disponível. Para guardar as bicicletas, usamos um espaço no térreo, mas é preciso informar quantas são. O café da manhã começa às seis e meia. Se quiserem sair antes, podemos preparar uma opção simples para levar.",
+      "tr": "",
+      "it": "Abbiamo una camera tripla disponibile. Per tenere le bici usiamo uno spazio al piano terra, ma è necessario comunicare quante sono. La colazione comincia alle sei e mezza. Se volete partire prima, possiamo preparare qualcosa di semplice da portar via.",
+      "role": "H",
+      "cue": [
+        29.51,
+        43.166
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Isso ajuda muito. Qual é a política de cancelamento? A gente ainda vai confirmar se o horário do transporte mudou. Não quero pagar duas reservas por engano. Também preciso saber se fica perto da estação.",
+      "tr": "",
+      "it": "Questo aiuta molto. Qual è la politica di cancellazione? Dobbiamo ancora confermare se l'orario del trasporto è cambiato. Non voglio pagare due prenotazioni per sbaglio. Devo anche sapere se si trova vicino alla stazione.",
+      "role": "M",
+      "cue": [
+        43.626,
+        55.431
+      ]
+    },
+    {
+      "who": "Recepcionista",
+      "ru": "A reserva pode ser alterada até quinta-feira. Não cobramos taxa nessa situação. Fica a dez minutos a pé da estação, e vou enviar a confirmação com o endereço e as condições por mensagem. Vocês podem conferir tudo antes de pagar.",
+      "tr": "",
+      "it": "La prenotazione può essere modificata fino a giovedì. Non addebitiamo commissioni in quella situazione. È a dieci minuti a piedi dalla stazione; invierò il documento di conferma con indirizzo e condizioni per messaggio. Potrete verificare tutto prima di pagare.",
+      "role": "H",
+      "cue": [
+        55.891,
+        69.657
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Bia agradeceu e organizou os comprovantes numa pasta compartilhada da equipe. A reserva nova era um pouco mais cara, mas reduzia deslocamentos e a possibilidade de perder a largada. André percebeu que pagar menos nem sempre significava economizar no total.",
+      "tr": "",
+      "it": "Bia ringraziò e organizzò le ricevute in una cartella condivisa della squadra. La nuova prenotazione era un po' più cara, ma riduceva gli spostamenti e il rischio di perdere la partenza. André si accorse che pagare meno non significava sempre risparmiare nel complesso.",
+      "role": "N",
+      "cue": [
+        70.117,
+        85.761
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Gostaria de reservar um quarto.",
+      "tr": "",
+      "it": "Vorrei prenotare una camera.",
+      "role": "N",
+      "cue": [
+        0.22,
+        1.972
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Tem disponibilidade para sexta?",
+      "tr": "",
+      "it": "Avete disponibilità per venerdì?",
+      "role": "N",
+      "cue": [
+        2.432,
+        4.555
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A reserva é para três pessoas.",
+      "tr": "",
+      "it": "La prenotazione è per tre persone.",
+      "role": "N",
+      "cue": [
+        5.015,
+        7.141
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Preciso guardar a bagagem.",
+      "tr": "",
+      "it": "Devo depositare il bagaglio.",
+      "role": "N",
+      "cue": [
+        7.601,
+        9.277
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O café da manhã está incluído?",
+      "tr": "",
+      "it": "La colazione è inclusa?",
+      "role": "N",
+      "cue": [
+        9.737,
+        11.713
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Qual é a política de cancelamento?",
+      "tr": "",
+      "it": "Qual è la politica di cancellazione?",
+      "role": "N",
+      "cue": [
+        12.173,
+        14.2
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Posso alterar a reserva?",
+      "tr": "",
+      "it": "Posso modificare la prenotazione?",
+      "role": "N",
+      "cue": [
+        14.66,
+        16.345
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Tem alguma taxa extra?",
+      "tr": "",
+      "it": "Ci sono costi aggiuntivi?",
+      "role": "N",
+      "cue": [
+        16.805,
+        18.307
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vou confirmar o horário do transporte.",
+      "tr": "",
+      "it": "Confermerò l'orario del trasporto.",
+      "role": "N",
+      "cue": [
+        18.767,
+        20.934
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A estação fica perto?",
+      "tr": "",
+      "it": "La stazione è vicina?",
+      "role": "N",
+      "cue": [
+        21.394,
+        23.263
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Pode enviar a confirmação por mensagem?",
+      "tr": "",
+      "it": "Può inviare la conferma per messaggio?",
+      "role": "N",
+      "cue": [
+        23.723,
+        25.989
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quero conferir antes de pagar.",
+      "tr": "",
+      "it": "Voglio controllare prima di pagare.",
+      "role": "N",
+      "cue": [
+        26.449,
+        28.202
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Onde devemos embarcar no ônibus?",
+      "tr": "",
+      "it": "Dove dobbiamo salire sull'autobus?",
+      "role": "N",
+      "cue": [
+        28.662,
+        30.832
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A empresa transporta nossas malas.",
+      "tr": "",
+      "it": "L'azienda trasporta le nostre valigie.",
+      "role": "N",
+      "cue": [
+        31.292,
+        33.597
+      ]
+    },
+    {
+      "who": "M14 · Richiamo",
+      "ru": "Como era tarde, voltamos.",
+      "tr": "",
+      "it": "Siccome era tardi, siamo tornati.",
+      "role": "N",
+      "cue": [
+        34.057,
+        36.044
+      ]
+    },
+    {
+      "who": "M12 · Richiamo",
+      "ru": "Você pode contar para ela?",
+      "tr": "",
+      "it": "Puoi dirlo a lei?",
+      "role": "N",
+      "cue": [
+        36.504,
+        38.179
+      ]
+    },
+    {
+      "who": "M08 · Richiamo",
+      "ru": "Não tenho certeza.",
+      "tr": "",
+      "it": "Non sono sicuro/a.",
+      "role": "N",
+      "cue": [
+        38.639,
+        39.998
+      ]
+    },
+    {
+      "who": "M01 · Richiamo",
+      "ru": "Não estou acostumado com isso.",
+      "tr": "",
+      "it": "Non sono abituato a questo.",
+      "role": "N",
+      "cue": [
+        40.458,
+        42.502
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Gostaria de reservar uma mesa para quatro.",
+      "tr": "",
+      "it": "Vorrei prenotare un tavolo per quattro.",
+      "choices": [
+        "Vorrei prenotare un tavolo per quattro.",
+        "Vorrei comprare quattro tavoli.",
+        "Vorrei prenotare una camera per quattro."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.546
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O quarto duplo está disponível amanhã.",
+      "tr": "",
+      "it": "La camera doppia è disponibile domani.",
+      "choices": [
+        "La camera doppia è disponibile domani.",
+        "Il prezzo della doppia aumenta domani.",
+        "La camera doppia non è disponibile domani."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        3.006,
+        5.348
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A bagagem extra tem uma taxa.",
+      "tr": "",
+      "it": "Il bagaglio extra ha un costo.",
+      "choices": [
+        "Il bagaglio extra è vietato.",
+        "Il bagaglio extra ha un costo.",
+        "Il bagaglio extra è gratuito."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        5.808,
+        7.666
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A reserva pode ser cancelada sem multa.",
+      "tr": "",
+      "it": "La prenotazione può essere annullata senza penale.",
+      "choices": [
+        "La prenotazione può essere annullata senza penale.",
+        "La prenotazione ha già una penale.",
+        "La prenotazione non può essere annullata."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        8.126,
+        10.588
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O café da manhã não está incluído.",
+      "tr": "",
+      "it": "La colazione non è inclusa.",
+      "choices": [
+        "La colazione non è inclusa.",
+        "La colazione è servita tardi.",
+        "La colazione è già pagata."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        11.048,
+        13.131
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Precisamos sair antes das sete.",
+      "tr": "",
+      "it": "Dobbiamo uscire prima delle sette.",
+      "choices": [
+        "Dobbiamo aspettare fino alle sette.",
+        "Dobbiamo uscire prima delle sette.",
+        "Dobbiamo arrivare dopo le sette."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        13.591,
+        15.677
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A passagem é só de ida.",
+      "tr": "",
+      "it": "Il biglietto è solo di andata.",
+      "choices": [
+        "Il biglietto è per due persone.",
+        "Il biglietto è di andata e ritorno.",
+        "Il biglietto è solo di andata."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        16.137,
+        17.828
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Vou mudar a data sem alterar o destino.",
+      "tr": "",
+      "it": "Cambierò la data senza modificare la destinazione.",
+      "choices": [
+        "Annullerò la prenotazione.",
+        "Cambierò la data senza modificare la destinazione.",
+        "Cambierò la destinazione senza modificare la data."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        18.288,
+        20.623
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A atendente confirmou o endereço.",
+      "tr": "",
+      "it": "L'addetta ha confermato l'indirizzo.",
+      "choices": [
+        "L'addetta ha confermato l'indirizzo.",
+        "L'addetta ha chiesto il tuo indirizzo.",
+        "L'addetta ha cambiato l'indirizzo."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        21.083,
+        23.088
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O hotel fica longe, mas tem transporte.",
+      "tr": "",
+      "it": "L'hotel è lontano, ma offre un trasporto.",
+      "choices": [
+        "L'hotel è lontano e non offre trasporto.",
+        "L'hotel è vicino e non offre trasporto.",
+        "L'hotel è lontano, ma offre un trasporto."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        23.548,
+        26.346
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Recepcionista",
+      "ru": "Para quantas pessoas e quais datas?",
+      "tr": "",
+      "it": "",
+      "prompt": "Prenota per due da venerdì a lunedì.",
+      "answer": "Para duas pessoas, de sexta-feira até segunda.",
+      "role": "H",
+      "cue": [
+        0.22,
+        12.383
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "A gente precisa sair bem cedo. O que você pergunta?",
+      "tr": "",
+      "it": "",
+      "prompt": "Chiedi se la colazione è disponibile da asporto.",
+      "answer": "Vocês podem preparar o café da manhã para levar?",
+      "role": "B",
+      "cue": [
+        12.843,
+        25.461
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "O quarto triplo está disponível, quer confirmar?",
+      "tr": "",
+      "it": "",
+      "prompt": "Chiedi prima del pagamento quali sono le condizioni.",
+      "answer": "Antes de confirmar, qual é a política de cancelamento?",
+      "role": "I",
+      "cue": [
+        25.921,
+        38.299
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Você já comprou a passagem?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dì che aspetti di verificare il trasporto della bici.",
+      "answer": "Ainda não. Preciso confirmar se posso levar a bicicleta.",
+      "role": "C",
+      "cue": [
+        38.759,
+        50.654
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Onde fica a sua hospedagem?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica distanza dalla stazione e un vantaggio.",
+      "answer": "Fica a dez minutos a pé da estação e tem espaço para bagagem.",
+      "role": "D",
+      "cue": [
+        51.114,
+        62.923
+      ]
+    }
+  ]
+}

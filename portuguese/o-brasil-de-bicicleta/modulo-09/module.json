@@ -1,0 +1,16 @@
+{
+  "title": "O tamanho certo",
+  "italianTitle": "La misura giusta",
+  "nativeTitle": "O tamanho certo",
+  "module": 9,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Descrivere e confrontare oggetti, dimensioni e qualità.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 6,
+    "blocchi": 16,
+    "palestra": 10,
+    "missione": 5
+  }
+}

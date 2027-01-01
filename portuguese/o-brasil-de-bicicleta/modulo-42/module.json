@@ -1,0 +1,16 @@
+{
+  "title": "A descida mais longa",
+  "italianTitle": "La discesa più lunga",
+  "nativeTitle": "A descida mais longa",
+  "module": 42,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Raccontare un'emozione combinando i tempi del passato.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 5,
+    "blocchi": 20,
+    "palestra": 10,
+    "missione": 5
+  }
+}

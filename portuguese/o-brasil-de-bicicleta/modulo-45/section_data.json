@@ -1,0 +1,531 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Com a etapa do Vale Europeu concluída, André recebeu de Bia o contato de uma associação que poderia oferecer uma sala para a formação mensal em São Paulo. Antes de escrever uma proposta extensa, decidiu mandar uma mensagem curta para confirmar as condições. Queria saber disponibilidade, custos, equipamento, acesso e possibilidade de um projeto piloto.",
+      "tr": "",
+      "it": "Conclusa la tappa del Vale Europeu, André ricevette da Bia il contatto di un'associazione che avrebbe potuto offrire una sala per la formazione mensile a San Paolo. Prima di scrivere una proposta estesa, decise di mandare un breve messaggio per confermare le condizioni. Voleva conoscere disponibilità, costi, attrezzature, accesso e possibilità di un progetto pilota.",
+      "role": "N",
+      "cue": [
+        0.22,
+        21.377
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Prezada senhora, meu nome é André e participo de uma iniciativa de formação em manutenção de bicicletas. Gostaria de solicitar informações sobre a disponibilidade de uma sala para um encontro mensal. O objetivo é compartilhar habilidades práticas com um pequeno grupo. Poderia informar as condições de uso e os custos?",
+      "tr": "",
+      "it": "Gentile signora, mi chiamo André e partecipo a un'iniziativa di formazione nella manutenzione di biciclette. Vorrei richiedere informazioni sulla disponibilità di una sala per un incontro mensile. L'obiettivo è condividere abilità pratiche con un piccolo gruppo. Potrebbe indicarmi le condizioni d'uso e i costi?",
+      "role": "M",
+      "cue": [
+        21.837,
+        38.658
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Está claro. Sugiro acrescentar uma data possível, sem dar a impressão de que o encontro já foi confirmado. Anexe somente a apresentação breve, não a planilha completa com informações que não são necessárias. E peça uma resposta até determinada data, se isso for importante para você.",
+      "tr": "",
+      "it": "È chiaro. Suggerisco di aggiungere una data possibile, senza dare l'impressione che l'incontro sia già confermato. Allega soltanto la breve presentazione, non l'intero foglio di calcolo con informazioni non necessarie. E chiedi una risposta entro una data precisa, se questo è importante.",
+      "role": "B",
+      "cue": [
+        39.118,
+        55.147
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Certo. Temos interesse em uma primeira atividade no próximo trimestre, com data a combinar. Segue em anexo uma descrição do projeto. Agradeço desde já a atenção e fico à disposição para esclarecer dúvidas. Atenciosamente, André.",
+      "tr": "",
+      "it": "Certo. Siamo interessati a una prima attività nel prossimo trimestre, con data da concordare. In allegato una descrizione del progetto. Ringrazio fin d'ora per l'attenzione e resto a disposizione per chiarire dubbi. Cordialmente, André.",
+      "role": "M",
+      "cue": [
+        55.607,
+        70.025
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Ele releu a mensagem antes de enviar e conferiu os anexos. Registrou um lembrete para verificar a resposta depois da viagem. A proposta não garantia uma sala, mas havia uma diferença entre imaginar um futuro e tomar uma primeira providência concreta.",
+      "tr": "",
+      "it": "Rilesse il messaggio prima di inviarlo e verificò gli allegati. Impostò un promemoria per controllare la risposta dopo il viaggio. La proposta non garantiva una sala, ma c'era differenza fra immaginare un futuro e prendere un primo provvedimento concreto.",
+      "role": "N",
+      "cue": [
+        70.485,
+        85.489
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Prezado senhor, gostaria de solicitar informações.",
+      "tr": "",
+      "it": "Gentile signore, vorrei richiedere informazioni.",
+      "role": "N",
+      "cue": [
+        0.22,
+        3.365
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Qual é o assunto da mensagem?",
+      "tr": "",
+      "it": "Qual è l'oggetto del messaggio?",
+      "role": "N",
+      "cue": [
+        3.825,
+        5.763
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Gostaria de confirmar a disponibilidade.",
+      "tr": "",
+      "it": "Vorrei confermare la disponibilità.",
+      "role": "N",
+      "cue": [
+        6.223,
+        8.498
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Segue em anexo o documento solicitado.",
+      "tr": "",
+      "it": "In allegato il documento richiesto.",
+      "role": "N",
+      "cue": [
+        8.958,
+        11.413
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Agradeço desde já a atenção.",
+      "tr": "",
+      "it": "Ringrazio fin d'ora per l'attenzione.",
+      "role": "N",
+      "cue": [
+        11.873,
+        14.076
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Fico à disposição para esclarecer dúvidas.",
+      "tr": "",
+      "it": "Resto a disposizione per chiarire dubbi.",
+      "role": "N",
+      "cue": [
+        14.536,
+        17.037
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Poderia informar as condições de pagamento?",
+      "tr": "",
+      "it": "Potrebbe indicare le condizioni di pagamento?",
+      "role": "N",
+      "cue": [
+        17.497,
+        19.953
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Temos interesse em uma reunião.",
+      "tr": "",
+      "it": "Siamo interessati a una riunione.",
+      "role": "N",
+      "cue": [
+        20.413,
+        22.318
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A data ainda será combinada.",
+      "tr": "",
+      "it": "La data sarà ancora concordata.",
+      "role": "N",
+      "cue": [
+        22.778,
+        24.705
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Aguardo seu retorno.",
+      "tr": "",
+      "it": "Rimango in attesa della sua risposta.",
+      "role": "N",
+      "cue": [
+        25.165,
+        26.739
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Peço que confirme o recebimento.",
+      "tr": "",
+      "it": "Le chiedo di confermare la ricezione.",
+      "role": "N",
+      "cue": [
+        27.199,
+        29.192
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Gostaria de saber se há vagas disponíveis.",
+      "tr": "",
+      "it": "Vorrei sapere se ci sono posti disponibili.",
+      "role": "N",
+      "cue": [
+        29.652,
+        32.084
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Enviarei os detalhes assim que possível.",
+      "tr": "",
+      "it": "Invierò i dettagli appena possibile.",
+      "role": "N",
+      "cue": [
+        32.544,
+        34.961
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não há necessidade de encaminhar todos os arquivos.",
+      "tr": "",
+      "it": "Non è necessario inoltrare tutti i file.",
+      "role": "N",
+      "cue": [
+        35.421,
+        38.557
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Atenciosamente, André.",
+      "tr": "",
+      "it": "Cordialmente, André.",
+      "role": "N",
+      "cue": [
+        39.017,
+        40.959
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Envio meus cumprimentos à equipe.",
+      "tr": "",
+      "it": "Invio i miei saluti alla squadra.",
+      "role": "N",
+      "cue": [
+        41.419,
+        43.603
+      ]
+    },
+    {
+      "who": "M44 · Richiamo",
+      "ru": "É provável que ele venha hoje.",
+      "tr": "",
+      "it": "È probabile che venga oggi.",
+      "role": "N",
+      "cue": [
+        44.063,
+        45.896
+      ]
+    },
+    {
+      "who": "M42 · Richiamo",
+      "ru": "De repente, percebi o que estava acontecendo.",
+      "tr": "",
+      "it": "All'improvviso mi sono accorto di ciò che stava succedendo.",
+      "role": "N",
+      "cue": [
+        46.356,
+        49.452
+      ]
+    },
+    {
+      "who": "M38 · Richiamo",
+      "ru": "Entendo seu argumento, mas vejo de outro jeito.",
+      "tr": "",
+      "it": "Capisco la tua argomentazione, ma la vedo diversamente.",
+      "role": "N",
+      "cue": [
+        49.912,
+        52.887
+      ]
+    },
+    {
+      "who": "M31 · Richiamo",
+      "ru": "Pediu que a gente esperasse.",
+      "tr": "",
+      "it": "Ha chiesto che aspettassimo.",
+      "role": "N",
+      "cue": [
+        53.347,
+        55.029
+      ]
+    },
+    {
+      "who": "M15 · Richiamo",
+      "ru": "Qual é a política de cancelamento?",
+      "tr": "",
+      "it": "Qual è la politica di cancellazione?",
+      "role": "N",
+      "cue": [
+        55.489,
+        57.516
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "O cliente solicitou informações sobre o prazo de entrega.",
+      "tr": "",
+      "it": "Il cliente ha richiesto informazioni sui tempi di consegna.",
+      "choices": [
+        "Il cliente ha confermato la consegna.",
+        "Il cliente ha annullato la consegna.",
+        "Il cliente ha richiesto informazioni sui tempi di consegna."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        0.22,
+        3.319
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Segue em anexo a versão atualizada do contrato.",
+      "tr": "",
+      "it": "In allegato la versione aggiornata del contratto.",
+      "choices": [
+        "Il contratto deve ancora essere aggiornato.",
+        "In allegato la versione aggiornata del contratto.",
+        "Il contratto non è allegato."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        3.779,
+        6.622
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Peço que confirme o recebimento até sexta-feira.",
+      "tr": "",
+      "it": "Le chiedo di confermare la ricezione entro venerdì.",
+      "choices": [
+        "Le chiedo di confermare la ricezione entro venerdì.",
+        "Le chiedo di spedire venerdì.",
+        "Ho ricevuto la conferma venerdì."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        7.082,
+        10.031
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A sala está disponível, mas a data deve ser combinada.",
+      "tr": "",
+      "it": "La sala è disponibile, ma la data deve essere concordata.",
+      "choices": [
+        "La sala è già prenotata.",
+        "La data è fissata e la sala non è disponibile.",
+        "La sala è disponibile, ma la data deve essere concordata."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        10.491,
+        13.629
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ficamos à disposição para outras informações.",
+      "tr": "",
+      "it": "Restiamo a disposizione per ulteriori informazioni.",
+      "choices": [
+        "Aspettiamo ancora le informazioni.",
+        "Restiamo a disposizione per ulteriori informazioni.",
+        "Non possiamo offrire ulteriori informazioni."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        14.089,
+        16.939
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela anexou apenas o arquivo necessário.",
+      "tr": "",
+      "it": "Ha allegato soltanto il file necessario.",
+      "choices": [
+        "Ha allegato soltanto il file necessario.",
+        "Non ha allegato il file.",
+        "Ha allegato tutti i file."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        17.399,
+        20.056
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O pedido não constitui uma reserva confirmada.",
+      "tr": "",
+      "it": "La richiesta non costituisce una prenotazione confermata.",
+      "choices": [
+        "La prenotazione è confermata.",
+        "La richiesta è stata annullata.",
+        "La richiesta non costituisce una prenotazione confermata."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        20.516,
+        23.489
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Agradeço o retorno e enviarei os dados amanhã.",
+      "tr": "",
+      "it": "Ringrazio per la risposta e invierò i dati domani.",
+      "choices": [
+        "Ringrazio per la risposta e invierò i dati domani.",
+        "Aspetto ancora la risposta.",
+        "Ho inviato i dati ieri."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        23.949,
+        27.067
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O assunto da mensagem é a alteração de horário.",
+      "tr": "",
+      "it": "L'oggetto del messaggio è la modifica d'orario.",
+      "choices": [
+        "L'orario non è cambiato.",
+        "L'oggetto del messaggio è la modifica d'orario.",
+        "L'oggetto del messaggio è il pagamento."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        27.527,
+        30.209
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Gostaria de receber um orçamento antes de confirmar.",
+      "tr": "",
+      "it": "Vorrei ricevere un preventivo prima di confermare.",
+      "choices": [
+        "Ho ricevuto e confermato il preventivo.",
+        "Vorrei confermare senza preventivo.",
+        "Vorrei ricevere un preventivo prima di confermare."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        30.669,
+        33.417
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Bia",
+      "ru": "Qual é o objetivo da sua mensagem?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega il motivo in forma cortese.",
+      "answer": "Gostaria de solicitar informações sobre a disponibilidade da sala.",
+      "role": "B",
+      "cue": [
+        0.22,
+        12.1
+      ]
+    },
+    {
+      "who": "Renato",
+      "ru": "Que documentos devemos anexar?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica solo quelli necessari.",
+      "answer": "Segue em anexo a proposta resumida; não há necessidade de enviar a planilha.",
+      "role": "R",
+      "cue": [
+        12.56,
+        26.018
+      ]
+    },
+    {
+      "who": "Lívia",
+      "ru": "Como pedir uma resposta até quarta-feira?",
+      "tr": "",
+      "it": "",
+      "prompt": "Chiedi cortesemente.",
+      "answer": "Se possível, peço um retorno até quarta-feira.",
+      "role": "L",
+      "cue": [
+        26.478,
+        38.465
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "E se a data ainda não estiver definida?",
+      "tr": "",
+      "it": "",
+      "prompt": "Specifica che va concordata.",
+      "answer": "Temos interesse no próximo mês, com data a combinar.",
+      "role": "D",
+      "cue": [
+        38.925,
+        50.912
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Como terminar um e-mail profissional?",
+      "tr": "",
+      "it": "",
+      "prompt": "Chiudi in maniera naturale.",
+      "answer": "Agradeço a atenção e fico à disposição. Atenciosamente.",
+      "role": "I",
+      "cue": [
+        51.372,
+        63.984
+      ]
+    }
+  ]
+}

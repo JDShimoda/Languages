@@ -1,0 +1,542 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "A parte seguinte do encontro incluía um percurso autorizado numa área próxima à Chapada Diamantina, longe dos caminhos naturais onde a bicicleta não era permitida. Na entrada do evento havia placas com regras de acesso, uso de capacete e transporte de resíduos. Davi pediu que todos lessem os avisos antes da atividade.",
+      "tr": "",
+      "it": "La parte successiva dell'incontro comprendeva un percorso autorizzato in una zona vicina alla Chapada Diamantina, lontano dai sentieri naturali dove la bici non era consentita. All'ingresso dell'evento c'erano cartelli con regole di accesso, uso del casco e trasporto dei rifiuti. Davi chiese a tutti di leggere gli avvisi prima dell'attività.",
+      "role": "N",
+      "cue": [
+        0.22,
+        18.909
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Nesta rota, o acesso de bicicletas é permitido somente nos trechos sinalizados. Não se pode entrar nas áreas fechadas, mesmo que o mapa indique um caminho mais curto. Os resíduos devem ser levados de volta ao ponto de apoio. As regras foram aprovadas com a organização local.",
+      "tr": "",
+      "it": "Su questo percorso l'accesso delle biciclette è permesso soltanto nei tratti indicati. Non si può entrare nelle aree chiuse anche se la mappa indica una strada più corta. I rifiuti devono essere riportati al punto di supporto. Le regole sono state approvate con l'organizzazione locale.",
+      "role": "D",
+      "cue": [
+        19.369,
+        40.831
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Aqui diz que as imagens podem ser publicadas com autorização das pessoas identificáveis. Então a gente não pode simplesmente postar qualquer vídeo, certo? Vou verificar também as áreas onde não se permite gravar, antes de preparar o equipamento.",
+      "tr": "",
+      "it": "Qui dice che le immagini possono essere pubblicate con l'autorizzazione delle persone riconoscibili. Quindi non possiamo semplicemente pubblicare qualunque video, giusto? Controllerò anche le zone dove non è permesso registrare prima di preparare l'attrezzatura.",
+      "role": "C",
+      "cue": [
+        41.291,
+        55.481
+      ]
+    },
+    {
+      "who": "Lívia",
+      "ru": "Isso. Alguns espaços são administrados pela própria comunidade. A entrada pode ser autorizada para o grupo, sem que isso permita filmar as casas ou os moradores. É melhor perguntar quando houver dúvida. Essas regras existem para proteger as pessoas e o lugar.",
+      "tr": "",
+      "it": "Esatto. Alcuni spazi sono amministrati dalla comunità stessa. L'ingresso può essere autorizzato al gruppo senza che ciò permetta di filmare case o abitanti. È meglio chiedere quando c'è un dubbio. Queste regole esistono per proteggere le persone e il luogo.",
+      "role": "L",
+      "cue": [
+        55.941,
+        70.936
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Um ciclista de uma equipe menor reclamou que o caminho fechado parecia vazio e que o desvio era longo. Joana mostrou a placa e explicou que uma regra não deixa de valer porque ninguém está olhando. O ciclista aceitou a informação e voltou para a rota marcada. André gostou de ver a situação resolvida sem humilhação.",
+      "tr": "",
+      "it": "Un ciclista di una squadra più piccola si lamentò che il percorso chiuso sembrava vuoto e che la deviazione era lunga. Joana mostrò il cartello e spiegò che una regola non smette di valere perché nessuno sta guardando. Il ciclista accettò l'informazione e tornò al percorso segnalato. André fu felice di vedere la situazione risolta senza umiliazioni.",
+      "role": "N",
+      "cue": [
+        71.396,
+        89.313
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "A regra ficou clara. A gente pode aproveitar uma paisagem sem ocupar todos os espaços. Vamos seguir a rota autorizada e fazer as fotos nos lugares permitidos.",
+      "tr": "",
+      "it": "La regola è chiara. Possiamo goderci un paesaggio senza occupare tutti gli spazi. Seguiamo il percorso autorizzato e scattiamo le foto nei luoghi consentiti.",
+      "role": "M",
+      "cue": [
+        89.773,
+        99.67
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "O acesso é permitido aqui.",
+      "tr": "",
+      "it": "L'accesso è consentito qui.",
+      "role": "N",
+      "cue": [
+        0.22,
+        1.921
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A entrada é proibida.",
+      "tr": "",
+      "it": "L'ingresso è vietato.",
+      "role": "N",
+      "cue": [
+        2.381,
+        3.816
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não se pode entrar sem autorização.",
+      "tr": "",
+      "it": "Non si può entrare senza permesso.",
+      "role": "N",
+      "cue": [
+        4.276,
+        6.671
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O material deve ser devolvido.",
+      "tr": "",
+      "it": "Il materiale deve essere restituito.",
+      "role": "N",
+      "cue": [
+        7.131,
+        9.258
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Os documentos foram aprovados.",
+      "tr": "",
+      "it": "I documenti sono stati approvati.",
+      "role": "N",
+      "cue": [
+        9.718,
+        11.713
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "As imagens podem ser publicadas.",
+      "tr": "",
+      "it": "Le immagini possono essere pubblicate.",
+      "role": "N",
+      "cue": [
+        12.173,
+        14.457
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não se permite gravar aqui.",
+      "tr": "",
+      "it": "Qui non è permesso registrare.",
+      "role": "N",
+      "cue": [
+        14.917,
+        16.593
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A regra vale para todo mundo.",
+      "tr": "",
+      "it": "La regola vale per tutti.",
+      "role": "N",
+      "cue": [
+        17.053,
+        18.877
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Precisamos respeitar o aviso.",
+      "tr": "",
+      "it": "Dobbiamo rispettare l'avviso.",
+      "role": "N",
+      "cue": [
+        19.337,
+        21.167
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "É obrigatório usar capacete.",
+      "tr": "",
+      "it": "È obbligatorio usare il casco.",
+      "role": "N",
+      "cue": [
+        21.627,
+        23.638
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Em caso de dúvida, pergunte.",
+      "tr": "",
+      "it": "In caso di dubbio chieda.",
+      "role": "N",
+      "cue": [
+        24.098,
+        26.309
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Pode ser que o acesso esteja fechado.",
+      "tr": "",
+      "it": "Può darsi che l'accesso sia chiuso.",
+      "role": "N",
+      "cue": [
+        26.769,
+        29.012
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A informação será atualizada amanhã.",
+      "tr": "",
+      "it": "L'informazione verrà aggiornata domani.",
+      "role": "N",
+      "cue": [
+        29.472,
+        31.532
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Aqui se fala português.",
+      "tr": "",
+      "it": "Qui si parla portoghese.",
+      "role": "N",
+      "cue": [
+        31.992,
+        33.634
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O espaço é administrado pela comunidade.",
+      "tr": "",
+      "it": "Lo spazio è amministrato dalla comunità.",
+      "role": "N",
+      "cue": [
+        34.094,
+        36.548
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A proibição vale durante todo o evento.",
+      "tr": "",
+      "it": "Il divieto vale durante tutto l'evento.",
+      "role": "N",
+      "cue": [
+        37.008,
+        39.381
+      ]
+    },
+    {
+      "who": "M33 · Richiamo",
+      "ru": "Tenho recebido mensagens toda semana.",
+      "tr": "",
+      "it": "Ricevo messaggi ogni settimana.",
+      "role": "N",
+      "cue": [
+        39.841,
+        42.335
+      ]
+    },
+    {
+      "who": "M31 · Richiamo",
+      "ru": "Você poderia repetir o que ele disse?",
+      "tr": "",
+      "it": "Potresti ripetere ciò che ha detto?",
+      "role": "N",
+      "cue": [
+        42.795,
+        44.915
+      ]
+    },
+    {
+      "who": "M27 · Richiamo",
+      "ru": "Se não der certo, temos outra opção.",
+      "tr": "",
+      "it": "Se non va bene, abbiamo un'altra opzione.",
+      "role": "N",
+      "cue": [
+        45.375,
+        47.81
+      ]
+    },
+    {
+      "who": "M20 · Richiamo",
+      "ru": "Já corrigi o erro.",
+      "tr": "",
+      "it": "Ho già corretto l'errore.",
+      "role": "N",
+      "cue": [
+        48.27,
+        49.648
+      ]
+    },
+    {
+      "who": "M04 · Richiamo",
+      "ru": "Posso chegar um pouco mais tarde?",
+      "tr": "",
+      "it": "Posso arrivare un po' più tardi?",
+      "role": "N",
+      "cue": [
+        50.108,
+        52.048
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "É proibido estacionar nesta rua.",
+      "tr": "",
+      "it": "È vietato parcheggiare in questa strada.",
+      "choices": [
+        "È permesso sostare qui.",
+        "È obbligatorio parcheggiare qui.",
+        "È vietato parcheggiare in questa strada."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.367
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Os relatórios devem ser enviados até sexta.",
+      "tr": "",
+      "it": "I rapporti devono essere inviati entro venerdì.",
+      "choices": [
+        "I rapporti sono stati inviati venerdì.",
+        "I rapporti devono essere inviati entro venerdì.",
+        "I rapporti possono essere inviati dopo venerdì."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        2.827,
+        5.572
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A informação será publicada amanhã.",
+      "tr": "",
+      "it": "L'informazione verrà pubblicata domani.",
+      "choices": [
+        "L'informazione è già pubblica.",
+        "L'informazione è stata pubblicata ieri.",
+        "L'informazione verrà pubblicata domani."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        6.032,
+        8.053
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não se pode abrir a porta durante a viagem.",
+      "tr": "",
+      "it": "Non si può aprire la porta durante il viaggio.",
+      "choices": [
+        "Si può aprire la porta durante il viaggio.",
+        "Non si deve chiudere la porta prima del viaggio.",
+        "Non si può aprire la porta durante il viaggio."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        8.513,
+        11.009
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "As fotos foram autorizadas pelos participantes.",
+      "tr": "",
+      "it": "Le foto sono state autorizzate dai partecipanti.",
+      "choices": [
+        "Le foto sono state autorizzate dai partecipanti.",
+        "I partecipanti hanno rifiutato le foto.",
+        "Le foto non sono ancora autorizzate."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        11.469,
+        14.487
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "É obrigatório apresentar o documento.",
+      "tr": "",
+      "it": "È obbligatorio presentare il documento.",
+      "choices": [
+        "È obbligatorio presentare il documento.",
+        "È vietato presentare il documento.",
+        "È facoltativo presentare il documento."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        14.947,
+        17.283
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O serviço é oferecido apenas aos moradores.",
+      "tr": "",
+      "it": "Il servizio è offerto solo agli abitanti.",
+      "choices": [
+        "Il servizio è offerto solo agli abitanti.",
+        "Gli abitanti non hanno accesso al servizio.",
+        "Il servizio è offerto a chiunque."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        17.743,
+        20.407
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não se aceitam pagamentos em dinheiro.",
+      "tr": "",
+      "it": "Non si accettano pagamenti in contanti.",
+      "choices": [
+        "Non si accettano carte.",
+        "Si accettano solo contanti.",
+        "Non si accettano pagamenti in contanti."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        20.867,
+        23.225
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A reunião foi organizada pela escola.",
+      "tr": "",
+      "it": "La riunione è stata organizzata dalla scuola.",
+      "choices": [
+        "La riunione sarà organizzata dalla scuola.",
+        "La riunione è stata organizzata dalla scuola.",
+        "La scuola ha partecipato a una riunione già organizzata."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        23.685,
+        26.044
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O equipamento pode ser usado depois da revisão.",
+      "tr": "",
+      "it": "L'attrezzatura può essere usata dopo la revisione.",
+      "choices": [
+        "L'attrezzatura va usata prima della revisione.",
+        "L'attrezzatura può essere usata dopo la revisione.",
+        "L'attrezzatura non può essere usata dopo la revisione."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        26.504,
+        29.344
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Davi",
+      "ru": "Você entendeu o aviso na entrada?",
+      "tr": "",
+      "it": "",
+      "prompt": "Parafrasa il divieto e ciò che è consentito.",
+      "answer": "Não se pode entrar nas áreas fechadas. As bicicletas só são permitidas nos trechos sinalizados.",
+      "role": "D",
+      "cue": [
+        0.22,
+        15.395
+      ]
+    },
+    {
+      "who": "Lívia",
+      "ru": "Podemos filmar as pessoas que estão aqui?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rifiuta pubblicazione senza consenso.",
+      "answer": "Só com autorização das pessoas identificáveis.",
+      "role": "L",
+      "cue": [
+        15.855,
+        27.476
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Por que a gente precisa devolver o material?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega obbligo e motivazione.",
+      "answer": "O material deve ser devolvido porque pertence à organização.",
+      "role": "C",
+      "cue": [
+        27.936,
+        40.785
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Não tem ninguém olhando. Podemos pegar o atalho?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rifiuta e spiega principio.",
+      "answer": "Não, porque a regra vale mesmo quando ninguém está olhando.",
+      "role": "J",
+      "cue": [
+        41.245,
+        53.953
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Como você explica esse aviso para um visitante?",
+      "tr": "",
+      "it": "",
+      "prompt": "Riformula in parole semplici.",
+      "answer": "Aqui o acesso é permitido durante o horário indicado, mas é preciso pedir autorização.",
+      "role": "I",
+      "cue": [
+        54.413,
+        68.864
+      ]
+    }
+  ]
+}

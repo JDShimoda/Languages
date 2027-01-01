@@ -1,0 +1,487 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Na feira de equipamentos, a barraca de uma loja local chamou a atenção de Bia. Havia capacetes de várias cores, mochilas com bolsos diferentes e bolsas pequenas para guardar ferramentas. A equipe tinha uma lista e um limite claro de gastos; ninguém queria comprar por impulso.",
+      "tr": "",
+      "it": "Alla fiera dell'attrezzatura, la bancarella di un negozio locale attirò l'attenzione di Bia. C'erano caschi di vari colori, zaini con tasche diverse e borse piccole per gli attrezzi. La squadra aveva una lista e un limite di spesa chiaro; nessuno voleva comprare d'impulso.",
+      "role": "N",
+      "cue": [
+        0.22,
+        17.101
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Essa mochila é mais leve do que a outra, mas parece menos resistente. Tem uma que seja do mesmo tamanho e que tenha espaço para duas garrafas? Eu preciso carregar água e documentos sem ficar com dor nas costas.",
+      "tr": "",
+      "it": "Questo zaino è più leggero dell'altro, ma sembra meno resistente. Ce n'è uno della stessa misura con spazio per due borracce? Devo portare acqua e documenti senza avere mal di schiena.",
+      "role": "B",
+      "cue": [
+        17.561,
+        29.252
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Esta aqui tem bolsos maiores e pesa um pouco mais. Aquela azul é a mais barata, mas não é tão confortável quanto a verde. O melhor é experimentar as duas com o peso que vocês costumam levar.",
+      "tr": "",
+      "it": "Questo qui ha tasche più grandi e pesa un po' di più. Quello blu è il più economico, ma non è comodo quanto quello verde. L'ideale è provarli entrambi con il peso che siete soliti portare.",
+      "role": "I",
+      "cue": [
+        29.712,
+        40.64
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Eu prefiro uma bolsa pequena. Minha câmera já é pesada, então não quero carregar mais coisas do que o necessário. André, aquele capacete parece apertado. Você chegou a testar o outro modelo?",
+      "tr": "",
+      "it": "Preferisco una borsa piccola. La mia macchina fotografica è già pesante, quindi non voglio portare più cose del necessario. André, quel casco sembra stretto. Hai provato l'altro modello?",
+      "role": "C",
+      "cue": [
+        41.1,
+        52.689
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "O outro ficou melhor. Este é bonito, mas está apertado na testa. Eu vou escolher pelo ajuste e pela segurança, não pela aparência. A cor tanto faz, desde que o capacete seja adequado.",
+      "tr": "",
+      "it": "L'altro mi stava meglio. Questo è bello, ma mi stringe sulla fronte. Sceglierò in base alla vestibilità e alla sicurezza, non all'aspetto. Il colore poco importa, purché il casco sia adatto.",
+      "role": "M",
+      "cue": [
+        53.149,
+        65.056
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Quando saíram, tinham comprado três itens, não os sete que Caio havia marcado na primeira lista. A mochila verde substituiu a antiga de Bia, e a equipe guardou o dinheiro restante para as próximas viagens. No estacionamento, ninguém sentia falta das coisas que não tinham comprado.",
+      "tr": "",
+      "it": "Quando uscirono avevano acquistato tre articoli, non i sette che Caio aveva segnato nell'elenco iniziale. Lo zaino verde sostituì quello vecchio di Bia e la squadra mise da parte il denaro restante per i viaggi successivi. Nel parcheggio nessuno sentiva la mancanza di ciò che non aveva comprato.",
+      "role": "N",
+      "cue": [
+        65.516,
+        82.421
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "É mais leve do que o outro.",
+      "tr": "",
+      "it": "È più leggero dell'altro.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.015
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Parece menos resistente.",
+      "tr": "",
+      "it": "Sembra meno resistente.",
+      "role": "N",
+      "cue": [
+        2.475,
+        4.373
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Tem um tamanho maior?",
+      "tr": "",
+      "it": "C'è una misura più grande?",
+      "role": "N",
+      "cue": [
+        4.833,
+        6.199
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "É do mesmo tamanho.",
+      "tr": "",
+      "it": "È della stessa misura.",
+      "role": "N",
+      "cue": [
+        6.659,
+        8.046
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não é tão caro quanto parece.",
+      "tr": "",
+      "it": "Non è caro quanto sembra.",
+      "role": "N",
+      "cue": [
+        8.506,
+        10.486
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Esse aqui é o mais barato.",
+      "tr": "",
+      "it": "Questo qui è il più economico.",
+      "role": "N",
+      "cue": [
+        10.946,
+        12.451
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O melhor é experimentar.",
+      "tr": "",
+      "it": "L'ideale è provare.",
+      "role": "N",
+      "cue": [
+        12.911,
+        14.557
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Está apertado na cabeça.",
+      "tr": "",
+      "it": "È stretto sulla testa.",
+      "role": "N",
+      "cue": [
+        15.017,
+        16.892
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ficou melhor em mim.",
+      "tr": "",
+      "it": "Mi sta meglio.",
+      "role": "N",
+      "cue": [
+        17.352,
+        18.655
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quanto pesa esta bolsa?",
+      "tr": "",
+      "it": "Quanto pesa questa borsa?",
+      "role": "N",
+      "cue": [
+        19.115,
+        20.863
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não quero levar peso demais.",
+      "tr": "",
+      "it": "Non voglio portare troppo peso.",
+      "role": "N",
+      "cue": [
+        21.323,
+        23.259
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A cor tanto faz.",
+      "tr": "",
+      "it": "Il colore è indifferente.",
+      "role": "N",
+      "cue": [
+        23.719,
+        25.17
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Qual é a largura da mesa?",
+      "tr": "",
+      "it": "Qual è la larghezza del tavolo?",
+      "role": "N",
+      "cue": [
+        25.63,
+        27.2
+      ]
+    },
+    {
+      "who": "M08 · Richiamo",
+      "ru": "Não tenho certeza.",
+      "tr": "",
+      "it": "Non sono sicuro/a.",
+      "role": "N",
+      "cue": [
+        27.66,
+        29.018
+      ]
+    },
+    {
+      "who": "M06 · Richiamo",
+      "ru": "Antigamente, quase todo mundo comprava aqui.",
+      "tr": "",
+      "it": "Una volta quasi tutti compravano qui.",
+      "role": "N",
+      "cue": [
+        29.478,
+        32.392
+      ]
+    },
+    {
+      "who": "M02 · Richiamo",
+      "ru": "O valor inclui o seguro.",
+      "tr": "",
+      "it": "Il costo include l'assicurazione.",
+      "role": "N",
+      "cue": [
+        32.852,
+        34.576
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "O quarto é maior do que o anterior.",
+      "tr": "",
+      "it": "La stanza è più grande della precedente.",
+      "choices": [
+        "La stanza è più piccola della precedente.",
+        "Le due stanze sono uguali.",
+        "La stanza è più grande della precedente."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.161
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Esta mala é tão pesada quanto a sua.",
+      "tr": "",
+      "it": "Questa valigia è pesante quanto la tua.",
+      "choices": [
+        "Questa valigia è più pesante della tua.",
+        "La tua valigia è più pesante.",
+        "Questa valigia è pesante quanto la tua."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        2.621,
+        4.962
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O restaurante mais barato fica longe.",
+      "tr": "",
+      "it": "Il ristorante più economico è lontano.",
+      "choices": [
+        "Il ristorante più economico è vicino.",
+        "Il ristorante più caro è lontano.",
+        "Il ristorante più economico è lontano."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        5.422,
+        7.796
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O casaco ficou apertado nos braços.",
+      "tr": "",
+      "it": "Il cappotto stringe sulle braccia.",
+      "choices": [
+        "Il cappotto è largo sulle braccia.",
+        "Il cappotto è troppo lungo.",
+        "Il cappotto stringe sulle braccia."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        8.256,
+        10.713
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A versão nova parece mais prática.",
+      "tr": "",
+      "it": "La nuova versione sembra più pratica.",
+      "choices": [
+        "La nuova versione sembra più pratica.",
+        "La vecchia versione sembra più pratica.",
+        "La nuova versione sembra meno pratica."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        11.173,
+        13.536
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A luz do quarto é clara demais.",
+      "tr": "",
+      "it": "La luce della stanza è troppo intensa.",
+      "choices": [
+        "La stanza non ha luce.",
+        "La luce della stanza è troppo intensa.",
+        "La luce della stanza è troppo debole."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        13.996,
+        15.997
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela escolheu o menor dos três.",
+      "tr": "",
+      "it": "Ha scelto il più piccolo dei tre.",
+      "choices": [
+        "Ha scelto quello in mezzo.",
+        "Ha scelto il più grande dei tre.",
+        "Ha scelto il più piccolo dei tre."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        16.457,
+        18.397
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A passagem de trem custa menos.",
+      "tr": "",
+      "it": "Il biglietto del treno costa meno.",
+      "choices": [
+        "Il biglietto del treno costa di più.",
+        "Il biglietto del treno è gratis.",
+        "Il biglietto del treno costa meno."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        18.857,
+        21.218
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Os dois modelos têm o mesmo peso.",
+      "tr": "",
+      "it": "I due modelli hanno lo stesso peso.",
+      "choices": [
+        "I due modelli hanno lo stesso peso.",
+        "Il secondo modello pesa il doppio.",
+        "I due modelli hanno pesi diversi."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        21.678,
+        24.032
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A cadeira não é tão confortável quanto a azul.",
+      "tr": "",
+      "it": "La sedia non è comoda quanto quella blu.",
+      "choices": [
+        "La sedia è più comoda di quella blu.",
+        "La sedia non è comoda quanto quella blu.",
+        "Le sedie sono entrambe comode allo stesso modo."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        24.492,
+        27.271
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Nina",
+      "ru": "Qual mochila você prefere?",
+      "tr": "",
+      "it": "",
+      "prompt": "Confronta comodità e prezzo.",
+      "answer": "Prefiro a verde porque é mais confortável, embora seja um pouco mais cara.",
+      "role": "I",
+      "cue": [
+        0.22,
+        12.846
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Esse casaco ficou bom em você?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega che è troppo stretto e chiedi una misura più grande.",
+      "answer": "Ficou apertado. Tem um tamanho maior?",
+      "role": "C",
+      "cue": [
+        13.306,
+        24.525
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Qual opção é a mais barata?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica la seconda opzione, ma aggiungi un limite.",
+      "answer": "A segunda é a mais barata, mas não é tão resistente.",
+      "role": "J",
+      "cue": [
+        24.985,
+        36.7
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Você acha que esta mala é grande demais?",
+      "tr": "",
+      "it": "",
+      "prompt": "Confrontala con la tua.",
+      "answer": "Sim, é bem maior do que a minha.",
+      "role": "B",
+      "cue": [
+        37.16,
+        48.387
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "O que é mais importante, cor ou segurança?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega che il colore è indifferente.",
+      "answer": "A segurança é mais importante. A cor tanto faz.",
+      "role": "D",
+      "cue": [
+        48.847,
+        61.799
+      ]
+    }
+  ]
+}

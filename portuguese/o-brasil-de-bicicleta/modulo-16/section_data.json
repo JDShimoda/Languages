@@ -1,0 +1,487 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "A etapa de Niterói contornava trechos da orla e incluía um encontro numa praça. O sol apareceu com força depois de uma manhã nublada. Perto do terceiro controle, Caio disse que estava com dor de cabeça e um pouco de tontura. Bia pediu que todo mundo diminuísse o ritmo e parasse num local seguro.",
+      "tr": "",
+      "it": "La tappa di Niterói costeggiava tratti del lungomare e comprendeva un incontro in una piazza. Il sole apparve vigoroso dopo una mattina nuvolosa. Vicino al terzo controllo Caio disse di avere mal di testa e un po' di capogiro. Bia chiese a tutti di rallentare e fermarsi in un luogo sicuro.",
+      "role": "N",
+      "cue": [
+        0.22,
+        18.348
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Como você está se sentindo agora? Quer sentar na sombra? Não levanta de repente. Vamos procurar a equipe de apoio e explicar o que aconteceu. Se a tontura continuar, você precisa ser avaliado antes de voltar a pedalar.",
+      "tr": "",
+      "it": "Come ti senti adesso? Vuoi sederti all'ombra? Non alzarti all'improvviso. Cerchiamo l'assistenza e spieghiamo che è successo. Se il capogiro continua, devi farti valutare prima di riprendere a pedalare.",
+      "role": "B",
+      "cue": [
+        18.808,
+        31.072
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Eu me sinto um pouco melhor quando fico parado. Acho que dormi mal e não comi direito antes de sair. Não quero atrapalhar a prova de vocês, mas também não quero piorar. Posso esperar aqui enquanto vocês chamam alguém?",
+      "tr": "",
+      "it": "Mi sento un po' meglio quando sto fermo. Credo di aver dormito male e mangiato poco prima di uscire. Non voglio rovinarvi la gara, ma neanche peggiorare. Posso aspettare qui mentre chiamate qualcuno?",
+      "role": "C",
+      "cue": [
+        31.532,
+        43.775
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "Fiquem juntos. Eu trabalho na área da saúde, mas não vou tentar adivinhar o motivo da tontura. O atendimento da prova fica perto daqui. Vamos chamar a equipe e deixar que avalie o Caio com calma.",
+      "tr": "",
+      "it": "Restate insieme. Lavoro nel settore sanitario, ma non cercherò di indovinare la causa del capogiro. L'assistenza della gara è qui vicino. Chiamiamo gli addetti e lasciamo che valutino Caio con calma.",
+      "role": "J",
+      "cue": [
+        44.235,
+        55.616
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Davi entrou em contato com o posto de apoio. Caio foi orientado a descansar e não continuar a etapa naquele dia. André e Bia acompanharam o amigo até o local de chegada por transporte autorizado. Perderam parte da pontuação esportiva, mas conservaram os pontos de segurança.",
+      "tr": "",
+      "it": "Davi contattò il punto di assistenza. A Caio fu consigliato di riposare e di non proseguire la tappa quel giorno. André e Bia accompagnarono l'amico al luogo di arrivo con un trasporto autorizzato. Persero parte del punteggio sportivo, ma conservarono i punti di sicurezza.",
+      "role": "N",
+      "cue": [
+        56.076,
+        73.34
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Quando você estiver bem, a gente volta a treinar. Hoje ninguém precisa provar nada. O desafio dura meses, e a nossa saúde vale mais do que uma etapa.",
+      "tr": "",
+      "it": "Quando starai bene torneremo ad allenarci. Oggi nessuno deve dimostrare niente. La sfida dura mesi e la nostra salute vale più di una tappa.",
+      "role": "M",
+      "cue": [
+        73.8,
+        83.417
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Como você está se sentindo?",
+      "tr": "",
+      "it": "Come ti senti?",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.118
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Estou com dor de cabeça.",
+      "tr": "",
+      "it": "Ho mal di testa.",
+      "role": "N",
+      "cue": [
+        2.578,
+        4.219
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Estou sentindo tontura.",
+      "tr": "",
+      "it": "Ho le vertigini/capogiri.",
+      "role": "N",
+      "cue": [
+        4.679,
+        6.341
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Sente-se aqui, por favor.",
+      "tr": "",
+      "it": "Si sieda qui, per favore.",
+      "role": "N",
+      "cue": [
+        6.801,
+        8.514
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não levante de repente.",
+      "tr": "",
+      "it": "Non si alzi all'improvviso.",
+      "role": "N",
+      "cue": [
+        8.974,
+        10.527
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Preciso descansar um pouco.",
+      "tr": "",
+      "it": "Ho bisogno di riposare un po'.",
+      "role": "N",
+      "cue": [
+        10.987,
+        12.892
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A dor melhorou?",
+      "tr": "",
+      "it": "Il dolore è migliorato?",
+      "role": "N",
+      "cue": [
+        13.352,
+        14.525
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não quero piorar.",
+      "tr": "",
+      "it": "Non voglio peggiorare.",
+      "role": "N",
+      "cue": [
+        14.985,
+        16.259
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vamos chamar a equipe de apoio.",
+      "tr": "",
+      "it": "Chiamiamo l'assistenza.",
+      "role": "N",
+      "cue": [
+        16.719,
+        18.694
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "É melhor procurar atendimento.",
+      "tr": "",
+      "it": "È meglio rivolgersi all'assistenza.",
+      "role": "N",
+      "cue": [
+        19.154,
+        21.128
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Tenho uma consulta marcada.",
+      "tr": "",
+      "it": "Ho una visita fissata.",
+      "role": "N",
+      "cue": [
+        21.588,
+        23.313
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não vou tentar adivinhar a causa.",
+      "tr": "",
+      "it": "Non cercherò di indovinare la causa.",
+      "role": "N",
+      "cue": [
+        23.773,
+        25.658
+      ]
+    },
+    {
+      "who": "M15 · Richiamo",
+      "ru": "Preciso guardar a bagagem.",
+      "tr": "",
+      "it": "Devo depositare il bagaglio.",
+      "role": "N",
+      "cue": [
+        26.118,
+        27.794
+      ]
+    },
+    {
+      "who": "M13 · Richiamo",
+      "ru": "Pode me corrigir se eu errar.",
+      "tr": "",
+      "it": "Puoi correggermi se sbaglio.",
+      "role": "N",
+      "cue": [
+        28.254,
+        30.056
+      ]
+    },
+    {
+      "who": "M09 · Richiamo",
+      "ru": "Não quero levar peso demais.",
+      "tr": "",
+      "it": "Non voglio portare troppo peso.",
+      "role": "N",
+      "cue": [
+        30.516,
+        32.452
+      ]
+    },
+    {
+      "who": "M02 · Richiamo",
+      "ru": "Qual é o horário de atendimento?",
+      "tr": "",
+      "it": "Qual è l'orario di servizio?",
+      "role": "N",
+      "cue": [
+        32.912,
+        34.908
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela está com dor nas costas.",
+      "tr": "",
+      "it": "Ha mal di schiena.",
+      "choices": [
+        "Ha mal di schiena.",
+        "Ha mal di stomaco.",
+        "Ha mal di testa."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.229
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu me sinto melhor hoje.",
+      "tr": "",
+      "it": "Oggi mi sento meglio.",
+      "choices": [
+        "Oggi mi sento meglio.",
+        "Oggi mi sento come ieri.",
+        "Oggi mi sento peggio."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        2.689,
+        4.294
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A dor começou de manhã.",
+      "tr": "",
+      "it": "Il dolore è cominciato al mattino.",
+      "choices": [
+        "Il dolore è cominciato al mattino.",
+        "Il dolore comincerà domani mattina.",
+        "Il dolore è finito al mattino."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        4.754,
+        6.276
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não tome nada sem orientação.",
+      "tr": "",
+      "it": "Non prenda nulla senza indicazioni.",
+      "choices": [
+        "Non ha bisogno di indicazioni.",
+        "Prenda qualcosa senza chiedere.",
+        "Non prenda nulla senza indicazioni."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        6.736,
+        8.699
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A consulta foi marcada para terça.",
+      "tr": "",
+      "it": "La visita è fissata per martedì.",
+      "choices": [
+        "La visita è fissata per martedì.",
+        "La visita era mercoledì.",
+        "La visita è stata annullata martedì."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        9.159,
+        11.409
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Precisamos procurar atendimento agora.",
+      "tr": "",
+      "it": "Dobbiamo cercare assistenza adesso.",
+      "choices": [
+        "Abbiamo già ricevuto assistenza.",
+        "Possiamo aspettare fino a domani.",
+        "Dobbiamo cercare assistenza adesso."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        11.869,
+        14.197
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O médico pediu que ele descansasse.",
+      "tr": "",
+      "it": "Il medico gli ha chiesto di riposare.",
+      "choices": [
+        "Il medico gli ha chiesto di riposare.",
+        "Lui ha chiesto al medico di riposare.",
+        "Il medico gli ha chiesto di allenarsi."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        14.657,
+        16.962
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela não está se sentindo bem.",
+      "tr": "",
+      "it": "Non si sente bene.",
+      "choices": [
+        "Non si sente bene.",
+        "Non si è riposata.",
+        "Si sente molto bene."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        17.422,
+        19.24
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você dormiu o suficiente esta noite?",
+      "tr": "",
+      "it": "Hai dormito abbastanza stanotte?",
+      "choices": [
+        "Hai dormito abbastanza stanotte?",
+        "Dormi sempre allo stesso orario?",
+        "Hai dormito ieri pomeriggio?"
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        19.7,
+        21.871
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Se a dor continuar, fale com a equipe.",
+      "tr": "",
+      "it": "Se il dolore continua, parli con gli addetti.",
+      "choices": [
+        "Se il dolore passa, parli con gli addetti.",
+        "Se il dolore continua, parli con gli addetti.",
+        "Non parli con gli addetti se ha dolore."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        22.331,
+        24.856
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Joana",
+      "ru": "Onde dói?",
+      "tr": "",
+      "it": "",
+      "prompt": "Descrivi posizione, durata e intensità senza inventare diagnosi.",
+      "answer": "Estou com dor no joelho desde ontem, e piorou durante a caminhada.",
+      "role": "J",
+      "cue": [
+        0.22,
+        11.147
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Você quer continuar?",
+      "tr": "",
+      "it": "",
+      "prompt": "Rifiuta perché non ti senti bene.",
+      "answer": "Não, ainda não estou me sentindo bem. Preciso descansar.",
+      "role": "B",
+      "cue": [
+        11.607,
+        23.57
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Você prefere chamar a equipe agora ou esperar?",
+      "tr": "",
+      "it": "",
+      "prompt": "Scegli assistenza e spiega perché.",
+      "answer": "Vamos chamar agora, porque a tontura não passou.",
+      "role": "D",
+      "cue": [
+        24.03,
+        35.882
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Como você está se sentindo hoje?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dì che stai meglio ma segui indicazioni ricevute.",
+      "answer": "Estou melhor, mas ainda estou seguindo as orientações.",
+      "role": "I",
+      "cue": [
+        36.342,
+        48.185
+      ]
+    },
+    {
+      "who": "Lívia",
+      "ru": "Você precisa remarcar a consulta?",
+      "tr": "",
+      "it": "",
+      "prompt": "Chiedi un nuovo orario più vicino.",
+      "answer": "Sim, poderia me informar se há horário mais cedo?",
+      "role": "L",
+      "cue": [
+        48.645,
+        60.222
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Uma oportunidade diferente",
+  "italianTitle": "Un'opportunità diversa",
+  "nativeTitle": "Uma oportunidade diferente",
+  "module": 41,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Parlare di competenze professionali e finalità.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 5,
+    "blocchi": 21,
+    "palestra": 10,
+    "missione": 5
+  }
+}

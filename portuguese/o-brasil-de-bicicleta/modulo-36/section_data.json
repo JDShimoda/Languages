@@ -1,0 +1,520 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Enquanto aguardavam a reposição do material, a equipe foi conhecer uma oficina comunitária instalada perto do centro de Lençóis. Não era grande: havia duas bancadas, um armário que guardava as peças e uma parede onde os moradores deixavam avisos. A pessoa que cuidava do lugar trabalhava em outro emprego durante a semana.",
+      "tr": "",
+      "it": "Mentre attendevano la sostituzione del materiale, la squadra visitò un'officina comunitaria vicino al centro di Lençóis. Non era grande: c'erano due banchi, un armadio che custodiva i ricambi e una parete dove gli abitanti lasciavano avvisi. La persona che gestiva il luogo aveva un altro lavoro durante la settimana.",
+      "role": "N",
+      "cue": [
+        0.22,
+        19.482
+      ]
+    },
+    {
+      "who": "Lívia",
+      "ru": "Precisamos de alguém que consiga abrir a oficina quando o responsável estiver ocupado. O que falta não é uma bicicleta nova para cada pessoa, mas o contato de quem sabe ajudar. Este é o lugar onde poderíamos guardar algumas ferramentas, se o grupo local estiver de acordo.",
+      "tr": "",
+      "it": "Abbiamo bisogno di qualcuno che riesca ad aprire l'officina quando il responsabile è impegnato. Quello che manca non è una bici nuova per ogni persona, ma il contatto di chi sa aiutare. Questo è il posto dove potremmo custodire alcuni attrezzi, se il gruppo locale è d'accordo.",
+      "role": "L",
+      "cue": [
+        19.942,
+        34.769
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "E os moradores que já sabem fazer os consertos? Podemos preparar um cadastro simples, com horários e atividades, sem divulgar dados pessoais. Quem precisar de ajuda poderá procurar a oficina. A ideia é criar uma rede que continue funcionando depois que a gente for embora.",
+      "tr": "",
+      "it": "E gli abitanti che sanno già effettuare riparazioni? Possiamo preparare un registro semplice, con orari e attività, senza divulgare dati personali. Chi avrà bisogno di aiuto potrà rivolgersi all'officina. L'idea è creare una rete che continui a funzionare dopo che ce ne saremo andati.",
+      "role": "M",
+      "cue": [
+        35.229,
+        51.285
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Vou mostrar exatamente quais são as peças que faltam. Esta aqui, por exemplo, pertence a um modelo que quase ninguém usa na região. Já aquela outra tem uma função importante em muitas bicicletas. Vamos organizar o armário de acordo com a necessidade, não com o preço.",
+      "tr": "",
+      "it": "Vi mostro esattamente quali ricambi mancano. Questo, per esempio, appartiene a un modello che quasi nessuno usa nella regione. Quell'altro, invece, svolge una funzione importante in molte biciclette. Organizziamo l'armadio secondo le necessità, non in base al prezzo.",
+      "role": "I",
+      "cue": [
+        51.745,
+        66.693
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "A Bia abriu um mapa com os espaços onde a rede poderia começar: Salvador, Lençóis e, no encontro seguinte, Recife. Não prometeu uma sede nova em cada cidade; propôs ligar iniciativas que já existiam. Para André, o desenho das linhas no mapa parecia agora mais bonito do que o percurso da competição.",
+      "tr": "",
+      "it": "Bia aprì una mappa con i luoghi dove la rete poteva cominciare: Salvador, Lençóis e, all'incontro successivo, Recife. Non promise una sede nuova in ogni città; propose di collegare iniziative già esistenti. Ad André il disegno delle linee sulla mappa sembrava ora più bello del percorso della gara.",
+      "role": "N",
+      "cue": [
+        67.153,
+        86.531
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Conheço uma pessoa que pode ajudar.",
+      "tr": "",
+      "it": "Conosco una persona che può aiutare.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.179
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Este é o lugar onde trabalho.",
+      "tr": "",
+      "it": "Questo è il posto dove lavoro.",
+      "role": "N",
+      "cue": [
+        2.639,
+        4.439
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quem chegar primeiro pode entrar.",
+      "tr": "",
+      "it": "Chi arriva per primo può entrare.",
+      "role": "N",
+      "cue": [
+        4.899,
+        6.748
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O livro que você me emprestou é ótimo.",
+      "tr": "",
+      "it": "Il libro che mi hai prestato è ottimo.",
+      "role": "N",
+      "cue": [
+        7.208,
+        9.551
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Preciso de alguém que saiba dirigir.",
+      "tr": "",
+      "it": "Ho bisogno di qualcuno che sappia guidare.",
+      "role": "N",
+      "cue": [
+        10.011,
+        12.057
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A empresa para a qual trabalho é pequena.",
+      "tr": "",
+      "it": "L'azienda per cui lavoro è piccola.",
+      "role": "N",
+      "cue": [
+        12.517,
+        14.902
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não sei a quem pertence esta mochila.",
+      "tr": "",
+      "it": "Non so a chi appartenga questo zaino.",
+      "role": "N",
+      "cue": [
+        15.362,
+        17.754
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A mulher com quem conversei mora aqui.",
+      "tr": "",
+      "it": "La donna con cui ho parlato abita qui.",
+      "role": "N",
+      "cue": [
+        18.214,
+        20.239
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "É uma coisa que tem várias funções.",
+      "tr": "",
+      "it": "È una cosa che ha varie funzioni.",
+      "role": "N",
+      "cue": [
+        20.699,
+        23.007
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Este é o motivo pelo qual liguei.",
+      "tr": "",
+      "it": "Questo è il motivo per cui ho chiamato.",
+      "role": "N",
+      "cue": [
+        23.467,
+        25.311
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Qual é a característica principal?",
+      "tr": "",
+      "it": "Qual è la caratteristica principale?",
+      "role": "N",
+      "cue": [
+        25.771,
+        27.704
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Você conhece alguém que fale italiano?",
+      "tr": "",
+      "it": "Conosci qualcuno che parli italiano?",
+      "role": "N",
+      "cue": [
+        28.164,
+        30.512
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "É um problema cuja solução leva tempo.",
+      "tr": "",
+      "it": "È un problema la cui soluzione richiede tempo.",
+      "role": "N",
+      "cue": [
+        30.972,
+        33.284
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quem sabe pode ensinar.",
+      "tr": "",
+      "it": "Chi sa può insegnare.",
+      "role": "N",
+      "cue": [
+        33.744,
+        35.391
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A casa onde nasci ainda existe.",
+      "tr": "",
+      "it": "La casa dove sono nato esiste ancora.",
+      "role": "N",
+      "cue": [
+        35.851,
+        37.977
+      ]
+    },
+    {
+      "who": "M35 · Richiamo",
+      "ru": "Tenho fotos e o comprovante.",
+      "tr": "",
+      "it": "Ho foto e ricevuta.",
+      "role": "N",
+      "cue": [
+        38.437,
+        40.3
+      ]
+    },
+    {
+      "who": "M33 · Richiamo",
+      "ru": "Ainda não terminei o processo.",
+      "tr": "",
+      "it": "Non ho ancora terminato il processo.",
+      "role": "N",
+      "cue": [
+        40.76,
+        42.789
+      ]
+    },
+    {
+      "who": "M29 · Richiamo",
+      "ru": "Se vocês quiserem, eu posso ir.",
+      "tr": "",
+      "it": "Se vorrete posso andare.",
+      "role": "N",
+      "cue": [
+        43.249,
+        45.242
+      ]
+    },
+    {
+      "who": "M22 · Richiamo",
+      "ru": "Pode ser que a gente consiga.",
+      "tr": "",
+      "it": "Può darsi che ci riusciamo.",
+      "role": "N",
+      "cue": [
+        45.702,
+        47.354
+      ]
+    },
+    {
+      "who": "M06 · Richiamo",
+      "ru": "Eu morava nesse bairro.",
+      "tr": "",
+      "it": "Abitavo in questo quartiere.",
+      "role": "N",
+      "cue": [
+        47.814,
+        49.34
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "O rapaz com quem falei ontem trabalha à noite.",
+      "tr": "",
+      "it": "Il ragazzo con cui ho parlato ieri lavora di notte.",
+      "choices": [
+        "Il ragazzo con cui ho parlato ieri lavora di notte.",
+        "Il ragazzo ha parlato con me al lavoro.",
+        "Il ragazzo con cui parlerò domani lavora di giorno."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.845
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Preciso de um lugar onde eu possa descansar.",
+      "tr": "",
+      "it": "Mi serve un posto dove possa riposare.",
+      "choices": [
+        "Conosco il posto dove riposo.",
+        "Mi serve un posto dove possa riposare.",
+        "Devo lasciare il luogo dove lavoro."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        3.305,
+        5.759
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Quem não tiver ingresso deve esperar.",
+      "tr": "",
+      "it": "Chi non ha il biglietto deve aspettare.",
+      "choices": [
+        "Chi ha il biglietto deve aspettare.",
+        "Nessuno deve aspettare.",
+        "Chi non ha il biglietto deve aspettare."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        6.219,
+        8.318
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A chave que estava na mesa sumiu.",
+      "tr": "",
+      "it": "La chiave che era sul tavolo è sparita.",
+      "choices": [
+        "Il tavolo è stato spostato.",
+        "La chiave che era sul tavolo è sparita.",
+        "La chiave è stata messa sul tavolo."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        8.778,
+        10.936
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O acordo do qual falamos foi aprovado.",
+      "tr": "",
+      "it": "L'accordo di cui abbiamo parlato è stato approvato.",
+      "choices": [
+        "L'accordo di cui abbiamo parlato è stato approvato.",
+        "Abbiamo rifiutato l'accordo.",
+        "L'accordo deve ancora essere discusso."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        11.396,
+        13.884
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela conhece alguém que pode abrir a porta.",
+      "tr": "",
+      "it": "Conosce qualcuno che può aprire la porta.",
+      "choices": [
+        "Conosce qualcuno che può aprire la porta.",
+        "La porta è già aperta.",
+        "Non conosce nessuno che possa aprire."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        14.344,
+        16.825
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A peça pertence à bicicleta de Nina.",
+      "tr": "",
+      "it": "Il ricambio appartiene alla bici di Nina.",
+      "choices": [
+        "Il ricambio appartiene alla bici di Nina.",
+        "La bici appartiene a una ditta.",
+        "Nina ha perso il ricambio."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        17.285,
+        20.018
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A instituição cuja sede mudou avisou os clientes.",
+      "tr": "",
+      "it": "L'ente la cui sede è cambiata ha avvisato i clienti.",
+      "choices": [
+        "L'ente la cui sede è cambiata ha avvisato i clienti.",
+        "I clienti hanno cambiato sede.",
+        "L'ente non ha avvisato i clienti."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        20.478,
+        23.668
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O motivo pelo qual voltei é simples.",
+      "tr": "",
+      "it": "Il motivo per cui sono tornato è semplice.",
+      "choices": [
+        "Non so perché sono tornato.",
+        "Tornerò per un motivo difficile.",
+        "Il motivo per cui sono tornato è semplice."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        24.128,
+        26.516
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O que você comprou não serve para este modelo.",
+      "tr": "",
+      "it": "Ciò che hai comprato non va bene per questo modello.",
+      "choices": [
+        "Il modello non è in vendita.",
+        "Hai comprato il modello giusto.",
+        "Ciò che hai comprato non va bene per questo modello."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        26.976,
+        29.497
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Bia",
+      "ru": "Conhece alguém que possa ajudar com português?",
+      "tr": "",
+      "it": "",
+      "prompt": "Presenta una persona utile e cosa sa fare.",
+      "answer": "Conheço uma professora que fala português e italiano.",
+      "role": "B",
+      "cue": [
+        0.22,
+        12.191
+      ]
+    },
+    {
+      "who": "Lívia",
+      "ru": "Onde poderíamos nos encontrar amanhã?",
+      "tr": "",
+      "it": "",
+      "prompt": "Proponi un luogo descrivendolo.",
+      "answer": "No café onde nos encontramos ontem.",
+      "role": "L",
+      "cue": [
+        12.651,
+        23.889
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "De quem é este objeto?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega che non sei sicuro.",
+      "answer": "Não sei a quem pertence, mas posso perguntar.",
+      "role": "I",
+      "cue": [
+        24.349,
+        35.648
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Por que você escolheu esse aplicativo?",
+      "tr": "",
+      "it": "",
+      "prompt": "Descrivi due funzioni.",
+      "answer": "É um aplicativo que mostra mapas e ajuda quem está viajando.",
+      "role": "C",
+      "cue": [
+        36.108,
+        48.393
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Quem pode participar da atividade?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega un requisito.",
+      "answer": "Quem tiver tempo e quiser aprender pode participar.",
+      "role": "M",
+      "cue": [
+        48.853,
+        60.275
+      ]
+    }
+  ]
+}

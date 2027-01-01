@@ -1,0 +1,498 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Depois da pausa de Caio, a equipe revisou o equipamento digital. O celular de André estava carregado, mas o aplicativo não abria o mapa da próxima atividade. A conexão oscilava e faltavam dez minutos para receber o material. André já estava acostumado a consertar máquinas, mas não queria mexer em configurações sem entender o problema.",
+      "tr": "",
+      "it": "Dopo la pausa di Caio, la squadra controllò l'attrezzatura digitale. Il telefono di André era carico, ma l'app non apriva la mappa della prossima attività. La connessione era instabile e mancavano dieci minuti al ritiro del materiale. André era abituato a riparare macchine, ma non voleva toccare impostazioni senza capire il problema.",
+      "role": "N",
+      "cue": [
+        0.22,
+        20.492
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Primeiro, veja se o arquivo foi baixado de verdade. Depois, feche o aplicativo e abra de novo. Se estiver sem conexão, não apague os dados, porque você pode perder as informações que já estavam salvas. Confere o modo offline.",
+      "tr": "",
+      "it": "Prima controlla se il file è stato davvero scaricato. Poi chiudi l'app e riaprila. Se sei senza connessione, non cancellare i dati, perché potresti perdere le informazioni già salvate. Controlla la modalità offline.",
+      "role": "I",
+      "cue": [
+        20.952,
+        33.957
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Eu baixei o arquivo ontem, mas não sei onde ele ficou. Você pode me mostrar como procurar? Tenho medo de apertar o botão errado. A Bia já me mandou a versão em PDF, então pelo menos existe uma cópia.",
+      "tr": "",
+      "it": "Ho scaricato il file ieri, ma non so dove sia finito. Puoi mostrarmi come cercarlo? Ho paura di premere il tasto sbagliato. Bia mi ha già inviato la versione PDF, quindi almeno esiste una copia.",
+      "role": "M",
+      "cue": [
+        34.417,
+        46.93
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Claro. Abre a pasta de downloads, procura o nome da etapa e confere a data. Depois salva uma cópia na pasta da equipe. Antes de sair, verifica se abre com a internet desligada. Não precisa instalar outro aplicativo.",
+      "tr": "",
+      "it": "Certo. Apri la cartella download, cerca il nome della tappa e controlla la data. Poi salva una copia nella cartella della squadra. Prima di uscire, verifica se si apre con internet spento. Non serve installare un'altra app.",
+      "role": "B",
+      "cue": [
+        47.39,
+        59.825
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "André seguiu as instruções e conseguiu abrir o mapa. A equipe imprimiu também uma folha com os pontos de controle, porque o desafio autorizava mapas no papel. Caio, já descansando no alojamento, enviou uma mensagem pedindo que anotassem a solução para a próxima viagem.",
+      "tr": "",
+      "it": "André seguì le istruzioni e riuscì ad aprire la mappa. La squadra stampò anche un foglio con i punti di controllo, perché la sfida autorizzava le mappe cartacee. Caio, già a riposo all'alloggio, mandò un messaggio chiedendo che annotassero la soluzione per il prossimo viaggio.",
+      "role": "N",
+      "cue": [
+        60.285,
+        75.873
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Pronto, funciona sem internet. Agora vou explicar passo a passo para o resto da equipe, assim ninguém precisa me perguntar toda vez que acontecer de novo.",
+      "tr": "",
+      "it": "Fatto, funziona senza internet. Ora spiegherò passo passo al resto della squadra, così nessuno dovrà chiedermelo ogni volta che accadrà di nuovo.",
+      "role": "M",
+      "cue": [
+        76.333,
+        85.077
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Liga o aparelho, por favor.",
+      "tr": "",
+      "it": "Accendi il dispositivo, per favore.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.126
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Desliga a internet e testa.",
+      "tr": "",
+      "it": "Spegni internet e prova.",
+      "role": "N",
+      "cue": [
+        2.586,
+        4.61
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Abre a pasta de downloads.",
+      "tr": "",
+      "it": "Apri la cartella download.",
+      "role": "N",
+      "cue": [
+        5.07,
+        6.843
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Confere a data do arquivo.",
+      "tr": "",
+      "it": "Controlla la data del file.",
+      "role": "N",
+      "cue": [
+        7.303,
+        9.015
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não apague os dados.",
+      "tr": "",
+      "it": "Non cancellare i dati.",
+      "role": "N",
+      "cue": [
+        9.475,
+        11.054
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Salva uma cópia.",
+      "tr": "",
+      "it": "Salva una copia.",
+      "role": "N",
+      "cue": [
+        11.514,
+        12.79
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Aperte este botão.",
+      "tr": "",
+      "it": "Premi questo tasto.",
+      "role": "N",
+      "cue": [
+        13.25,
+        14.54
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não sei onde ficou o arquivo.",
+      "tr": "",
+      "it": "Non so dove sia finito il file.",
+      "role": "N",
+      "cue": [
+        15.0,
+        17.14
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Mostra como funciona.",
+      "tr": "",
+      "it": "Mostrami come funziona.",
+      "role": "N",
+      "cue": [
+        17.6,
+        19.175
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Preciso carregar o celular.",
+      "tr": "",
+      "it": "Devo caricare il telefono.",
+      "role": "N",
+      "cue": [
+        19.635,
+        21.31
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O aplicativo não abre.",
+      "tr": "",
+      "it": "L'app non si apre.",
+      "role": "N",
+      "cue": [
+        21.77,
+        23.366
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vamos fazer uma coisa de cada vez.",
+      "tr": "",
+      "it": "Facciamo una cosa alla volta.",
+      "role": "N",
+      "cue": [
+        23.826,
+        26.018
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Tente reiniciar o computador.",
+      "tr": "",
+      "it": "Prova a riavviare il computer.",
+      "role": "N",
+      "cue": [
+        26.478,
+        28.236
+      ]
+    },
+    {
+      "who": "M16 · Richiamo",
+      "ru": "A dor melhorou?",
+      "tr": "",
+      "it": "Il dolore è migliorato?",
+      "role": "N",
+      "cue": [
+        28.696,
+        29.869
+      ]
+    },
+    {
+      "who": "M14 · Richiamo",
+      "ru": "Além disso, fica mais barato.",
+      "tr": "",
+      "it": "Inoltre costa meno.",
+      "role": "N",
+      "cue": [
+        30.329,
+        32.435
+      ]
+    },
+    {
+      "who": "M10 · Richiamo",
+      "ru": "Vale a pena este gasto?",
+      "tr": "",
+      "it": "Vale la pena questa spesa?",
+      "role": "N",
+      "cue": [
+        32.895,
+        34.543
+      ]
+    },
+    {
+      "who": "M03 · Richiamo",
+      "ru": "Fica do outro lado da rua.",
+      "tr": "",
+      "it": "È dall'altro lato della strada.",
+      "role": "N",
+      "cue": [
+        35.003,
+        36.892
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Desligue o computador antes de conectar o cabo.",
+      "tr": "",
+      "it": "Spenga il computer prima di collegare il cavo.",
+      "choices": [
+        "Spenga il computer prima di collegare il cavo.",
+        "Non spenga il computer prima del cavo.",
+        "Colleghi il cavo prima di spegnere il computer."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        0.22,
+        3.039
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Abra o arquivo e confira a última página.",
+      "tr": "",
+      "it": "Apra il file e controlli l'ultima pagina.",
+      "choices": [
+        "Chiuda il file e controlli la prima pagina.",
+        "Scarichi soltanto l'ultima pagina.",
+        "Apra il file e controlli l'ultima pagina."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        3.499,
+        5.903
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O celular está sem bateria.",
+      "tr": "",
+      "it": "Il telefono è senza batteria.",
+      "choices": [
+        "Il telefono è acceso.",
+        "Il telefono è senza batteria.",
+        "Il telefono non ha connessione."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        6.363,
+        8.35
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não salve por cima da cópia antiga.",
+      "tr": "",
+      "it": "Non salvi sopra la copia vecchia.",
+      "choices": [
+        "Salvi sopra la copia vecchia.",
+        "Cancelli la copia vecchia.",
+        "Non salvi sopra la copia vecchia."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        8.81,
+        11.076
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A conexão caiu durante a chamada.",
+      "tr": "",
+      "it": "La connessione è caduta durante la chiamata.",
+      "choices": [
+        "La connessione è caduta durante la chiamata.",
+        "La connessione è migliorata durante la chiamata.",
+        "La chiamata è cominciata dopo la connessione."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        11.536,
+        13.744
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você já baixou a versão atual?",
+      "tr": "",
+      "it": "Hai già scaricato la versione attuale?",
+      "choices": [
+        "Hai già scaricato la versione attuale?",
+        "Hai già cancellato la versione attuale?",
+        "Hai installato la versione precedente?"
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        14.204,
+        16.299
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O botão fica no canto esquerdo.",
+      "tr": "",
+      "it": "Il tasto è nell'angolo sinistro.",
+      "choices": [
+        "Il tasto è nell'angolo destro.",
+        "Il tasto è nell'angolo sinistro.",
+        "Il tasto si trova al centro."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        16.759,
+        18.771
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Carregue a bateria até a metade.",
+      "tr": "",
+      "it": "Carichi la batteria fino a metà.",
+      "choices": [
+        "Carichi completamente la batteria.",
+        "Lasci scaricare metà batteria.",
+        "Carichi la batteria fino a metà."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        19.231,
+        21.265
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Me mostra como imprimir este documento.",
+      "tr": "",
+      "it": "Mostrami come stampare questo documento.",
+      "choices": [
+        "Stampami una copia di quel documento.",
+        "Mostrami come stampare questo documento.",
+        "Mostrami come cancellare questo documento."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        21.725,
+        23.917
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não instale nada antes de verificar.",
+      "tr": "",
+      "it": "Non installi nulla prima di controllare.",
+      "choices": [
+        "Non controlli prima di installare.",
+        "Installi tutto prima di controllare.",
+        "Non installi nulla prima di controllare."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        24.377,
+        26.582
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "André",
+      "ru": "O aplicativo não abre. O que eu faço?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dai due istruzioni semplici e una precauzione.",
+      "answer": "Fecha e abre de novo. Antes de apagar qualquer coisa, verifica se tem uma cópia.",
+      "role": "M",
+      "cue": [
+        0.22,
+        15.34
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Onde ficou o arquivo que você baixou?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega come trovarlo.",
+      "answer": "Abre a pasta de downloads e procura pelo nome.",
+      "role": "C",
+      "cue": [
+        15.8,
+        27.161
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Você pode me mostrar como fazer uma cópia?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega due passaggi.",
+      "answer": "Seleciona o arquivo, copia e salva numa pasta separada.",
+      "role": "B",
+      "cue": [
+        27.621,
+        40.143
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "A internet não funciona. Como vamos usar o mapa?",
+      "tr": "",
+      "it": "",
+      "prompt": "Proponi modalità offline e carta.",
+      "answer": "Vamos usar a cópia offline e imprimir uma folha.",
+      "role": "D",
+      "cue": [
+        40.603,
+        53.902
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Você conseguiu resolver?",
+      "tr": "",
+      "it": "",
+      "prompt": "Conferma spiegando il passaggio decisivo.",
+      "answer": "Consegui quando encontrei o arquivo salvo nos downloads.",
+      "role": "I",
+      "cue": [
+        54.362,
+        65.563
+      ]
+    }
+  ]
+}

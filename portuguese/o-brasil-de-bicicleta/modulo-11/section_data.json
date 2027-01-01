@@ -1,0 +1,476 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "Três semanas após o primeiro encontro, Vento Sul voltou à costa, agora em Ubatuba. Caio distribuiu os cartões da nova etapa e percebeu que havia esquecido a carteira na pousada. Não tinha dinheiro nem documento para receber o equipamento alugado. A largada estava prevista para dali a quarenta minutos.",
+      "tr": "",
+      "it": "Tre settimane dopo il primo incontro, Vento Sul tornò sulla costa, ora a Ubatuba. Caio distribuì le schede della nuova tappa e si accorse di aver dimenticato il portafogli alla pensione. Non aveva denaro né documento per ritirare l'attrezzatura noleggiata. La partenza era prevista tra quaranta minuti.",
+      "role": "N",
+      "cue": [
+        0.22,
+        18.03
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Eu deixei a carteira em cima da mesa. Bia, você viu ela quando saiu do quarto? Posso pedir para a recepção guardar para mim? Não quero que outra pessoa encontre e leve sem saber de quem é.",
+      "tr": "",
+      "it": "Ho lasciato il portafogli sopra il tavolo. Bia, l'hai visto quando sei uscita dalla stanza? Posso chiedere alla reception di tenerlo per me? Non voglio che qualcun altro lo trovi e lo porti via senza sapere di chi è.",
+      "role": "C",
+      "cue": [
+        18.49,
+        29.203
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Vi, sim. Eu até coloquei ela perto da porta para você lembrar. Vamos ligar para a pousada agora. Peça para guardarem a carteira; depois a gente busca. André, você pode mostrar seu documento para retirar o equipamento da equipe?",
+      "tr": "",
+      "it": "Sì, l'ho visto. L'ho persino messo vicino alla porta perché te ne ricordassi. Chiamiamo la pensione adesso. Chiedi che tengano il portafogli; poi lo recuperiamo. André, puoi mostrare il tuo documento per ritirare l'attrezzatura della squadra?",
+      "role": "B",
+      "cue": [
+        29.663,
+        42.96
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Posso mostrar o documento, mas vamos confirmar se o regulamento permite substituir o responsável. Eu não quero retirar nada em nome de outra pessoa sem autorização. Se for preciso, a gente espera.",
+      "tr": "",
+      "it": "Posso mostrare il documento, ma verifichiamo se il regolamento consente di sostituire il responsabile. Non voglio ritirare niente a nome di un'altra persona senza autorizzazione. Se necessario, aspettiamo.",
+      "role": "M",
+      "cue": [
+        43.42,
+        55.298
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Pode fazer a retirada como membro cadastrado da equipe, sem problema. Já localizamos seu nome na lista. Só precisa assinar aqui e devolver o equipamento no fim. Caio, a pousada confirmou que encontrou a carteira e vai guardá-la até vocês voltarem.",
+      "tr": "",
+      "it": "Puoi effettuare il ritiro come membro registrato della squadra, nessun problema. Abbiamo già individuato il tuo nome nell'elenco. Devi solo firmare qui e restituire l'attrezzatura alla fine. Caio, la pensione ha confermato di aver trovato il portafogli e lo terrà fino al vostro ritorno.",
+      "role": "D",
+      "cue": [
+        55.758,
+        73.719
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "Caio agradeceu aos dois e fez uma foto do número do armário para não esquecer também. O problema foi resolvido sem pressa. No caminho até a largada, Bia brincou que o primeiro ponto da equipe deveria ser justamente por encontrar objetos perdidos.",
+      "tr": "",
+      "it": "Caio ringraziò entrambi e fotografò il numero dell'armadietto per non dimenticare anche quello. Il problema fu risolto senza fretta. Sulla strada per la partenza, Bia scherzò dicendo che il primo punto della squadra avrebbe dovuto essere proprio per aver trovato oggetti smarriti.",
+      "role": "N",
+      "cue": [
+        74.179,
+        87.754
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Você viu minha carteira?",
+      "tr": "",
+      "it": "Hai visto il mio portafogli?",
+      "role": "N",
+      "cue": [
+        0.22,
+        1.72
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu deixei ela no quarto.",
+      "tr": "",
+      "it": "L'ho lasciata in camera (il portafoglio, carteira femminile).",
+      "role": "N",
+      "cue": [
+        2.18,
+        3.772
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Você pode guardar isso para mim?",
+      "tr": "",
+      "it": "Puoi tenermi questo?",
+      "role": "N",
+      "cue": [
+        4.232,
+        6.015
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Depois a gente busca.",
+      "tr": "",
+      "it": "Poi andiamo a prenderlo.",
+      "role": "N",
+      "cue": [
+        6.475,
+        7.989
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu já conheço ele.",
+      "tr": "",
+      "it": "Lo conosco già (parlato).",
+      "role": "N",
+      "cue": [
+        8.449,
+        9.856
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Preciso devolver o equipamento.",
+      "tr": "",
+      "it": "Devo restituire l'attrezzatura.",
+      "role": "N",
+      "cue": [
+        10.316,
+        12.175
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Posso mostrar meu documento.",
+      "tr": "",
+      "it": "Posso mostrare il documento.",
+      "role": "N",
+      "cue": [
+        12.635,
+        14.375
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não encontrei meus óculos.",
+      "tr": "",
+      "it": "Non ho trovato gli occhiali.",
+      "role": "N",
+      "cue": [
+        14.835,
+        16.606
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu os encontrei na bolsa.",
+      "tr": "",
+      "it": "Li ho trovati nella borsa (scritto).",
+      "role": "N",
+      "cue": [
+        17.066,
+        18.867
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A recepção vai guardá-la.",
+      "tr": "",
+      "it": "La reception la conserverà (scritto).",
+      "role": "N",
+      "cue": [
+        19.327,
+        21.074
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Você já recebeu a caixa?",
+      "tr": "",
+      "it": "Hai già ricevuto la scatola?",
+      "role": "N",
+      "cue": [
+        21.534,
+        23.307
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu vou abrir depois.",
+      "tr": "",
+      "it": "La aprirò dopo.",
+      "role": "N",
+      "cue": [
+        23.767,
+        25.244
+      ]
+    },
+    {
+      "who": "M10 · Richiamo",
+      "ru": "Você vende esse produto pela internet?",
+      "tr": "",
+      "it": "Vendi questo prodotto su Internet?",
+      "role": "N",
+      "cue": [
+        25.704,
+        28.104
+      ]
+    },
+    {
+      "who": "M08 · Richiamo",
+      "ru": "Você pode me emprestar isso?",
+      "tr": "",
+      "it": "Puoi prestarmi questo?",
+      "role": "N",
+      "cue": [
+        28.564,
+        30.253
+      ]
+    },
+    {
+      "who": "M04 · Richiamo",
+      "ru": "Me avisa se mudar alguma coisa.",
+      "tr": "",
+      "it": "Avvisami se cambia qualcosa.",
+      "role": "N",
+      "cue": [
+        30.713,
+        32.888
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu vi a Ana e chamei ela para almoçar.",
+      "tr": "",
+      "it": "Ho visto Ana e l'ho invitata a pranzo.",
+      "choices": [
+        "Ho visto Ana e l'ho invitata a pranzo.",
+        "Ho visto Ana dopo pranzo.",
+        "Ana mi ha visto e invitato a pranzo."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        0.22,
+        2.772
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A caixa chegou ontem; vou abrir hoje.",
+      "tr": "",
+      "it": "La scatola è arrivata ieri; la aprirò oggi.",
+      "choices": [
+        "La scatola è arrivata oggi e la aprirò domani.",
+        "La scatola è arrivata ieri; la aprirò oggi.",
+        "Ho aperto la scatola ieri."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        3.232,
+        5.885
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ele perdeu os óculos e encontrou no carro.",
+      "tr": "",
+      "it": "Ha perso gli occhiali e li ha trovati in auto.",
+      "choices": [
+        "Ha perso gli occhiali in auto e non li ha trovati.",
+        "Ha perso gli occhiali e li ha trovati in auto.",
+        "Ha trovato gli occhiali in casa."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        6.345,
+        9.003
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A loja recebeu as peças e vai enviá-las amanhã.",
+      "tr": "",
+      "it": "Il negozio ha ricevuto i pezzi e li invierà domani.",
+      "choices": [
+        "Il negozio ha ricevuto i pezzi e li invierà domani.",
+        "Il negozio invierà domani l'ordine dei pezzi.",
+        "Il negozio ha spedito ieri i pezzi."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        9.463,
+        12.083
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você comprou o jornal? Eu não li ainda.",
+      "tr": "",
+      "it": "Hai comprato il giornale? Non l'ho ancora letto.",
+      "choices": [
+        "Hai letto il giornale? Non l'ho ancora comprato.",
+        "Ho già letto il giornale.",
+        "Hai comprato il giornale? Non l'ho ancora letto."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        12.543,
+        15.598
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Deixei as chaves na cozinha.",
+      "tr": "",
+      "it": "Ho lasciato le chiavi in cucina.",
+      "choices": [
+        "Ho perso le chiavi della cucina.",
+        "Ho lasciato le chiavi in cucina.",
+        "Ho preso le chiavi dalla cucina."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        16.058,
+        17.858
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O técnico verificou o aparelho e o devolveu.",
+      "tr": "",
+      "it": "Il tecnico ha controllato l'apparecchio e l'ha restituito.",
+      "choices": [
+        "Il tecnico ha controllato l'apparecchio e l'ha restituito.",
+        "Il tecnico ha restituito l'apparecchio senza controllarlo.",
+        "L'apparecchio è ancora dal tecnico."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        18.318,
+        20.957
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Não conheço esse rapaz, mas vi ele ontem.",
+      "tr": "",
+      "it": "Non conosco quel ragazzo, ma l'ho visto ieri.",
+      "choices": [
+        "Non conosco quel ragazzo, ma l'ho visto ieri.",
+        "Ho conosciuto quel ragazzo oggi.",
+        "Conosco quel ragazzo, ma non l'ho visto ieri."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        21.417,
+        24.128
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela pediu para guardar a encomenda.",
+      "tr": "",
+      "it": "Ha chiesto di conservare il pacco.",
+      "choices": [
+        "Ha chiesto di aprire il pacco.",
+        "Ha chiesto di spedire il pacco.",
+        "Ha chiesto di conservare il pacco."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        24.588,
+        26.608
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Você vai usar esse computador depois?",
+      "tr": "",
+      "it": "Userai questo computer dopo?",
+      "choices": [
+        "Userai questo computer dopo?",
+        "Hai usato il computer poco fa?",
+        "Stai comprando questo computer?"
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        27.068,
+        29.312
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Caio",
+      "ru": "Você viu minha mochila?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica dove l'hai lasciata.",
+      "answer": "Vi, sim. Deixei ela perto da porta.",
+      "role": "C",
+      "cue": [
+        0.22,
+        11.378
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Você já recebeu os documentos?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dì che li hai ricevuti e restituirai.",
+      "answer": "Já recebi. Vou devolver amanhã.",
+      "role": "B",
+      "cue": [
+        11.838,
+        23.145
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Posso retirar o equipamento em seu nome?",
+      "tr": "",
+      "it": "",
+      "prompt": "Chiarisci che occorre un'autorizzazione.",
+      "answer": "Só se você tiver autorização para isso.",
+      "role": "D",
+      "cue": [
+        23.605,
+        34.831
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Encontrou as ferramentas?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dì che le hai trovate e metterai nella scatola.",
+      "answer": "Encontrei, sim. Vou colocar na caixa.",
+      "role": "I",
+      "cue": [
+        35.291,
+        46.555
+      ]
+    },
+    {
+      "who": "Joana",
+      "ru": "A sua amiga já chegou?",
+      "tr": "",
+      "it": "",
+      "prompt": "Dì che non l'hai ancora vista.",
+      "answer": "Ainda não vi ela, mas ela disse que vinha.",
+      "role": "J",
+      "cue": [
+        47.015,
+        57.688
+      ]
+    }
+  ]
+}

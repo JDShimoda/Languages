@@ -1,0 +1,16 @@
+{
+  "title": "Quem faz a ponte",
+  "italianTitle": "Chi fa da ponte",
+  "nativeTitle": "Quem faz a ponte",
+  "module": 36,
+  "language": "Português Brasileiro",
+  "level": "A2+ – B1",
+  "goal": "Identificare persone e oggetti con le relative.",
+  "mediaBase": "audio/",
+  "counts": {
+    "storia": 5,
+    "blocchi": 20,
+    "palestra": 10,
+    "missione": 5
+  }
+}

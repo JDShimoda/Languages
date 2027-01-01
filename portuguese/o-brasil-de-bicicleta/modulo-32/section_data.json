@@ -1,0 +1,531 @@
+{
+  "storia": [
+    {
+      "who": "Narrador",
+      "ru": "No dia da roda de conversa, Vento Sul encontrou um pequeno grupo num espaço comunitário perto de uma praça. Lívia tinha preparado uma lista de quem queria participar, e Nina havia enviado ferramentas básicas. Entretanto, parte do material previsto não tinha chegado; o veículo de transporte precisara mudar o horário.",
+      "tr": "",
+      "it": "Il giorno dell'incontro Vento Sul trovò un piccolo gruppo in uno spazio comunitario vicino a una piazza. Lívia aveva preparato un elenco di chi voleva partecipare e Nina aveva inviato gli attrezzi di base. Tuttavia parte del materiale previsto non era arrivata; il mezzo di trasporto aveva dovuto modificare l'orario.",
+      "role": "N",
+      "cue": [
+        0.22,
+        18.467
+      ]
+    },
+    {
+      "who": "Lívia",
+      "ru": "Quando falei com vocês ontem, eu já tinha reservado esta sala. Também tinha pedido as mesas para a escola. O material maior ainda não tinha saído do depósito, então combinei um plano que funcionasse mesmo sem ele. A gente pode começar pelas verificações simples.",
+      "tr": "",
+      "it": "Quando ho parlato con voi ieri avevo già prenotato questa sala. Avevo inoltre chiesto i tavoli alla scuola. Il materiale più grande non era ancora uscito dal deposito, perciò ho concordato un piano che funzionasse anche senza di esso. Possiamo cominciare dai controlli semplici.",
+      "role": "L",
+      "cue": [
+        18.927,
+        33.931
+      ]
+    },
+    {
+      "who": "André",
+      "ru": "Ainda bem que você tinha pensado nisso. Antes de sair do hotel, eu tinha separado algumas chaves e bombas de ar. Também tinha feito uma lista dos itens que poderiam faltar. Podemos trabalhar com o que já existe, sem prometer uma entrega que ainda não aconteceu.",
+      "tr": "",
+      "it": "Meno male che ci avevi pensato. Prima di uscire dall'hotel avevo separato alcune chiavi e pompe per l'aria. Avevo anche fatto un elenco di ciò che poteva mancare. Possiamo lavorare con quanto esiste già, senza promettere una consegna che non è ancora avvenuta.",
+      "role": "M",
+      "cue": [
+        34.391,
+        48.794
+      ]
+    },
+    {
+      "who": "Narrador",
+      "ru": "A atividade começou com cinco jovens fazendo perguntas e observando como testar os pneus. Quando o veículo chegou, duas bicicletas já tinham sido avaliadas, e uma mulher havia explicado quais reparos costumava fazer por conta própria. O material novo complementou o trabalho em vez de ser a condição para começar.",
+      "tr": "",
+      "it": "L'attività cominciò con cinque ragazzi che facevano domande e osservavano come controllare le gomme. Quando arrivò il mezzo, due bici erano già state esaminate e una donna aveva spiegato quali riparazioni fosse solita fare da sola. Il materiale nuovo completò il lavoro, invece di esserne la condizione per cominciare.",
+      "role": "N",
+      "cue": [
+        49.254,
+        67.721
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Quando a gente começou a viagem, eu já tinha imaginado muitas cenas bonitas para filmar. Não tinha pensado tanto nas pessoas que conheciam os problemas melhor do que nós. Hoje, a parte mais interessante foi justamente o que não estava no roteiro.",
+      "tr": "",
+      "it": "Quando abbiamo iniziato il viaggio, avevo già immaginato molte belle scene da filmare. Non avevo pensato molto alle persone che conoscevano i problemi meglio di noi. Oggi la parte più interessante è stata proprio ciò che non era nell'itinerario.",
+      "role": "C",
+      "cue": [
+        68.181,
+        81.972
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "Vamos registrar a sequência certa: primeiro a sala e os participantes foram confirmados, depois começamos com o material disponível, e só então chegou o restante. Assim fica claro que não dependíamos de uma entrega para ensinar alguma coisa útil.",
+      "tr": "",
+      "it": "Registriamo la sequenza giusta: prima furono confermati sala e partecipanti, poi cominciammo con il materiale disponibile e soltanto allora arrivò il resto. Così è chiaro che non dipendevamo da una consegna per insegnare qualcosa di utile.",
+      "role": "B",
+      "cue": [
+        82.432,
+        96.482
+      ]
+    }
+  ],
+  "blocchi": [
+    {
+      "who": "BLOCCO",
+      "ru": "Eu já tinha pensado nisso.",
+      "tr": "",
+      "it": "Ci avevo già pensato.",
+      "role": "N",
+      "cue": [
+        0.22,
+        2.028
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quando cheguei, ela já tinha saído.",
+      "tr": "",
+      "it": "Quando sono arrivato lei era già uscita.",
+      "role": "N",
+      "cue": [
+        2.488,
+        4.856
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "A gente ainda não tinha recebido.",
+      "tr": "",
+      "it": "Non avevamo ancora ricevuto.",
+      "role": "N",
+      "cue": [
+        5.316,
+        7.32
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu havia feito uma lista.",
+      "tr": "",
+      "it": "Avevo fatto un elenco.",
+      "role": "N",
+      "cue": [
+        7.78,
+        9.37
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Quando liguei, eles já tinham resolvido.",
+      "tr": "",
+      "it": "Quando ho chiamato avevano già risolto.",
+      "role": "N",
+      "cue": [
+        9.83,
+        12.199
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Tinha deixado tudo pronto.",
+      "tr": "",
+      "it": "Avevo lasciato tutto pronto.",
+      "role": "N",
+      "cue": [
+        12.659,
+        14.461
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Ele não tinha confirmado a reserva.",
+      "tr": "",
+      "it": "Non aveva confermato la prenotazione.",
+      "role": "N",
+      "cue": [
+        14.921,
+        17.007
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Antes da reunião, eu tinha lido o texto.",
+      "tr": "",
+      "it": "Prima della riunione avevo letto il testo.",
+      "role": "N",
+      "cue": [
+        17.467,
+        20.016
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Eu tinha separado os materiais.",
+      "tr": "",
+      "it": "Avevo separato i materiali.",
+      "role": "N",
+      "cue": [
+        20.476,
+        22.48
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Só depois chegou o restante.",
+      "tr": "",
+      "it": "Solo dopo è arrivato il resto.",
+      "role": "N",
+      "cue": [
+        22.94,
+        24.866
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O problema já tinha sido identificado.",
+      "tr": "",
+      "it": "Il problema era già stato identificato.",
+      "role": "N",
+      "cue": [
+        25.326,
+        27.634
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Uma parte havia sido concluída.",
+      "tr": "",
+      "it": "Una parte era stata completata.",
+      "role": "N",
+      "cue": [
+        28.094,
+        30.052
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Não dependíamos da entrega.",
+      "tr": "",
+      "it": "Non dipendevamo dalla consegna.",
+      "role": "N",
+      "cue": [
+        30.512,
+        32.4
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "O plano funcionou mesmo assim.",
+      "tr": "",
+      "it": "Il piano ha funzionato lo stesso.",
+      "role": "N",
+      "cue": [
+        32.86,
+        34.791
+      ]
+    },
+    {
+      "who": "BLOCCO",
+      "ru": "Vamos registrar a sequência correta.",
+      "tr": "",
+      "it": "Registriamo la sequenza corretta.",
+      "role": "N",
+      "cue": [
+        35.251,
+        37.429
+      ]
+    },
+    {
+      "who": "M31 · Richiamo",
+      "ru": "Não consigo recordar o nome dele.",
+      "tr": "",
+      "it": "Non riesco a ricordare il suo nome.",
+      "role": "N",
+      "cue": [
+        37.889,
+        39.969
+      ]
+    },
+    {
+      "who": "M29 · Richiamo",
+      "ru": "Se for necessário, faremos isso.",
+      "tr": "",
+      "it": "Se sarà necessario lo faremo.",
+      "role": "N",
+      "cue": [
+        40.429,
+        42.559
+      ]
+    },
+    {
+      "who": "M25 · Richiamo",
+      "ru": "Proponho dividir o valor.",
+      "tr": "",
+      "it": "Propongo di dividere la somma.",
+      "role": "N",
+      "cue": [
+        43.019,
+        44.701
+      ]
+    },
+    {
+      "who": "M18 · Richiamo",
+      "ru": "Não fique bravo comigo.",
+      "tr": "",
+      "it": "Non arrabbiarti con me.",
+      "role": "N",
+      "cue": [
+        45.161,
+        46.747
+      ]
+    },
+    {
+      "who": "M02 · Richiamo",
+      "ru": "Quero confirmar os detalhes.",
+      "tr": "",
+      "it": "Voglio confermare i dettagli.",
+      "role": "N",
+      "cue": [
+        47.207,
+        49.049
+      ]
+    }
+  ],
+  "palestra": [
+    {
+      "who": "ORECCHIO",
+      "ru": "Quando o trem chegou, eu já tinha comprado a passagem.",
+      "tr": "",
+      "it": "Quando è arrivato il treno avevo già comprato il biglietto.",
+      "choices": [
+        "Il treno era già partito quando ho comprato.",
+        "Quando è arrivato il treno avevo già comprato il biglietto.",
+        "Ho comprato il biglietto dopo l'arrivo del treno."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        0.22,
+        3.321
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela havia reservado o quarto antes da viagem.",
+      "tr": "",
+      "it": "Aveva prenotato la camera prima del viaggio.",
+      "choices": [
+        "Ha annullato la camera durante il viaggio.",
+        "Prenoterà la camera dopo il viaggio.",
+        "Aveva prenotato la camera prima del viaggio."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        3.781,
+        6.573
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "A gente não tinha recebido a mensagem quando saiu.",
+      "tr": "",
+      "it": "Non avevamo ricevuto il messaggio al momento di uscire.",
+      "choices": [
+        "Non avevamo ricevuto il messaggio al momento di uscire.",
+        "Non uscimmo perché avevamo ricevuto il messaggio.",
+        "Abbiamo ricevuto il messaggio prima di uscire."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        7.033,
+        9.853
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "O arquivo já tinha sido salvo em outra pasta.",
+      "tr": "",
+      "it": "Il file era già stato salvato in un'altra cartella.",
+      "choices": [
+        "Il file doveva essere salvato in un'altra cartella.",
+        "Il file era già stato salvato in un'altra cartella.",
+        "Il file era stato cancellato dalla cartella."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        10.313,
+        13.224
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Eu tinha preparado o jantar, mas eles chegaram tarde.",
+      "tr": "",
+      "it": "Avevo preparato la cena, ma sono arrivati tardi.",
+      "choices": [
+        "Avevo preparato la cena, ma sono arrivati tardi.",
+        "Non ho preparato la cena perché sono arrivati tardi.",
+        "Ho preparato la cena dopo che sono arrivati."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        13.684,
+        16.699
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Quando você ligou, eu já tinha resolvido o problema.",
+      "tr": "",
+      "it": "Quando hai chiamato avevo già risolto il problema.",
+      "choices": [
+        "Ho risolto il problema dopo la tua chiamata.",
+        "Quando hai chiamato avevo già risolto il problema.",
+        "Non avevo ancora risolto il problema quando hai chiamato."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        17.159,
+        19.874
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ela não tinha entendido a instrução anterior.",
+      "tr": "",
+      "it": "Non aveva capito l'istruzione precedente.",
+      "choices": [
+        "Non capirà l'istruzione successiva.",
+        "Aveva già capito ogni istruzione.",
+        "Non aveva capito l'istruzione precedente."
+      ],
+      "correct": 2,
+      "role": "N",
+      "cue": [
+        20.334,
+        22.693
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Quando começou a chuva, já havíamos voltado.",
+      "tr": "",
+      "it": "Quando è cominciata la pioggia eravamo già tornati.",
+      "choices": [
+        "Non eravamo tornati quando ha cominciato a piovere.",
+        "Quando è cominciata la pioggia eravamo già tornati.",
+        "Siamo tornati perché ha cominciato a piovere."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        23.153,
+        25.781
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "Ele tinha prometido pagar, mas se esqueceu.",
+      "tr": "",
+      "it": "Aveva promesso di pagare, ma se n'è dimenticato.",
+      "choices": [
+        "Aveva promesso di pagare, ma se n'è dimenticato.",
+        "Non aveva promesso di pagare.",
+        "Ha pagato perché se n'è ricordato."
+      ],
+      "correct": 0,
+      "role": "N",
+      "cue": [
+        26.241,
+        29.03
+      ]
+    },
+    {
+      "who": "ORECCHIO",
+      "ru": "As ferramentas tinham chegado antes do evento.",
+      "tr": "",
+      "it": "Gli attrezzi erano arrivati prima dell'evento.",
+      "choices": [
+        "Gli attrezzi non sono ancora arrivati.",
+        "Gli attrezzi erano arrivati prima dell'evento.",
+        "Gli attrezzi sono arrivati dopo l'evento."
+      ],
+      "correct": 1,
+      "role": "N",
+      "cue": [
+        29.49,
+        32.182
+      ]
+    }
+  ],
+  "missione": [
+    {
+      "who": "Lívia",
+      "ru": "Você tinha preparado alguma coisa antes da atividade?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega cosa avevi già pronto.",
+      "answer": "Sim, eu já tinha separado as ferramentas e preparado a lista.",
+      "role": "L",
+      "cue": [
+        0.22,
+        13.585
+      ]
+    },
+    {
+      "who": "Bia",
+      "ru": "O que ainda não tinha chegado?",
+      "tr": "",
+      "it": "",
+      "prompt": "Indica materiale mancante quando siete arrivati.",
+      "answer": "O material maior ainda não tinha chegado quando a gente começou.",
+      "role": "B",
+      "cue": [
+        14.045,
+        25.826
+      ]
+    },
+    {
+      "who": "Caio",
+      "ru": "Quando você percebeu o erro?",
+      "tr": "",
+      "it": "",
+      "prompt": "Racconta il momento e l'evento anteriore.",
+      "answer": "Percebi quando revisei o relatório; alguém já tinha incluído o item duas vezes.",
+      "role": "C",
+      "cue": [
+        26.286,
+        39.159
+      ]
+    },
+    {
+      "who": "Nina",
+      "ru": "Por que você conseguiu trabalhar sem internet?",
+      "tr": "",
+      "it": "",
+      "prompt": "Spiega preparazione anteriore.",
+      "answer": "Porque eu já tinha salvado uma cópia offline.",
+      "role": "I",
+      "cue": [
+        39.619,
+        51.121
+      ]
+    },
+    {
+      "who": "Davi",
+      "ru": "Qual foi sua ideia antes de ouvir os participantes?",
+      "tr": "",
+      "it": "",
+      "prompt": "Confronta aspettativa iniziale e nuova scoperta.",
+      "answer": "Eu tinha imaginado entregar ferramentas, mas depois vi que a formação era mais importante.",
+      "role": "D",
+      "cue": [
+        51.581,
+        65.744
+      ]
+    }
+  ]
+}
