@@ -1,0 +1,27 @@
+{
+  "module": 32,
+  "title": "La ricevuta del pagamento",
+  "titleNative": "الورقة دليل الدفع",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Pagare e ottenere un documento.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "module": 26,
+  "title": "Avevo capito un'altra cosa",
+  "titleNative": "أنا كنت فاهم حاجة تانية",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Chiedere chiarimenti, riportare parole e correggere malintesi.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

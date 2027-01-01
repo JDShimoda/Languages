@@ -1,0 +1,27 @@
+{
+  "module": 19,
+  "title": "Un tempo c'erano pochi libri",
+  "titleNative": "زمان الكتب كانت قليلة",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Parlare di abitudini precedenti, cambiamenti e ricordi.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

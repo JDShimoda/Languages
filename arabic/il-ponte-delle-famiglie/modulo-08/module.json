@@ -1,0 +1,27 @@
+{
+  "module": 8,
+  "title": "Libri al prezzo giusto",
+  "titleNative": "كتب بسعر مناسب",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Comprare e confrontare prezzi, qualità e condizioni.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

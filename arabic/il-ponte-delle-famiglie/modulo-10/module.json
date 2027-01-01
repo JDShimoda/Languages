@@ -1,0 +1,27 @@
+{
+  "module": 10,
+  "title": "Ritorno e un piano chiaro",
+  "titleNative": "رجوع وخطة واضحة",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Sequenziare un evento e riferire ciò che è successo.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

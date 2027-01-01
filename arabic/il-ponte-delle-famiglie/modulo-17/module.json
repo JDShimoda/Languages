@@ -1,0 +1,27 @@
+{
+  "module": 17,
+  "title": "Nader deve riposarsi",
+  "titleNative": "نادر محتاج يرتاح",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Descrivere un malessere e chiedere assistenza senza autodiagnosi.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

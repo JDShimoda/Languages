@@ -1,0 +1,27 @@
+{
+  "module": 25,
+  "title": "Che cosa comprende il prezzo?",
+  "titleNative": "السعر شامل إيه؟",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Chiedere stime, confrontare informazioni e distinguere certezza da ipotesi.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

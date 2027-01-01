@@ -1,0 +1,27 @@
+{
+  "module": 35,
+  "title": "Tè dopo il lavoro",
+  "titleNative": "شاي بعد الشغل",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Invitare, accettare o declinare senza imbarazzo.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

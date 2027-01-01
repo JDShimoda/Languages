@@ -1,0 +1,27 @@
+{
+  "module": 2,
+  "title": "Una vacanza con qualche libro",
+  "titleNative": "إجازة وشوية كتب",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Chiedere disponibilità e prenotare un posto o un servizio.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

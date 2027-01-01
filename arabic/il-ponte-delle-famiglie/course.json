@@ -1,0 +1,41 @@
+{
+  "title": "Il ponte delle famiglie",
+  "titleNative": "كوبري بين العائلات",
+  "language": "arz-EG",
+  "level": "A2",
+  "modules": 50,
+  "modulesPlanned": 50,
+  "description": "Dopo La mappa delle acque perdute, Karim e Nader tornano tra Luxor, Alessandria e Siwa per aiutare Amina a creare una biblioteca di quartiere. Una storia di scelte quotidiane, viaggi, lavoro, amicizia e responsabilità condivise. Arabo egiziano A2, con progressione di autonomia comunicativa.",
+  "layout": "Languages 2.7",
+  "audioTracks": 200,
+  "audioReady": true,
+  "audioRevision": "Supertonic 3 · 1×",
+  "audioMediaRoot": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/",
+  "phases": [
+    {
+      "modules": [
+        1,
+        20
+      ]
+    },
+    {
+      "modules": [
+        21,
+        50
+      ]
+    }
+  ],
+  "finalAssessment": {
+    "path": "verifica-finale/index.html",
+    "type": "A2 orientativo"
+  },
+  "bonus": {
+    "module": 51,
+    "title": "Il romanzo completo",
+    "path": "modulo-51/index.html"
+  },
+  "novel": {
+    "module": 51,
+    "path": "modulo-51/index.html"
+  }
+}

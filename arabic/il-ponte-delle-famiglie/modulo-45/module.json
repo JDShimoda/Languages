@@ -1,0 +1,27 @@
+{
+  "module": 45,
+  "title": "Il merito non è di uno solo",
+  "titleNative": "الفضل مش لواحد",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Ringraziare e riconoscere contributi.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

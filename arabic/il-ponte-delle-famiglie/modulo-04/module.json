@@ -1,0 +1,27 @@
+{
+  "module": 4,
+  "title": "Dov'è il caffè?",
+  "titleNative": "فين القهوة؟",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Capire indicazioni e dare istruzioni stradali.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "module": 50,
+  "title": "Il ponte tra le persone",
+  "titleNative": "الكوبري اللي بين الناس",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Raccontare risultati, futuro e valutazione personale.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

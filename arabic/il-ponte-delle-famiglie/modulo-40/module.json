@@ -1,0 +1,27 @@
+{
+  "module": 40,
+  "title": "Il piccolo problema",
+  "titleNative": "المشكلة الصغيرة",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Individuare un problema e proporre un rimedio.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "module": 27,
+  "title": "Non tutto ciò che costa è migliore",
+  "titleNative": "مش كل الغالي أحسن",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Confrontare preventivi e motivare una scelta.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}

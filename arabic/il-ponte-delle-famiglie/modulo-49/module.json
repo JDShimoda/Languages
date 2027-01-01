@@ -1,0 +1,27 @@
+{
+  "module": 49,
+  "title": "Continuiamo senza pressione",
+  "titleNative": "نكمل من غير ضغط",
+  "language": "arz-EG",
+  "level": "A2",
+  "objective": "Negoziare un accordo sostenibile.",
+  "audioReady": true,
+  "audio": {
+    "storia": {
+      "src": "audio/storia.mp3",
+      "segmented": true
+    },
+    "blocchi": {
+      "src": "audio/blocchi.mp3",
+      "segmented": true
+    },
+    "palestra": {
+      "src": "audio/palestra.mp3",
+      "segmented": true
+    },
+    "missione": {
+      "src": "audio/missione.mp3",
+      "segmented": true
+    }
+  }
+}
