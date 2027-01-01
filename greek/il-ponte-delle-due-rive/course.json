@@ -1,0 +1,40 @@
+{
+  "title": "Il ponte delle due rive",
+  "nativeTitle": "Η γέφυρα των δύο όχθεων",
+  "italianTitle": "Il ponte delle due rive",
+  "version": "1.0",
+  "language": "Greco moderno",
+  "level": "B1+",
+  "modules": 50,
+  "modulesPlanned": 50,
+  "description": "Greco moderno B1+: Amasi e Lico, tra Naucrati, Atene e Paro, trasformano un progetto d'acqua in un ponte e una scuola di mestieri. Una storia originale ambientata nell'antichità, culminante in un incontro immaginario di artigiani di diverse regioni greche. Lingua moderna usata intenzionalmente; eventi e gara sono finzione narrativa.",
+  "layout": "Languages 2.7",
+  "phases": [
+    {
+      "modules": [
+        1,
+        20
+      ]
+    },
+    {
+      "modules": [
+        21,
+        50
+      ]
+    }
+  ],
+  "finalAssessment": {
+    "path": "verifiche/verifica-finale.pdf",
+    "type": "B1+ orientativo"
+  },
+  "bonus": {
+    "module": 51,
+    "title": "Il romanzo completo",
+    "path": "modulo-51/index.html"
+  },
+  "novel": {
+    "module": 51,
+    "title": "Il romanzo completo",
+    "path": "modulo-51/index.html"
+  }
+}
