@@ -1,0 +1,79 @@
+{
+  "completed": [
+    "greek/il-ponte-delle-due-rive",
+    "spanish/la-carta-verde",
+    "russian/la-melodia-del-grande-fiume"
+  ],
+  "female_sids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "greek_cast": {
+    "Amasi": 8,
+    "Callicrate": 9,
+    "Damo": 3,
+    "Ione": 1,
+    "Lico": 6,
+    "Madre": 4,
+    "Menone": 7,
+    "Mirto": 2,
+    "Nefeli": 0,
+    "Socrate": 5
+  },
+  "male_sids": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "model": "Supertonic 3 official int8",
+  "model_sha256": "82fa96f91c4ef8abaae3a14a3f4153facf88bed821d1f7331cec2700f432c427",
+  "russian_corrected_cast": {
+    "ВЛАДИМИР": 7,
+    "ИРИНА": 1,
+    "ЛИДИЯ": 0,
+    "НИКОЛАЙ": 8,
+    "ПАВЕЛ": 6,
+    "СЛУЖАЩИЙ ГОСТИНИЦЫ": 9,
+    "СЛУЖАЩИЙ ПРИСТАНИ": 5
+  },
+  "russian_retained": {
+    "АЛЕКСЕЙ": "piper:ruslan",
+    "АЛЕКСЕЙ · повествование": "piper:ruslan",
+    "АННА": "piper:irina"
+  },
+  "scope": "story tracks only; exercise voices remain unchanged",
+  "spanish_cast": {
+    "AGENTE": 8,
+    "BEATRIZ": 3,
+    "CLARA": 2,
+    "DANIEL": 6,
+    "ELENA": 4,
+    "EMPLEADA": 3,
+    "INTERLOCUTORE": 7,
+    "INÉS": 3,
+    "LUIS": 7,
+    "MARTA": 4,
+    "MATEO": 5,
+    "NARRATRICE": 0,
+    "PABLO": 6,
+    "ROSA": 2,
+    "SARA": 1,
+    "VECINO": 5,
+    "VENDEDORA": 1,
+    "VIAJERA": 0
+  },
+  "spanish_pitch": {
+    "BEATRIZ": 1.08,
+    "EMPLEADA": 0.92,
+    "ROSA": 1.07,
+    "VECINO": 0.92,
+    "VENDEDORA": 1.1,
+    "VIAJERA": 0.91
+  },
+  "speed": 1.0
+}

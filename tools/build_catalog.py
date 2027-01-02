@@ -4,7 +4,7 @@ from pathlib import Path
 from html import escape, unescape
 from html.parser import HTMLParser
 from urllib.parse import quote, unquote, urlsplit
-import argparse, json, re, shutil, tarfile, os, hashlib
+import argparse, json, re, shutil, tarfile, os, hashlib, subprocess, sys
 import media_mapping as media
 from repair_editorial import repair
 VERSION='2.7'
@@ -12,7 +12,7 @@ LANGS={
  'russian':('Russo','RU','Русский','Pietroburgo','#314d58','#9e5d47','#e5b975'),
  'greek':('Greco','EL','Ελληνικά','Atene','#1d4b68','#4391a3','#e5c78b'),
  'arabic':('Arabo','AR','العربية','Il Cairo','#52322d','#a05a36','#f1c276'),
- 'portuguese':('Portoghese','PT','Português','Lisbona','#28534d','#b75d47','#f1c785'),
+ 'portuguese':('Portoghese','BR','Português do Brasil','São Paulo','#28534d','#b75d47','#f1c785'),
  'spanish':('Spagnolo','ES','Español','Granada','#663b37','#c06e42','#f2bf75'),
  'german':('Tedesco','DE','Deutsch','Berlino','#34464e','#76734a','#eed49c'),
  'french':('Francese','FR','Français','Parigi','#3c4259','#a76b75','#f1cfa0'),
@@ -324,6 +324,7 @@ def build(root,out):
  global ROOT;ROOT=root
  if out.resolve()==root.resolve() or out.resolve() in root.resolve().parents:raise ValueError('Output must not overwrite repository')
  if out.exists():raise ValueError('Output already exists; choose an empty new output path')
+ if (root/'tools/voice-policy-2027-01-02.json').is_file():subprocess.run([sys.executable,str(root/'tools/check_voice_cast.py'),str(root)],check=True)
  media.load(root,out);groups=discover(root);out.mkdir(parents=True)
  install_assets(out);media.write_inventory(out)
  covers={k:save_cover(out,k) for k in groups}

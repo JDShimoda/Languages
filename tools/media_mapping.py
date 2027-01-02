@@ -38,7 +38,13 @@ def expected_url(path):
 
 def validate_row(path,v):
  expected,course,p=expected_url(path)
- require(isinstance(v,dict) and set(v)=={'url','sha256','bytes'} and v['url']==expected and isinstance(v['sha256'],str) and re.fullmatch(r'[0-9a-f]{64}',v['sha256']) and type(v['bytes'])==int and 0<v['bytes']<MAX_BYTES,('invalid manifest row',path))
+ # Voice R2 is immutable and restricted to canonical story MP3 paths; all other
+ # asset types retain the original one-to-one repository mapping.
+ allowed={expected}
+ if p.name=='storia.mp3' and p.parent.name=='audio' and re.fullmatch(r'modulo-[0-9]{2}',p.parent.parent.name):
+  prefix,tail=expected.split('/v1/',1);slug,asset=tail.split('/',1)
+  allowed.add(prefix+'/v1/'+slug+'/voice-r2/'+asset)
+ require(isinstance(v,dict) and set(v)=={'url','sha256','bytes'} and v['url'] in allowed and isinstance(v['sha256'],str) and re.fullmatch(r'[0-9a-f]{64}',v['sha256']) and type(v['bytes'])==int and 0<v['bytes']<MAX_BYTES,('invalid manifest row',path))
  return course,p
 
 def json_unique(pairs):
