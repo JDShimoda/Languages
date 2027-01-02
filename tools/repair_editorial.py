@@ -55,3 +55,31 @@ def repair(root, dest, kind):
  js="""<script>(()=>{let done=0;for(let i=1;i<=50;i++){const n=String(i).padStart(2,'0'),e=document.getElementById('s'+n);try{const r=JSON.parse(localStorage.getItem('PREFIX'+n+'_v1')||'{}');if(r.completed){done++;e.dataset.completed='true';e.textContent='Completato'}else if(r.textCompleted||Object.keys(r.answers||{}).length){e.textContent='In corso'}}catch(_){}}const p=document.getElementById('repair-progress');if(p)p.textContent=done+' / 50 moduli completati';})();</script>""".replace('PREFIX',key)
  s=s.replace('</body>',js+'</body>')
  page.write_text(s)
+
+# Complete the shared index pattern, including the legacy Spanish A1 display.
+_repair_migrated = repair
+def repair(root, dest, kind):
+ _repair_migrated(root, dest, kind)
+ rel=dest.parent.name+'/'+dest.name
+ page=dest/'index.html'
+ if rel=='spanish/el-bosque-que-escucha':
+  s=page.read_text()
+  css=re.search(r'<style[^>]*>(.*?)</style>',(root/'russian/la-partitura-dell-inverno/index.html').read_text(),re.S)[1]
+  css=css.replace('#88444e','#527a56').replace('#d6979c','#a9ce9d')
+  s=re.sub(r'<style[^>]*>.*?</style>',lambda _: '<style>'+css+'</style>',s,count=1,flags=re.S)
+  def status(m):
+   card=m.group(0); n=re.search(r'modulo-(\d+)/',card)[1]
+   if n=='51':return card
+   return card.replace('<small>MODULO','<small class="num">MODULO',1).replace('<b>','<b lang="es" class="lh-native-title">',1).replace('</span></a>','<span class="status" id="s'+n+'">Da iniziare</span></span></a>')
+  s,count=re.subn(r'<a class="unit"[^>]*>.*?</a>',status,s,flags=re.S);assert count==51
+  s=s.replace('</body>',"""<script>(()=>{for(let i=1;i<=50;i++){let n=String(i).padStart(2,'0'),e=document.getElementById('s'+n);try{const r=JSON.parse(localStorage.getItem('esBosque_M'+n+'_potenziato_v1')||'{}');if(r.completed){e.dataset.completed='true';e.textContent='Completato'}else if(r.textCompleted||Object.keys(r.answers||{}).length)e.textContent='In corso'}catch(_){}}})();</script></body>""")
+  page.write_text(s)
+ elif rel in KEYS:
+  s=page.read_text()
+  cover=re.search(r'<img\b[^>]*src="([^"]+)"',s)[1]
+  card='<div class="grid"><a class="unit" href="modulo-51/index.html"><img loading="lazy" src="'+cover+'" alt=""><span><small class="num">MODULO 51 · ROMANZO</small><b>Il romanzo completo</b><small>Leggi e ascolta la storia integrale</small></span></a></div>'
+  if rel.startswith('portuguese/'):
+   s=s.replace('<h3>51 · Il romanzo completo</h3><a href="modulo-51/index.html">Leggi e ascolta il romanzo integrale</a>','<h2>51 · Il romanzo completo</h2>'+card,1)
+  else:
+   s=s.replace('</main>','<h2>51 · Il romanzo completo</h2>'+card+'</main>',1)
+  page.write_text(s)
