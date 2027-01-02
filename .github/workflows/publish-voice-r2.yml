@@ -1,0 +1,61 @@
+name: Publish verified Voice R2
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: languages-pages
+  cancel-in-progress: false
+jobs:
+  repair:
+    if: github.repository == 'JDShimoda/Languages' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+      - name: Verify release, live audio, course pages and cast
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = 14c8be9e784f2a1661e62ede95fe2b244bb92072
+          curl -fL --retry 3 'https://github.com/JDShimoda/Languages/releases/download/voice-r2-20270102/Languages_central_Voices_R2.zip' -o /tmp/central.zip
+          echo '1784ecb4e144751e73e779ea5ec23b1984c38c1f909231902155aee52f09cba7  /tmp/central.zip' | sha256sum -c -
+          python3 - <<'PY'
+          import zipfile,re
+          from pathlib import Path
+          allowed={'tools/REGISTRO_VOCI_2027-01-02.md','tools/build_catalog.py','tools/check_remote_media.py','tools/check_voice_cast.py','tools/media_mapping.py','tools/voice-policy-2027-01-02.json','tools/media-maps/greek-il-ponte-delle-due-rive-v1.json','tools/media-maps/russian-la-melodia-del-grande-fiume-v1.json','tools/media-maps/spanish-la-carta-verde-v1.json'}
+          course=r'(greek/il-ponte-delle-due-rive|spanish/la-carta-verde|russian/la-melodia-del-grande-fiume|portuguese/o-brasil-de-bicicleta)/modulo-([0-9]{2})/index.html'
+          with zipfile.ZipFile('/tmp/central.zip') as z:
+              assert z.testzip() is None
+              for name in z.namelist():
+                  p=Path(name); assert not p.is_absolute() and '..' not in p.parts
+                  if name=='tools/__pycache__/media_mapping.cpython-312.pyc': continue
+                  assert name in allowed or re.fullmatch(course,name),name
+                  p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(z.read(name))
+          PY
+          python3 tools/check_remote_media.py . 14c8be9e784f2a1661e62ede95fe2b244bb92072
+          command -v pdfunite >/dev/null || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+          python3 tools/build_catalog.py --source . --output _site
+          python3 tools/check_catalog_links.py _site
+          test "$(find _site -name course.json | wc -l)" = 11
+          git add -- greek/il-ponte-delle-due-rive spanish/la-carta-verde russian/la-melodia-del-grande-fiume portuguese/o-brasil-de-bicicleta tools/build_catalog.py tools/media_mapping.py tools/check_remote_media.py tools/check_voice_cast.py tools/voice-policy-2027-01-02.json tools/REGISTRO_VOCI_2027-01-02.md tools/media-maps
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Correct narrator voices and precise Portuguese listening cues'
+          git push origin HEAD:main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: repair
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish corrected catalog
+        id: deployment
+        uses: actions/deploy-pages@v4
