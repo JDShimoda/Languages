@@ -1,0 +1,67 @@
+name: Ripristino catalogo Languages 2027-01-02
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: languages-pages
+  cancel-in-progress: false
+jobs:
+  repair:
+    if: github.repository == 'JDShimoda/Languages' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+      - name: Restore checked catalog, verify A2 live, build and test
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = eb53a0cbf14273c615f88bae8b166333d8b98a50
+          curl -fL --retry 3 'https://github.com/JDShimoda/Languages-Media-Russian/releases/download/concerto-a2-v1/Languages_Ripristino_Centrale_2027-01-02.zip' -o /tmp/central.zip
+          echo '8cd410620ca16d4dabb059dbd279bf36a0346cab09bdb06cbbf9d739692eec2f  /tmp/central.zip' | sha256sum -c -
+          python3 - <<'PY'
+          import json, zipfile, hashlib, urllib.request, concurrent.futures
+          from pathlib import Path
+          with zipfile.ZipFile('/tmp/central.zip') as z:
+              assert z.testzip() is None
+              mapping=json.loads(z.read('tools/media-maps/russian-concerto-v1.json'))
+              assert len(mapping)==317
+              def check(row):
+                  url=row['url']; assert url.startswith('/Languages-Media-Russian/v1/il-concerto-proibito/')
+                  with urllib.request.urlopen('https://jdshimoda.github.io'+url, timeout=60) as f: data=f.read()
+                  assert len(data)==row['bytes'] and hashlib.sha256(data).hexdigest()==row['sha256'], url
+              with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex: list(ex.map(check,mapping.values()))
+              print('317 Russian A2 live assets verified')
+              for name in z.namelist():
+                  p=Path(name); assert not p.is_absolute() and '..' not in p.parts
+                  if name=='.github/workflows/languages.yml': continue
+                  assert name.startswith(('russian/il-concerto-proibito/','tools/media-maps/')) or name in ('tools/build_catalog.py','tools/check_catalog_links.py','tools/repair_editorial.py','tools/REGISTRO_2027-01-02.md')
+                  if name!='tools/build_catalog.py': assert not p.exists(), name
+                  p.parent.mkdir(parents=True,exist_ok=True); p.write_bytes(z.read(name))
+          PY
+          command -v pdfunite >/dev/null || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+          python3 tools/build_catalog.py --source . --output _site
+          python3 tools/check_catalog_links.py _site
+          test "$(find _site -name course.json | wc -l)" = 11
+          git add -- russian/il-concerto-proibito tools/build_catalog.py tools/check_catalog_links.py tools/repair_editorial.py tools/REGISTRO_2027-01-02.md tools/media-maps
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Restore five course imports and harmonize migrated indexes'
+          git push origin HEAD:main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: repair
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish repaired catalog
+        id: deployment
+        uses: actions/deploy-pages@v4
