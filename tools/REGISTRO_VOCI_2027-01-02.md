@@ -7,3 +7,9 @@
 - Blocco automatico della build se il cast corretto viene alterato; controllo di byte e digest dei nuovi media online necessario prima dell'attivazione.
 - Da completare: arabo A1 voce unica; greco A2/B1 voce unica da M21 e Lico precedente; differenziazione voci individuali in altri vecchi corsi. Nessuna certificazione madrelingua né Safari fisico. Controllo ASR del testo campionario è diagnostico, non certificazione linguistica.
 - Sorgenti e test archiviati; attivazione live da verificare.
+
+## Esito pubblicazione R2 — 12:18 CET
+- GitHub Actions 53289549191: repair e deploy completati con successo. Commit contenuti e44ce7926c1d2a2e8e750b755baeb56cc324b856.
+- Verifica indipendente live: tutti i 150 MP3 nuovi corrispondono per SHA-256 e dimensione ai manifest; 202/202 pagine HTML pubbliche identiche byte per byte alla build collaudata.
+- Browser cloud: avvio dei player dei quattro corsi modificati, avanzamento verificato per greco e portoghese. Test locale Chromium a 4 larghezze per ciascuno dei quattro corsi superato. Nessuna prova fisica Safari/iPad.
+- Sorgenti e test: release https://github.com/JDShimoda/Languages/releases/tag/voice-r2-20270102 e archivio completo Languages_Voci_R2_Consegna.zip in Libreria. Seguito: cast greco/Arabo A1 e identità individuale dei corsi precedenti ancora da completare.
