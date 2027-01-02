@@ -1,0 +1,12 @@
+{
+  "title_native": "У вокзала",
+  "title_it": "Alla Stazione",
+  "level": "A2",
+  "module": 12,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "Не тот лист",
+  "title_it": "Il Foglio Sbagliato",
+  "level": "A2",
+  "module": 7,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

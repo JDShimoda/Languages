@@ -1,0 +1,12 @@
+{
+  "title_native": "Старый расчёт",
+  "title_it": "Il Vecchio Conto",
+  "level": "A2",
+  "module": 9,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

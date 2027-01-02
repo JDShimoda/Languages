@@ -1,0 +1,12 @@
+{
+  "title_native": "Почему он молчал",
+  "title_it": "Perché È Rimasto In Silenzio",
+  "level": "A2",
+  "module": 45,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

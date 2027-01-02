@@ -1,0 +1,12 @@
+{
+  "title_native": "Следующая нота",
+  "title_it": "La Nota Successiva",
+  "level": "A2",
+  "module": 50,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "Утром или вечером",
+  "title_it": "Di Mattina O Di Sera",
+  "level": "A2",
+  "module": 29,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

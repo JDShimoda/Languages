@@ -1,0 +1,12 @@
+{
+  "title_native": "Вечер, которого ждали",
+  "title_it": "La Serata Che Aspettavamo",
+  "level": "A2",
+  "module": 48,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

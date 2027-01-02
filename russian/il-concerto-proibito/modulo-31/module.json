@@ -1,0 +1,12 @@
+{
+  "title_native": "Записная книжка",
+  "title_it": "Il Taccuino",
+  "level": "A2",
+  "module": 31,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

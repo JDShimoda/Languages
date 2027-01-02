@@ -1,0 +1,12 @@
+{
+  "title_native": "Перед открытием",
+  "title_it": "Prima Dell'Apertura",
+  "level": "A2",
+  "module": 39,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

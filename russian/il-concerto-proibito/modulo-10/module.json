@@ -1,0 +1,12 @@
+{
+  "title_native": "Разговор без обвинений",
+  "title_it": "Parlare Senza Accusare",
+  "level": "A2",
+  "module": 10,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

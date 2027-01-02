@@ -1,0 +1,12 @@
+{
+  "title_native": "Чем мы пользуемся?",
+  "title_it": "Che Cosa Usiamo?",
+  "level": "A2",
+  "module": 37,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

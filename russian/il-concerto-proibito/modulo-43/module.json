@@ -1,0 +1,12 @@
+{
+  "title_native": "О человеке, который помог",
+  "title_it": "La Persona Che Ha Aiutato",
+  "level": "A2",
+  "module": 43,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

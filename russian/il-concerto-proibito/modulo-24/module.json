@@ -1,0 +1,12 @@
+{
+  "title_native": "За углом",
+  "title_it": "Dietro L'Angolo",
+  "level": "A2",
+  "module": 24,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

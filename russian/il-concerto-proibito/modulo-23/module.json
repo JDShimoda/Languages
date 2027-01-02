@@ -1,0 +1,12 @@
+{
+  "title_native": "Через площадь",
+  "title_it": "Attraverso La Piazza",
+  "level": "A2",
+  "module": 23,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

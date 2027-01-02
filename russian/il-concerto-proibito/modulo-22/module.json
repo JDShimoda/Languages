@@ -1,0 +1,12 @@
+{
+  "title_native": "Войдите в дом",
+  "title_it": "Entrate In Casa",
+  "level": "A2",
+  "module": 22,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

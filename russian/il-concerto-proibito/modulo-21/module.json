@@ -1,0 +1,12 @@
+{
+  "title_native": "Выезд из Москвы",
+  "title_it": "La Partenza Da Mosca",
+  "level": "A2",
+  "module": 21,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

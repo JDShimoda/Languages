@@ -1,0 +1,12 @@
+{
+  "title_native": "Письмо с адресом",
+  "title_it": "La Lettera Con L'Indirizzo",
+  "level": "A2",
+  "module": 19,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

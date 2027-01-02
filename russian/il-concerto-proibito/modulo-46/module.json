@@ -1,0 +1,12 @@
+{
+  "title_native": "Честный счёт",
+  "title_it": "Un Conto Trasparente",
+  "level": "A2",
+  "module": 46,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

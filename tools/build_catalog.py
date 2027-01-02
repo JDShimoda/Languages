@@ -6,6 +6,7 @@ from html.parser import HTMLParser
 from urllib.parse import quote, unquote, urlsplit
 import argparse, json, re, shutil, tarfile, os, hashlib
 import media_mapping as media
+from repair_editorial import repair
 VERSION='2.7'
 LANGS={
  'russian':('Russo','RU','Русский','Pietroburgo','#314d58','#9e5d47','#e5b975'),
@@ -328,7 +329,7 @@ def build(root,out):
  covers={k:save_cover(out,k) for k in groups}
  for k,cs in groups.items():
   for c in cs:
-   dest=out/c['path'].relative_to(root);copy_course(c['path'],dest);ensure_modules(out,dest,c);add_navigation(out,dest,k)
+   dest=out/c['path'].relative_to(root);copy_course(c['path'],dest);ensure_modules(out,dest,c);repair(root,dest,k);add_navigation(out,dest,k)
   d=out/k;d.mkdir(exist_ok=True);(d/'index.html').write_text(render_language(out,k,cs,covers[k]),encoding='utf-8')
  (out/'index.html').write_text(render_home(out,groups,covers),encoding='utf-8')
  print(f'Languages {VERSION}: {len(groups)} lingue, {sum(map(len,groups.values()))} corsi')

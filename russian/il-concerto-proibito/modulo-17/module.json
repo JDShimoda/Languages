@@ -1,0 +1,12 @@
+{
+  "title_native": "Время для урока",
+  "title_it": "Il Tempo Per La Lezione",
+  "level": "A2",
+  "module": 17,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

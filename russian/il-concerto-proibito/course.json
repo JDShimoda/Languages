@@ -1,0 +1,37 @@
+{
+  "title": "Il Concerto Proibito",
+  "language": "Russo",
+  "level": "A2",
+  "modules": 50,
+  "modulesPlanned": 50,
+  "description": "Russo in un giallo a puntate: PDF di studio, ascolto, palestra, missioni orali e ripasso dilazionato.",
+  "layout": "Languages 2.7",
+  "phases": [
+    {
+      "modules": [
+        1,
+        20
+      ]
+    },
+    {
+      "modules": [
+        21,
+        50
+      ]
+    }
+  ],
+  "finalAssessment": {
+    "path": "verifica-finale/index.html",
+    "type": "A2 orientativo"
+  },
+  "bonus": {
+    "module": 51,
+    "title": "Il romanzo completo",
+    "path": "modulo-51/index.html"
+  },
+  "novel": {
+    "module": 51,
+    "title": "Il romanzo completo",
+    "path": "modulo-51/index.html"
+  }
+}

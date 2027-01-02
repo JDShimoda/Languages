@@ -1,0 +1,12 @@
+{
+  "title_native": "Как вы себя чувствуете?",
+  "title_it": "Come Si Sente?",
+  "level": "A2",
+  "module": 32,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

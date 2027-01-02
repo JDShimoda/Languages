@@ -1,0 +1,12 @@
+{
+  "title_native": "На рынке",
+  "title_it": "Al Mercato",
+  "level": "A2",
+  "module": 27,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

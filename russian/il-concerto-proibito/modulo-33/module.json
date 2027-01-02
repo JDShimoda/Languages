@@ -1,0 +1,12 @@
+{
+  "title_native": "Кому предназначены деньги?",
+  "title_it": "A Chi Sono Destinati I Soldi?",
+  "level": "A2",
+  "module": 33,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

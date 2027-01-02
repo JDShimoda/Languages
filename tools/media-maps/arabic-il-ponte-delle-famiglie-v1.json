@@ -1,0 +1,1602 @@
+{
+  "/Languages/arabic/il-ponte-delle-famiglie/cover.png": {
+    "bytes": 7685,
+    "sha256": "d885e4c86b42f1face5a432a16152c1ad774f137dd77941b03d32cb6a0a45a6e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-01/audio/blocchi.mp3": {
+    "bytes": 655456,
+    "sha256": "265e2d2912596015a7eeb028c1f4e2002a39cb6af47776ec48d5d31f1302f2a6",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-01/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-01/audio/missione.mp3": {
+    "bytes": 190477,
+    "sha256": "4e942557a2f5b559590c5922b2bc47e5747b186bdaa8a2114560ec61943de8cc",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-01/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-01/audio/palestra.mp3": {
+    "bytes": 291832,
+    "sha256": "f84195561155f1d561a81b4e62cf32868c46a9be716c68cb68fb178af5f093b8",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-01/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-01/audio/storia.mp3": {
+    "bytes": 1473350,
+    "sha256": "21598e6df268a91eb750869b5a1d1120d8dcd6c4202f157e38e9ad589166e25b",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-01/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-01/cover.png": {
+    "bytes": 7685,
+    "sha256": "d885e4c86b42f1face5a432a16152c1ad774f137dd77941b03d32cb6a0a45a6e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-01/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-01/modulo-01.pdf": {
+    "bytes": 206216,
+    "sha256": "33fe75ea13c7d46b9e273f531c8018dd64dfe2b3eb1af3497619acbf430309a7",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-01/modulo-01.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-02/audio/blocchi.mp3": {
+    "bytes": 610787,
+    "sha256": "ccfdf4d3b49e8de07c486937eadafcad01899676984959d9d785ba2565f625d1",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-02/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-02/audio/missione.mp3": {
+    "bytes": 237236,
+    "sha256": "bbf8320f45a764e825c5577de69a0163a196a6abe66f05bbe28cf6ae86d8a0f1",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-02/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-02/audio/palestra.mp3": {
+    "bytes": 275113,
+    "sha256": "d6723d1fa46eb5c0bb54f886a53c83301c66b18ccc2bfedb1fe455743171c30f",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-02/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-02/audio/storia.mp3": {
+    "bytes": 1463946,
+    "sha256": "d2c36262978b0ea4b841af46fb9c09005b6fc75c8419fc9314460aeba5166318",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-02/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-02/cover.png": {
+    "bytes": 7898,
+    "sha256": "663a1b8683f84537e716b1492ce99caaf1d84292f10c84a3373d3714bb5f26a0",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-02/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-02/modulo-02.pdf": {
+    "bytes": 206453,
+    "sha256": "83a23d6f7a7bb58c7c3c9b87e4e62fbbf063a90038befea172bd4015f1c8ab49",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-02/modulo-02.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-03/audio/blocchi.mp3": {
+    "bytes": 547048,
+    "sha256": "5b74e5eb931b48be50cdb5b2bab4d2888943f455c93811bd4d2d9d79f195d5dc",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-03/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-03/audio/missione.mp3": {
+    "bytes": 214248,
+    "sha256": "23e648bac1ee2082c83e761e08c9451283266c63629e2a23e89d4cdd6be4da47",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-03/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-03/audio/palestra.mp3": {
+    "bytes": 284518,
+    "sha256": "a3bc4a67c244c711203a5288dee659abc89fb16694d1a9eae38b91d182ea8398",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-03/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-03/audio/storia.mp3": {
+    "bytes": 1303293,
+    "sha256": "83abd17e5daceeb95f32595d426db6cd6805c4ba7279761bbe0fe0fa0c4547de",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-03/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-03/cover.png": {
+    "bytes": 8481,
+    "sha256": "d7346f1876f0004b998496f21584c6c8a2c11422518baeee07b024d6a2ab1fec",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-03/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-03/modulo-03.pdf": {
+    "bytes": 201208,
+    "sha256": "1042c14a20c2d7400c2dc292e3c56e03efe1cf7710e451949e573a89e67d15a5",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-03/modulo-03.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-04/audio/blocchi.mp3": {
+    "bytes": 490362,
+    "sha256": "48758815cc85160f3c07a822d687d20f5f38d5554cc8fa15bdcc515fb48e2944",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-04/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-04/audio/missione.mp3": {
+    "bytes": 197791,
+    "sha256": "5df4b8bd2627c64d498aa409bcacddb951467767f59e325b62ef3c3631ebb9ec",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-04/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-04/audio/palestra.mp3": {
+    "bytes": 282689,
+    "sha256": "b2c16e5d28f57d00deba3c74348961902b2df0aa4134052908e1b9d46fec8665",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-04/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-04/audio/storia.mp3": {
+    "bytes": 1421366,
+    "sha256": "555db5d136ce575506cb12f8c65de9e8ca25320a58df488958c97a125d746843",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-04/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-04/cover.png": {
+    "bytes": 8244,
+    "sha256": "eeeb288b775646a6552961d5cede9e08a8d2b758c27f163c4814f10cb6cedd0f",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-04/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-04/modulo-04.pdf": {
+    "bytes": 205535,
+    "sha256": "32f2f4a535a1ecb9c43a0fb1476803f4d3e72a013bf708e81508f6b9c6687809",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-04/modulo-04.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-05/audio/blocchi.mp3": {
+    "bytes": 523799,
+    "sha256": "4dfb12d77ead432d7a45604cb1b74919c873bad9dd69f8ef8940529d30c77af2",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-05/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-05/audio/missione.mp3": {
+    "bytes": 219211,
+    "sha256": "97170c8235f5157ea2dee2c5333f64fbbaa3fcfe50462275102b51a340923d5b",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-05/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-05/audio/palestra.mp3": {
+    "bytes": 293138,
+    "sha256": "c395ecb165e206f7d7c7a6abc557a0fbe55925532a4486824049d1efb7deb110",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-05/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-05/audio/storia.mp3": {
+    "bytes": 1458983,
+    "sha256": "aa94188c3deecf04c2d65ff92e86708dadccbc3eec4944ed12236af5dfe36543",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-05/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-05/cover.png": {
+    "bytes": 7864,
+    "sha256": "c29401f781c6bf8c037e90c67ecb505d6e3b1a260478f413011c29400508100b",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-05/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-05/modulo-05.pdf": {
+    "bytes": 206716,
+    "sha256": "e3da220a03312779293162dbe363252c2bee636d143f2aee008cc0eb81cdeebc",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-05/modulo-05.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-06/audio/blocchi.mp3": {
+    "bytes": 583097,
+    "sha256": "bc3d04ddca9f8b725b029e845ec4a5731ba792cb0a4ed475ef8a789f6d7babf0",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-06/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-06/audio/missione.mp3": {
+    "bytes": 232534,
+    "sha256": "02e9b36333829b96dd96647bffde1b7ff6445063d18ab379c72525c6924bd532",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-06/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-06/audio/palestra.mp3": {
+    "bytes": 262836,
+    "sha256": "336e637a014604a933058621205aa6f9a46c79ab0d1872705332824c29c433b5",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-06/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-06/audio/storia.mp3": {
+    "bytes": 1420844,
+    "sha256": "c2baea814a9841635c5c33fcb879c2b9ad3d6b3426d3169324a29339857fd445",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-06/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-06/cover.png": {
+    "bytes": 6598,
+    "sha256": "c8f643a7ad76f9ee2686c9a04512053e101dc7ff9337fa1c05ebc9ead83cdf87",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-06/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-06/modulo-06.pdf": {
+    "bytes": 205650,
+    "sha256": "7de1fb9cc687255599079e27ea24265a45553e6d655a5724bc8d861047af2bd1",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-06/modulo-06.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-07/audio/blocchi.mp3": {
+    "bytes": 576566,
+    "sha256": "42b6f9ae60eb09cfc2c164ce0e8bfc81987e209f0d3f11084a3d7ec8ce3c7a19",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-07/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-07/audio/missione.mp3": {
+    "bytes": 230966,
+    "sha256": "802f3e402b5e571febb827fe76ee2b5c3467e86a0545e5d2282b6cbd1d7d7a86",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-07/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-07/audio/palestra.mp3": {
+    "bytes": 283995,
+    "sha256": "1fb528d9c331631b5bb628d3381d064d726462370d2444217a875f03c30c9dbc",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-07/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-07/audio/storia.mp3": {
+    "bytes": 1432860,
+    "sha256": "a05c5415cac359c81d8886c928e43dc6e439f0c9c4e67e28823670b4c1c2df41",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-07/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-07/cover.png": {
+    "bytes": 10036,
+    "sha256": "9876b1ed18761ab0808164e7f3b688a738b26db1f586a2f9064c1051fa306198",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-07/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-07/modulo-07.pdf": {
+    "bytes": 205865,
+    "sha256": "a7426d52c57cfe727bc2db5925304abd264d1ff722e57414058aca768c53add8",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-07/modulo-07.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-08/audio/blocchi.mp3": {
+    "bytes": 501856,
+    "sha256": "111c17ee640985819c2b3d84de9a78863239dc62b1c249dfc44c0d4a92d171ea",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-08/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-08/audio/missione.mp3": {
+    "bytes": 221824,
+    "sha256": "c7f781bb7404adb022bc6dc12f05717a196755fbe7459f692939caa9715ada0e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-08/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-08/audio/palestra.mp3": {
+    "bytes": 291571,
+    "sha256": "30041086f7f77d9b10674d723ae4faa91bf51457204d892d57df14ba60407d5f",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-08/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-08/audio/storia.mp3": {
+    "bytes": 1428158,
+    "sha256": "3339ad9b8ee71fd3e48623766d5696f3d487c1569711c43ca07a0947f3c03788",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-08/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-08/cover.png": {
+    "bytes": 8358,
+    "sha256": "3a3a4262242aeaee622e72744521fc5cb4156f965164e76d1b84f9f7d5e04392",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-08/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-08/modulo-08.pdf": {
+    "bytes": 211924,
+    "sha256": "8134b75c494528a88761c6c558cca3795a8afc52a654c685b43a362338e03842",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-08/modulo-08.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-09/audio/blocchi.mp3": {
+    "bytes": 482003,
+    "sha256": "0989c7789caa52b33c9962576a14238d73d98ba1ef8835f3cedb356d4f8aec07",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-09/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-09/audio/missione.mp3": {
+    "bytes": 217122,
+    "sha256": "033446ad352be46a8163c346cf435d987263d864cd44cc70cda0383f9dbc4588",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-09/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-09/audio/palestra.mp3": {
+    "bytes": 287130,
+    "sha256": "5281c823c80c35e3a3d9d0e42884e433a6a0dc66380ddbb3cb0efa87b43f7e12",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-09/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-09/audio/storia.mp3": {
+    "bytes": 1487718,
+    "sha256": "00ba55038e9a1c4368239d9adbff2e163272cc0359335a443e4be0159aba46a4",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-09/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-09/cover.png": {
+    "bytes": 7878,
+    "sha256": "974456eca0216951ec6bc45dba22d428fa555f568eddb14440834ec666453257",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-09/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-09/modulo-09.pdf": {
+    "bytes": 211774,
+    "sha256": "0ff50062a4a2e8b88997f51872a701d4416d22284c2e275c5eb44bc23bda67c9",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-09/modulo-09.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-10/audio/blocchi.mp3": {
+    "bytes": 552534,
+    "sha256": "a17305a17885c8478791376e1d54152debcf4c343a653a982e6668b5d9ee7646",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-10/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-10/audio/missione.mp3": {
+    "bytes": 218166,
+    "sha256": "018ce6fabc1100e64123eaa30fc1a96524680ef7ec2eea422d6ff6c4fc0b3053",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-10/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-10/audio/palestra.mp3": {
+    "bytes": 300452,
+    "sha256": "19bc22c9a6e6d6acb2123bbe512ded73b84a6537f8342997543e3d8dbc8b2e95",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-10/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-10/audio/storia.mp3": {
+    "bytes": 1608926,
+    "sha256": "00f3f05b72698e76c53a1fc1d76ce3cbb3999812d9ec87a35f819d1d16d99d06",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-10/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-10/cover.png": {
+    "bytes": 7498,
+    "sha256": "a216adf6bab5f3ccbde233145702a300fb698fc272471e8b9bc467ff3e0c84e0",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-10/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-10/modulo-10.pdf": {
+    "bytes": 213248,
+    "sha256": "8af376a72ac38ed58da99d8294b3cae87c345978508dac0044cf3e7b78db09d0",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-10/modulo-10.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-11/audio/blocchi.mp3": {
+    "bytes": 445432,
+    "sha256": "760db60ae6f50bdbfe10795a0d99039d903a6b0ef2e7f0ed8a76abb105a14e8c",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-11/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-11/audio/missione.mp3": {
+    "bytes": 212942,
+    "sha256": "148fdbd3c08d53728b24958f5e976782247a585af745857e3998b3ca2e6c33eb",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-11/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-11/audio/palestra.mp3": {
+    "bytes": 271979,
+    "sha256": "0766314bd6633a0d435828465ee7bdf5789304bb906c444cfef6d40973eb30a2",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-11/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-11/audio/storia.mp3": {
+    "bytes": 1557203,
+    "sha256": "3bafc23d5534561f9be705de4c71010cb8662a04edbe620e8e3750f7bb00dcd9",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-11/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-11/cover.png": {
+    "bytes": 7163,
+    "sha256": "ba5230a057c602724b48fd190961aee8bbb7b2a65d7fa7fdef24509781be93ea",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-11/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-11/modulo-11.pdf": {
+    "bytes": 207899,
+    "sha256": "29fe5589aba5e0df209d80bf34e83e23ba16a51b209e0ffb7e582d4934b2464d",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-11/modulo-11.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-12/audio/blocchi.mp3": {
+    "bytes": 438118,
+    "sha256": "6985edda9de7e10f3ecbd28e96384b23d65b8cf957486ac3109f095ab7752ab6",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-12/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-12/audio/missione.mp3": {
+    "bytes": 205105,
+    "sha256": "0809f2df1b30701abcecadf0c4ebc4b87e6163f3c4e41dc7a66284a5a24c7ce4",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-12/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-12/audio/palestra.mp3": {
+    "bytes": 270934,
+    "sha256": "0ee800bffc4dd345a47e90c95743ecb5af83232e47751541952624d400eabe9a",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-12/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-12/audio/storia.mp3": {
+    "bytes": 1446183,
+    "sha256": "8078256a3ba7288fc0be35664853b2b3a883ea6db0dce180aaa83b76e84e32e5",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-12/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-12/cover.png": {
+    "bytes": 6239,
+    "sha256": "eab953890f5b8d1c37b35ac274f0024e34b880fb4ff00d24ce875555b5f24cd5",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-12/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-12/modulo-12.pdf": {
+    "bytes": 205615,
+    "sha256": "01d8573d7bf8b33d20ce7cda67df8cdef2c277bd524907c7dad97bc1e4a3d575",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-12/modulo-12.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-13/audio/blocchi.mp3": {
+    "bytes": 421138,
+    "sha256": "778d0c5bca5343cb8e6a47750690b86bf7c3493a7b2cb8288f4b059e5a60de97",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-13/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-13/audio/missione.mp3": {
+    "bytes": 212681,
+    "sha256": "e63c08761ca47fcfede65c323a9a9ad86ce21bbe2b3bd472ad886aec1da93c48",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-13/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-13/audio/palestra.mp3": {
+    "bytes": 287652,
+    "sha256": "d5b812d990de8b16d2b7429fc215ae7281ef4e1f248d9143653827b27a5a6ca0",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-13/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-13/audio/storia.mp3": {
+    "bytes": 1442526,
+    "sha256": "a310b738ab8870c609600d92a22273f2769fcb3fc287905b350cadaeaf73c259",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-13/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-13/cover.png": {
+    "bytes": 7827,
+    "sha256": "f22c11cc47de963f5407dcfd8cfa7cb8fe8ad937a3e13273ce9e88fdd2ae4dd6",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-13/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-13/modulo-13.pdf": {
+    "bytes": 207832,
+    "sha256": "3b0e3cd747679537253638c23a45cb2565fbe755b15a38ef11c2459bccff618a",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-13/modulo-13.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-14/audio/blocchi.mp3": {
+    "bytes": 456926,
+    "sha256": "9f6214fd510cc7f028a38096a1a220158735b77e8000730fe6561418e672ba13",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-14/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-14/audio/missione.mp3": {
+    "bytes": 212158,
+    "sha256": "17f1d16d9de2ebabf5fc1ad091f44e1da2d2c3ab20d6f2802b3a461c16fb7cce",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-14/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-14/audio/palestra.mp3": {
+    "bytes": 280338,
+    "sha256": "3040159bb077abdba87515f1c96e6b0bc22ad56254d8ffc0d7145aa66c85ed98",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-14/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-14/audio/storia.mp3": {
+    "bytes": 1506787,
+    "sha256": "8300aec957e7b6fefb7cbea163c3a2c42c20f04119dad40cffcf67083643e7e2",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-14/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-14/cover.png": {
+    "bytes": 6073,
+    "sha256": "96c2555601279c9fd3576451c30737148ed419693a83f9e2235c4da54b0aeafb",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-14/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-14/modulo-14.pdf": {
+    "bytes": 208303,
+    "sha256": "9694fb4b974451de0fa77f262ca2291517aa323603d83e635b98551d11f50563",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-14/modulo-14.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-15/audio/blocchi.mp3": {
+    "bytes": 404420,
+    "sha256": "125600ea641f689ec056d283b1baa8d5b34e1478d0df469b56c01f33e8317be3",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-15/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-15/audio/missione.mp3": {
+    "bytes": 193873,
+    "sha256": "c85cea38428d2ef54db552b55bcac83f060147e00fd490f5e9348d0110a02eb9",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-15/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-15/audio/palestra.mp3": {
+    "bytes": 306199,
+    "sha256": "565cf436ead2bc0e2d808abd4a4229ad91964b95c7fd183e917d704ab3854c42",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-15/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-15/audio/storia.mp3": {
+    "bytes": 1597171,
+    "sha256": "7f4447c1dab8c9fd825217a2232c2a59b454541eef3f037a99cec2cf21dce0c0",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-15/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-15/cover.png": {
+    "bytes": 7586,
+    "sha256": "60ad78aa744596ea118074b66b3684ccea4d7033b4d4df1bc53dca0260a7b2ff",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-15/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-15/modulo-15.pdf": {
+    "bytes": 211850,
+    "sha256": "b253a5703a5bbfcc6daab00418da2627b81acb424c260fe01dc941fb0b3b11fe",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-15/modulo-15.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-16/audio/blocchi.mp3": {
+    "bytes": 492191,
+    "sha256": "b5b8023231e603394430b133cead8c073096c5257588a7493ed062531bb003fc",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-16/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-16/audio/missione.mp3": {
+    "bytes": 232011,
+    "sha256": "ec8d22d94d9b4df45d6ddc1bfe998a2f20b62389b21885c5d6d4fd0e3f376254",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-16/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-16/audio/palestra.mp3": {
+    "bytes": 301497,
+    "sha256": "9bc6119990c9df8aa535ea01b5eab612d93848805cc92fb448c0cd5cd4234700",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-16/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-16/audio/storia.mp3": {
+    "bytes": 1617546,
+    "sha256": "840e5c2e2c28626b1035f9affc91093cfc66f02ce152fd0314e7192594e350a4",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-16/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-16/cover.png": {
+    "bytes": 6328,
+    "sha256": "5d27afb82f0c519ebedbc2a8d8afd5d7dbc6c8008edb4bc2c31e437283b00d2c",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-16/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-16/modulo-16.pdf": {
+    "bytes": 213822,
+    "sha256": "878a7fb4a0731118212fdc5bc892994b356dc85cf6ccd2a57406a13285d60e03",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-16/modulo-16.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-17/audio/blocchi.mp3": {
+    "bytes": 391620,
+    "sha256": "6a252f17a3b50224aa66cd604227e3b342fbd57c370a513b97e05951ed70c5e2",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-17/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-17/audio/missione.mp3": {
+    "bytes": 234624,
+    "sha256": "4ed8bb8f84a00f5f68b0569c61547a6b8d4e51f94e92150b8f70c9ba29b3d9fd",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-17/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-17/audio/palestra.mp3": {
+    "bytes": 300452,
+    "sha256": "bde100e68785d17a290dddf50841401af2f80ad3566c6e74cf924c5c4e855e35",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-17/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-17/audio/storia.mp3": {
+    "bytes": 1538656,
+    "sha256": "365d505cf7be2a3ab95e6cba94c5e62c79411989a60494e32ab5f16d03e84bd0",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-17/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-17/cover.png": {
+    "bytes": 6996,
+    "sha256": "2edb02cf19c7cf98438a1e22cfbf1f85e77d4ede9081e82d0161eafe55f9f1dd",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-17/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-17/modulo-17.pdf": {
+    "bytes": 209352,
+    "sha256": "460132636de03de4bed282d81922a8f39130143019c7c44d2ffa4b986b557ef3",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-17/modulo-17.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-18/audio/blocchi.mp3": {
+    "bytes": 385089,
+    "sha256": "985bdf50860174c53e079da160992d8372a96fbd33929b0ce46904b54a98a962",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-18/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-18/audio/missione.mp3": {
+    "bytes": 237758,
+    "sha256": "27bf6940e202f5a6e1ba06dce4b58d06dd968390dcc5a49dadd729a0e6c81dbc",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-18/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-18/audio/palestra.mp3": {
+    "bytes": 294705,
+    "sha256": "e243494b49b911ff4d39701f62f6eb7cd6ffc8d7f996e972763f0a67de034fd3",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-18/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-18/audio/storia.mp3": {
+    "bytes": 1580191,
+    "sha256": "e1bd6be67ab282c21bca8878d45197eed2749a17908ca15a34bfe115a2644c7c",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-18/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-18/cover.png": {
+    "bytes": 7966,
+    "sha256": "dcf536ea6569f88d3d4119108c9376d53e6e2993f9729560bdd1946508d4b00e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-18/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-18/modulo-18.pdf": {
+    "bytes": 211562,
+    "sha256": "7d39c3ab8f923260fd1f6fd43f13d2d2d57c4697dd111c2d0c8880d0a6212c93",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-18/modulo-18.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-19/audio/blocchi.mp3": {
+    "bytes": 396844,
+    "sha256": "763bae807ff5736f12df6474e313103cef26d56104bfac7dde7f8dcf5eaf097b",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-19/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-19/audio/missione.mp3": {
+    "bytes": 239587,
+    "sha256": "c568e44cd7ba7917a0cfa6a6d28373d69cde8e65800dc3cecdfd751f5ca11dff",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-19/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-19/audio/palestra.mp3": {
+    "bytes": 305938,
+    "sha256": "59d72f09acd333473fbee7bbbae895ad4f7d2f50ce06ae3ccdfdcd0264ae52fd",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-19/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-19/audio/storia.mp3": {
+    "bytes": 1532387,
+    "sha256": "cebc26f6ceecbd44f5ee0edcac340e8c504d01c1daea64c717732daa447558ed",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-19/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-19/cover.png": {
+    "bytes": 8042,
+    "sha256": "c3c91f2b9ef063f389e046060807eea604c331ca0ecb8948041bfd1f6802edfc",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-19/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-19/modulo-19.pdf": {
+    "bytes": 210237,
+    "sha256": "0e117dd8c47272c311e9cdefc8b1d1297009ea75f5e5b0b9b2aab525212069c2",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-19/modulo-19.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-20/audio/blocchi.mp3": {
+    "bytes": 492191,
+    "sha256": "69841c3862e5de5de5633a30d9c1d7f7b990481586729b4aed35736024a2cf0d",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-20/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-20/audio/missione.mp3": {
+    "bytes": 236713,
+    "sha256": "e76a811c2f3ee713139cc597f2457a3181fc06090cac5f83d6b62c24ac3d2ecb",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-20/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-20/audio/palestra.mp3": {
+    "bytes": 326052,
+    "sha256": "b2894731e4724659a5672b17ecc3229e1edddbeeeaf2fadefb63aa28180eb097",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-20/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-20/audio/storia.mp3": {
+    "bytes": 1578624,
+    "sha256": "20219015c008280c3db3b35b5bb17da6ea3b32cbb228c7a383d4c02a48029e7a",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-20/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-20/cover.png": {
+    "bytes": 7068,
+    "sha256": "3b75bef27274f89d1c7f95a74fee3e149d77a8315fa81e09625978644f2dad27",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-20/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-20/modulo-20.pdf": {
+    "bytes": 214507,
+    "sha256": "78932913518dd14585f1f12659c09d28a58846357f52f70a004a5e5e72c49d2f",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-20/modulo-20.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-21/audio/blocchi.mp3": {
+    "bytes": 406248,
+    "sha256": "f876aa1a0093ebf9ff8bdedc89f52b77734d8e159258513be7b8f15050d68e4d",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-21/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-21/audio/missione.mp3": {
+    "bytes": 219211,
+    "sha256": "9f1e4575d810ea4a999725b985b927ad01eb3ebe8ab673cdc8a5dafe7c8bb791",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-21/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-21/audio/palestra.mp3": {
+    "bytes": 289481,
+    "sha256": "cda5b6362731ebd60fe5560e1845ac695b0b5cf9e220c23727eff2c61fdc20f6",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-21/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-21/audio/storia.mp3": {
+    "bytes": 1374607,
+    "sha256": "9b3157866af21d7f3e985dc484c8877b52d6a82607c5ea24d969f9a4006d7dbc",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-21/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-21/cover.png": {
+    "bytes": 6259,
+    "sha256": "6730750f958a5de87d3dcb8550a8a96e0e91c76450bd7836c17e1598829dfdb7",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-21/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-21/modulo-21.pdf": {
+    "bytes": 206694,
+    "sha256": "fa994704019274f6bc5a132b5e9d19cb67ee5b2334991bcfe24def4bb64c2a25",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-21/modulo-21.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-22/audio/blocchi.mp3": {
+    "bytes": 426101,
+    "sha256": "255537732bb8ad6dfa12ffb0863aea634e686f90b8a2199469a76e7b0aa553cb",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-22/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-22/audio/missione.mp3": {
+    "bytes": 250297,
+    "sha256": "255e8e67bf51c53caf7436a7a68c1358bc0ba4d9271de32a907d070e5cac1653",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-22/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-22/audio/palestra.mp3": {
+    "bytes": 294705,
+    "sha256": "773b2c44fb0c76826f7c162064b28a1382511004b05b7ef6f4ca7e67536bcc9b",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-22/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-22/audio/storia.mp3": {
+    "bytes": 1357889,
+    "sha256": "c7bd93b2e444613a9eefe8e979e2fc533e2193e79c61b6c6469cc11c2ad9350c",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-22/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-22/cover.png": {
+    "bytes": 10566,
+    "sha256": "e238524b22437c21ffaadb925962ff87056dd24ef1a8bceeac4118f278e97ce7",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-22/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-22/modulo-22.pdf": {
+    "bytes": 210145,
+    "sha256": "b6a3404ed382f7348a9c641bb27a610619b841fcab92b4b9cae4f109fcc77007",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-22/modulo-22.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-23/audio/blocchi.mp3": {
+    "bytes": 392403,
+    "sha256": "4c0afc9a1b47ad23b6974be9e9c65b09b0e1479d9ee0fb10e4449b3c37728c52",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-23/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-23/audio/missione.mp3": {
+    "bytes": 254215,
+    "sha256": "797166a6a2f7d13626610ef4b1ecf6ec98a2337512f7d5aac3113ceace1f5282",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-23/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-23/audio/palestra.mp3": {
+    "bytes": 316126,
+    "sha256": "483dc5e2093b9e3c5acff7d95d459209c1bf3b1c00989e4df7e4d7cb6e5f2c3d",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-23/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-23/audio/storia.mp3": {
+    "bytes": 1365464,
+    "sha256": "d9628b2001d2a06349525bebf71ddcd87a8e7720307da4eaef6e73efe25fcad2",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-23/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-23/cover.png": {
+    "bytes": 6736,
+    "sha256": "1cf1764cce7ab62e16b8d06ca4e4bd448e92c8b5b97d42d835e670cad8a6601e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-23/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-23/modulo-23.pdf": {
+    "bytes": 209214,
+    "sha256": "1c20adfefdcced9bd39fee99b948220bfe09c6ea80c7edae5f1961690be9b0fc",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-23/modulo-23.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-24/audio/blocchi.mp3": {
+    "bytes": 436550,
+    "sha256": "f0ca3eb154e1a2413fcf1ffc90435d242ebdc9377c81024d1b23c3041441a753",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-24/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-24/audio/missione.mp3": {
+    "bytes": 240109,
+    "sha256": "5b2c2a90ce138c71f48ef8eb8cb6ed9625dcf4a54294f1dac41f6a4c5e0d26af",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-24/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-24/audio/palestra.mp3": {
+    "bytes": 331799,
+    "sha256": "f11e8d6ef167206b7ec56cab6dfc00bedda56d7f12173050489e909e45c989a8",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-24/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-24/audio/storia.mp3": {
+    "bytes": 1279783,
+    "sha256": "0303449bfa97187ae3f54c9abb62469df81703d3a8739e6f2ba6c5923b68e356",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-24/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-24/cover.png": {
+    "bytes": 6902,
+    "sha256": "e593e7d84a976e82ba4700ae0ab70e9e1789d69339993df0ea766d0acf0d3d3d",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-24/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-24/modulo-24.pdf": {
+    "bytes": 206660,
+    "sha256": "b5e4e6b47ae11cbf1cba200966f8c35151d32d5cc36c4193306f646520d5e799",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-24/modulo-24.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-25/audio/blocchi.mp3": {
+    "bytes": 407293,
+    "sha256": "5ec00ac3648953843ce5f50ef25de07285de4209ab6f4461f540498c754772a6",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-25/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-25/audio/missione.mp3": {
+    "bytes": 258656,
+    "sha256": "e10b1b7eebb35836b5c40aaa0d1579df869e0e1cf60a7b18612fe7984fde233d",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-25/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-25/audio/palestra.mp3": {
+    "bytes": 309073,
+    "sha256": "864b5f6696924f0c7474d9d3b5bdc70da6a8bf3a6af97896c1fce66924d5db38",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-25/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-25/audio/storia.mp3": {
+    "bytes": 1264893,
+    "sha256": "a441a99666887a3d2b3a000a4b5cc628df861d9b0abc21092b64762b085531fa",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-25/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-25/cover.png": {
+    "bytes": 8284,
+    "sha256": "e5bf5f3133714ce1c50ce2c2a9c7f6222e4728e55911169e8873d3f48322dec1",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-25/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-25/modulo-25.pdf": {
+    "bytes": 208771,
+    "sha256": "6513277915acd23603ffc07d43a281b7dfab9adaec4910a1249d1c7b0d47ac26",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-25/modulo-25.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-26/audio/blocchi.mp3": {
+    "bytes": 376991,
+    "sha256": "b33af0d3bb2200df41bbc8558f8c8d7ac04012d7c612356ee0179277f72ddd9a",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-26/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-26/audio/missione.mp3": {
+    "bytes": 253171,
+    "sha256": "3397e9bb3156ea0f17865a773165fd28a8f77117930916cb84da5ab40cc602be",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-26/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-26/audio/palestra.mp3": {
+    "bytes": 292877,
+    "sha256": "6356b6c05b75e6cf38ee8b953411903803ff3d771490e57c7ceab4cd17ba30e5",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-26/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-26/audio/storia.mp3": {
+    "bytes": 1367554,
+    "sha256": "af43f3422dcfbccd31cb27cc2d9b7c2f15dc56060ac12eaf9ed7a290310874f0",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-26/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-26/cover.png": {
+    "bytes": 7457,
+    "sha256": "78039df9d9dc3007452f860242551a4bd607cc46fe4da51d78bcb21b558c829f",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-26/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-26/modulo-26.pdf": {
+    "bytes": 208217,
+    "sha256": "7016054612c94ec39d9b4d5a24a00e8228537edb0ec0586207d626d0e8a01ab8",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-26/modulo-26.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-27/audio/blocchi.mp3": {
+    "bytes": 392142,
+    "sha256": "dbfc360f659c44ce9ae72a4978bfc7d16897db2b7baf2be0c7c550a5403c2bd5",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-27/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-27/audio/missione.mp3": {
+    "bytes": 240632,
+    "sha256": "42b00ffd21fe03deef66cf8a5416bf737862f0016c3480bc82f536e38dce8f35",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-27/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-27/audio/palestra.mp3": {
+    "bytes": 291832,
+    "sha256": "3b94b1291fe75978572b21560ac091d609922a60ef446b8ea26eea6b8b603eaf",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-27/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-27/audio/storia.mp3": {
+    "bytes": 1322885,
+    "sha256": "03af06d0d0771a11a0d1f27db26e0a3d65b66586788e4917cba7468f26140e63",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-27/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-27/cover.png": {
+    "bytes": 7947,
+    "sha256": "d51058a041f775d7a1eaeaac7b514cce63f11f80cff0550e78b30ba33ffd9382",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-27/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-27/modulo-27.pdf": {
+    "bytes": 208656,
+    "sha256": "00052698bf3d6b162de7dc9ebb3b0f76857ffb272daadabfa96b0642c2053fe4",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-27/modulo-27.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-28/audio/blocchi.mp3": {
+    "bytes": 441513,
+    "sha256": "06c41650eb41621cb292b019a0c7f225de8dd7a00c0824577d76e65f022057ed",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-28/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-28/audio/missione.mp3": {
+    "bytes": 246379,
+    "sha256": "64e7257b00246595355ac235124c0e502a6296cf2eebc38d559be6d60614f34d",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-28/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-28/audio/palestra.mp3": {
+    "bytes": 305938,
+    "sha256": "6220a4cf9beeb7bec33c20e579a7b9e170770c6fb99048662ff3c7e69ad680a4",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-28/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-28/audio/storia.mp3": {
+    "bytes": 1326803,
+    "sha256": "ab4f9838d0f264f221d1b44b255ea317f25c5374d693ce41e711a712e4ea8276",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-28/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-28/cover.png": {
+    "bytes": 10605,
+    "sha256": "9bcf02a002db2cfd09c38069b35eb2459c91ad10b6e6ccbc29c8f607454774ab",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-28/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-28/modulo-28.pdf": {
+    "bytes": 214109,
+    "sha256": "92ef576cc87d5f0d787a6e8c57201dc63ee2b72a56a9ea54519480235bc12440",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-28/modulo-28.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-29/audio/blocchi.mp3": {
+    "bytes": 391620,
+    "sha256": "4df104e180dffa774cfdfe6f0af6977fdb41b030984875e82170939838dc9c07",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-29/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-29/audio/missione.mp3": {
+    "bytes": 241415,
+    "sha256": "80fcab3f397c42878dbf8b9c56694b34d3c12131b73423303dc7204e9a72bcfe",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-29/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-29/audio/palestra.mp3": {
+    "bytes": 302542,
+    "sha256": "5e0a69f69820b0f812058068e542b5eb1c094bba0e2308225999e38d8ab8f2b5",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-29/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-29/audio/storia.mp3": {
+    "bytes": 1339603,
+    "sha256": "029b61918102c21abf2df2f2e90bffde0c94c650047c389baa5e8a34a21fcce2",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-29/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-29/cover.png": {
+    "bytes": 6736,
+    "sha256": "42ce52a5850601cd60b316969508f8ed122694f2e3f2c7f23d52c1e4d5626992",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-29/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-29/modulo-29.pdf": {
+    "bytes": 205820,
+    "sha256": "0fa4128963868b43b032c8bc2d6a3baa41638aa0f338ad5d31c7a998ffa15a3e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-29/modulo-29.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-30/audio/blocchi.mp3": {
+    "bytes": 422444,
+    "sha256": "b3fc595a2851832ad3be9a45b0a9f96d9355f0b6c55faba05f8158a841e6cef0",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-30/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-30/audio/missione.mp3": {
+    "bytes": 251081,
+    "sha256": "0c956f5f307d87dc78f2681a3bc2f4c2f10a6c17e285dce41d64b8d8ccd1aa3c",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-30/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-30/audio/palestra.mp3": {
+    "bytes": 331015,
+    "sha256": "544081ef053bdb0e0f330c082069e502815b4533fdc778f268e90bc96ade5c5f",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-30/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-30/audio/storia.mp3": {
+    "bytes": 1405171,
+    "sha256": "b7ff53e9732bec0a8d34fac95275b1da60338418de9a54a53f041fb45fed1907",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-30/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-30/cover.png": {
+    "bytes": 7478,
+    "sha256": "31cebef5788279f4b7d846dab3046787eef7478cc3de31d3d6256f892ecaa41c",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-30/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-30/modulo-30.pdf": {
+    "bytes": 209321,
+    "sha256": "66ed5f521bac5f83eef92f6921359772a665487fea2cdf099252c002863f9415",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-30/modulo-30.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-31/audio/blocchi.mp3": {
+    "bytes": 443081,
+    "sha256": "d6520008d23307af61cad3186e3534c2e082953fba3af8991e1a1230fb800626",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-31/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-31/audio/missione.mp3": {
+    "bytes": 171407,
+    "sha256": "c995d06e68b1a6bc22467c4fabb0c886b565ff969c1ca384c3a29db7ba467300",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-31/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-31/audio/palestra.mp3": {
+    "bytes": 304893,
+    "sha256": "697cd9363b95b7b388bf17ce89d914fc6eb62109fffbfd8977bb5aee49eb899e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-31/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-31/audio/storia.mp3": {
+    "bytes": 1239032,
+    "sha256": "a5170828161af5fb0bae052aa1eb62f681c8c86a8757dcf861d7dbcc6558222d",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-31/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-31/cover.png": {
+    "bytes": 6725,
+    "sha256": "f4e391784a289b67a74d2e172e3406e5926cacff9b3d47456e2ea1fc85e29454",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-31/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-31/modulo-31.pdf": {
+    "bytes": 205140,
+    "sha256": "94495dafe86d575ad474c5c3bfb0d32e1ed3be426365e9b535b6f3c11d755858",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-31/modulo-31.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-32/audio/blocchi.mp3": {
+    "bytes": 423489,
+    "sha256": "a8ee7240ce79b0f24c50a504fa5970fb141e05b34adb142a9a3118ed4e9f7aa2",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-32/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-32/audio/missione.mp3": {
+    "bytes": 191260,
+    "sha256": "a097f0bdcca336ee903131392eaa7db551049648f46f1a4f07d2d3bb75da7d69",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-32/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-32/audio/palestra.mp3": {
+    "bytes": 269628,
+    "sha256": "af398350a93c79b7b7fb4ea4757bfc0054421cab900a5a0cdf3cc28fd2a3526e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-32/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-32/audio/storia.mp3": {
+    "bytes": 1244518,
+    "sha256": "c8375e7684bdbea143395958851841449105b755a5d6b9cef4774cfdba4c2c5d",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-32/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-32/cover.png": {
+    "bytes": 8300,
+    "sha256": "cbb50cbc7f0caa42b02bde68a317955309148b8d09637175c9596f1e8ee52872",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-32/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-32/modulo-32.pdf": {
+    "bytes": 209033,
+    "sha256": "3af68be7d9405ea10750a5acf75d037f67985f832855ec792c9b66425dc968e8",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-32/modulo-32.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-33/audio/blocchi.mp3": {
+    "bytes": 393448,
+    "sha256": "b0a2fd31afa2290026f4fd2eedd571eedf5a6425206cc9fee97cb39f7b8cae14",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-33/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-33/audio/missione.mp3": {
+    "bytes": 172452,
+    "sha256": "a1ac8205285ff2de45422be6cba8c89c8c1202f02ce9da153005e06fabeef89b",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-33/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-33/audio/palestra.mp3": {
+    "bytes": 289220,
+    "sha256": "363230a2a505858b97634ad3d40e9fb331063dbf617f3eb07c699229c86a4589",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-33/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-33/audio/storia.mp3": {
+    "bytes": 1209252,
+    "sha256": "1d0a12db95897918d3de6b99d41c904894c7430c8d39bc1f6b89c8a60dc27ef1",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-33/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-33/cover.png": {
+    "bytes": 7064,
+    "sha256": "703ad45b61dd451ed09f1adf4f447345b2fc459167d06be402d4efaf6e046a81",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-33/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-33/modulo-33.pdf": {
+    "bytes": 206828,
+    "sha256": "d22cee9435744a4f2350870cca61f6920d6ff44a63df8d6b1e29cba371bebaaf",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-33/modulo-33.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-34/audio/blocchi.mp3": {
+    "bytes": 389007,
+    "sha256": "c0a54b37684b29fc552914b1b385e5f55098ab524aa1f34772333d5c9fd07b5b",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-34/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-34/audio/missione.mp3": {
+    "bytes": 178199,
+    "sha256": "1485197589f5ec1f8dec1c3e138ad0b3c699445fa36a7836b7eee6a62df3db2d",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-34/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-34/audio/palestra.mp3": {
+    "bytes": 315342,
+    "sha256": "8c1faa0c7be01da3cd947851315a6f58cb14b84012aafc3ec04cf6d959afb3df",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-34/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-34/audio/storia.mp3": {
+    "bytes": 1238509,
+    "sha256": "db27dc12e30501aebb6d82e984874e444a75f482799077e1761c8aa6b61df8b6",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-34/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-34/cover.png": {
+    "bytes": 7908,
+    "sha256": "3c4f806f6eacdb9eebaa158bd2ff72dcb5b0b83a2c368c262e28506c4ed74abc",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-34/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-34/modulo-34.pdf": {
+    "bytes": 207004,
+    "sha256": "8ea7707a3f29c35964c3dc6d99da83399022c384525accb9b3517dae60aaf0d8",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-34/modulo-34.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-35/audio/blocchi.mp3": {
+    "bytes": 392664,
+    "sha256": "adac0fa713a19dd275b5d40fea3c84aa16363a496f461fd8e0613731f7dce3f4",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-35/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-35/audio/missione.mp3": {
+    "bytes": 152338,
+    "sha256": "ace274e18e5fa345cc77b50f26bdaa0474589b8e373dabddcb731ca6a5fa390a",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-35/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-35/audio/palestra.mp3": {
+    "bytes": 292877,
+    "sha256": "0db2a9fdc97ccffa6aa2588829282d59e0d490efcfc0d4db1c89237fd2b9473e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-35/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-35/audio/storia.mp3": {
+    "bytes": 1212126,
+    "sha256": "ec1c0435651812537496a95fc3a8e59ecfb6fbde03dbe04a0ad1dd6688c1f4bf",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-35/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-35/cover.png": {
+    "bytes": 11127,
+    "sha256": "4cef094b3b02246796fa9fbdb5e278bd41ed1facb15a89b51f672baa7905bdca",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-35/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-35/modulo-35.pdf": {
+    "bytes": 210531,
+    "sha256": "40e23a9f765e05fbf095d11b4596d7efd372e2ce0d174d89830398e295633f8c",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-35/modulo-35.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-36/audio/blocchi.mp3": {
+    "bytes": 412779,
+    "sha256": "9804d667c735dd429be67beca141e39ac075b541073a535e1cc2e119f9a14fcd",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-36/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-36/audio/missione.mp3": {
+    "bytes": 180811,
+    "sha256": "d0b07bf0c660af3c0a561b3b11bc78608e5814c90e8b604cfe85a6ef39b2908b",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-36/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-36/audio/palestra.mp3": {
+    "bytes": 284518,
+    "sha256": "8f8081f40cd54522c7415982e16d9d83402ee2961cd8181c9d91e7748aaccdb1",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-36/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-36/audio/storia.mp3": {
+    "bytes": 1238509,
+    "sha256": "8be47a0f010d28d9700f52f5184dd12029f301e9a069b5871b603823a53ebd54",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-36/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-36/cover.png": {
+    "bytes": 7925,
+    "sha256": "68773c3420802c45530210cda838811e5f20a2b4124cf624ae47df670ec2c729",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-36/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-36/modulo-36.pdf": {
+    "bytes": 208319,
+    "sha256": "17ebc8fd034a42fbea2cf8eb6bcfb5266bf650837e4cba4e6af4d1d23ad3e4ab",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-36/modulo-36.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-37/audio/blocchi.mp3": {
+    "bytes": 399195,
+    "sha256": "31d344d540a40847c8ce32362b4537a2183c6347f47e4a0db6a156dad8eeb445",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-37/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-37/audio/missione.mp3": {
+    "bytes": 169318,
+    "sha256": "735d60a63c0f0381541dc8e382a5634a9b3ec9242492f24606936c3b605512ef",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-37/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-37/audio/palestra.mp3": {
+    "bytes": 300191,
+    "sha256": "9e83f86998a03289e8aaed0a2a77b7da3f6f7fc7baedee22b9f3b951d936a584",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-37/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-37/audio/storia.mp3": {
+    "bytes": 1248958,
+    "sha256": "c08c887b61dffefc8346006fe7a20b758eaef6ca5cce895f211b6532b9503cfe",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-37/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-37/cover.png": {
+    "bytes": 7971,
+    "sha256": "ddb05a28ac01f2dedc9f2f169dcafab3c1138204b43fd5d9720f0d1b02be985f",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-37/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-37/modulo-37.pdf": {
+    "bytes": 205160,
+    "sha256": "964827d7cadc1286d2dab4c8a0dc3d0816272fc93094b31db3203923c01690a5",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-37/modulo-37.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-38/audio/blocchi.mp3": {
+    "bytes": 464762,
+    "sha256": "f28fc29414bde6a57a6480fad221408a675c228738a5ca33835f4425e2207a62",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-38/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-38/audio/missione.mp3": {
+    "bytes": 168011,
+    "sha256": "4a3ad3befbeb7f1cdbc85cf1c8a249e317b07afedaa7a1663d201b8defcb1b18",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-38/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-38/audio/palestra.mp3": {
+    "bytes": 304109,
+    "sha256": "2ef9467e6c52694acf3957927838a7bd49d381319ffe3a80ada9cc6e4e5d6fe2",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-38/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-38/audio/storia.mp3": {
+    "bytes": 1329677,
+    "sha256": "5687216b586089fd9247d246711e6599009b7a605d13ca4677eb80783e6ec645",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-38/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-38/cover.png": {
+    "bytes": 8336,
+    "sha256": "27b693fa65829f71c6f1d48ca186fe15f7047922ef2d379d9d250883c7c54bce",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-38/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-38/modulo-38.pdf": {
+    "bytes": 210028,
+    "sha256": "f4c0b1dba161556f659c6a6c7fda86c35c42ddde5a827eee71c95b9a8f3eac0e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-38/modulo-38.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-39/audio/blocchi.mp3": {
+    "bytes": 392664,
+    "sha256": "8e9f812284d7d4e92d1d41d419dbefeee8b56f589f775cc364703882b79cc834",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-39/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-39/audio/missione.mp3": {
+    "bytes": 167750,
+    "sha256": "025ea1969cd982560f8430596f9caea02642558f819e25fe97d93ee8c406ab8c",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-39/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-39/audio/palestra.mp3": {
+    "bytes": 291832,
+    "sha256": "e20121ce0dd9fe79dd800465a079791c466f82b7c680e8a767211ade0a67837b",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-39/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-39/audio/storia.mp3": {
+    "bytes": 1300420,
+    "sha256": "c4861173db1384bb9d705287c373611dd11745b651852e80a407e3a5d9b4c817",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-39/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-39/cover.png": {
+    "bytes": 8589,
+    "sha256": "a39326e646a0bd6ba65be9fde8cfe949165f8c2d4eca5c38482842043ae23ba5",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-39/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-39/modulo-39.pdf": {
+    "bytes": 208746,
+    "sha256": "974d12e43dedfcfac3bd740fc616a62a985600f8003bf8c72134f22fc0d96814",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-39/modulo-39.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-40/audio/blocchi.mp3": {
+    "bytes": 396322,
+    "sha256": "5039b6ad7a7fdccbde42e654b572e00e9f40cd4fae17c660f1f486cc5b39ad19",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-40/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-40/audio/missione.mp3": {
+    "bytes": 225481,
+    "sha256": "a4512f8aa73bb4d45ee02cdb727761a080850bc73343837bc0b5dcc73791965e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-40/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-40/audio/palestra.mp3": {
+    "bytes": 306199,
+    "sha256": "e29d4218fdd5465afccb75ee8a1434356f52bb3b76d5cab0526d158bfcf817d6",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-40/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-40/audio/storia.mp3": {
+    "bytes": 1329415,
+    "sha256": "557fcba6e2e7f8ac38b6789ec8b08e08a2734b90225b07be6c35da9d23fa7734",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-40/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-40/cover.png": {
+    "bytes": 7911,
+    "sha256": "e90e382739ba6686c2dddb08664084048771f015c601d411358d5e037c24dfc2",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-40/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-40/modulo-40.pdf": {
+    "bytes": 212255,
+    "sha256": "1cd49f2324b6586f4d9bce5a82b5814f43077ad08b12e6a428991662c1cb4cfc",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-40/modulo-40.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-41/audio/blocchi.mp3": {
+    "bytes": 404420,
+    "sha256": "74ca55a4fc39a9e7c64bb8e7d315c17ac8a282cd985693db0b8eb08fe63ca791",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-41/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-41/audio/missione.mp3": {
+    "bytes": 189171,
+    "sha256": "3952480a22dace1ddea99c3104280b377c9110088642d68f41a246d6c53df630",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-41/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-41/audio/palestra.mp3": {
+    "bytes": 327881,
+    "sha256": "f8b68f2ae82f97a13a26fef4e90bfef2dee5258706eaee515f6414c8f85d1b2c",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-41/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-41/audio/storia.mp3": {
+    "bytes": 1362591,
+    "sha256": "ec2bb20a4b8b84e4ae77032003bf3ece7513b04715be90ff4f366bf2f5d4f165",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-41/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-41/cover.png": {
+    "bytes": 7215,
+    "sha256": "b3b6aacef4cd389f63e5d3332dc8e45293a06c6beacc47d6a45d51c0423b92b1",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-41/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-41/modulo-41.pdf": {
+    "bytes": 209708,
+    "sha256": "1d175ef7237b957a6a108868980c1ee535ce61a70482cbddf1c0291368df79ce",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-41/modulo-41.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-42/audio/blocchi.mp3": {
+    "bytes": 407293,
+    "sha256": "3bc0ddeac779e8e685d4d69a2949caf597df147b4602cd7a4745bca1cf17fda5",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-42/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-42/audio/missione.mp3": {
+    "bytes": 150509,
+    "sha256": "dc9c07dc4a575de010a4f1f06f21045e80cd7e78e9f6ea5d732466f21162e8f3",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-42/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-42/audio/palestra.mp3": {
+    "bytes": 299146,
+    "sha256": "0d2b225ddeb6c065f7047972bdd9b4f19a84b50fcae76c4cc7561ea4663439de",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-42/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-42/audio/storia.mp3": {
+    "bytes": 1338820,
+    "sha256": "5685f9b63d50d483a9a52d47c7d3f27c59f30f8962e2e30961247c2581471cd8",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-42/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-42/cover.png": {
+    "bytes": 8110,
+    "sha256": "494b462195784317dfcffd17b443fc9413051151c1fa16e0b18d24179d8d0792",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-42/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-42/modulo-42.pdf": {
+    "bytes": 210661,
+    "sha256": "c1e6080f250c3983d3d3b71fa7f45ec779f73e062e5ce21ac0bb0f98cfd6330f",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-42/modulo-42.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-43/audio/blocchi.mp3": {
+    "bytes": 403897,
+    "sha256": "981230341b8c3f40278230918df9d70b6228bd4d879c590145f81e7ea4903b05",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-43/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-43/audio/missione.mp3": {
+    "bytes": 195440,
+    "sha256": "606a0cafa2f6a51837e6456a4619645907d7386bfb9390b91b5daf073433eb7c",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-43/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-43/audio/palestra.mp3": {
+    "bytes": 296534,
+    "sha256": "e86bf8227fd7f45c32cc6d2c0c70c1bf070570082249a4e1d7b88c0a12162f5a",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-43/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-43/audio/storia.mp3": {
+    "bytes": 1367815,
+    "sha256": "03c8c0377e5527492aff56910fc54b3b2f60dbb8a2813410b2770ec8afc8fbb3",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-43/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-43/cover.png": {
+    "bytes": 10280,
+    "sha256": "9822951d1b2dde5b1850f2b4bc6d397f53eb5a26c51dc2441f34cc3c8d026cd4",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-43/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-43/modulo-43.pdf": {
+    "bytes": 212101,
+    "sha256": "4e67adcf1283f557b0db9f7453464f94fdb212bde3e7b53e1a42ec3191bbb316",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-43/modulo-43.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-44/audio/blocchi.mp3": {
+    "bytes": 411473,
+    "sha256": "dc68e61a50968b0accb6a4ab11b039efaaba239f29e8a25ab667c0257a8979b2",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-44/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-44/audio/missione.mp3": {
+    "bytes": 184469,
+    "sha256": "df52923902aabe14ee04a658c9183b339ea8ffc01c0c8768de33eb88df675c23",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-44/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-44/audio/palestra.mp3": {
+    "bytes": 325791,
+    "sha256": "606c0fd182b0a5a91cc756f92edb7ea153cb8424db48e768ee97e377f2f7d71d",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-44/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-44/audio/storia.mp3": {
+    "bytes": 1316093,
+    "sha256": "e9bdcce6fd3841172ddba473520095f72d0654392a024e87f9a2cf7ea70058a9",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-44/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-44/cover.png": {
+    "bytes": 7366,
+    "sha256": "894e9bdb53416fb68665ff98737ff100b750942d1a9cd84a9ec28046b71ac924",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-44/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-44/modulo-44.pdf": {
+    "bytes": 209005,
+    "sha256": "21570dca59840a3b2bbe0fd26b29b906684fc51e0a4d2ab85cfc819330d49839",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-44/modulo-44.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-45/audio/blocchi.mp3": {
+    "bytes": 375424,
+    "sha256": "fb95c8a5033f1b374c6a24a4e9c4365a60513b79408eee2973a70ff47fe2b122",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-45/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-45/audio/missione.mp3": {
+    "bytes": 153122,
+    "sha256": "2bb373ecf30726ecfd429b8a7eb0b9504e59c2d05b9eb419eee6933c28cc645e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-45/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-45/audio/palestra.mp3": {
+    "bytes": 286607,
+    "sha256": "29b46803f48325c8d3e654dcea56f1196f1e400f670d03754c4fec5691292928",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-45/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-45/audio/storia.mp3": {
+    "bytes": 1438085,
+    "sha256": "57733b947b4e9aba1e40f5b189413919d2ba3ad3f577ca58c738bdfb37f2c3e3",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-45/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-45/cover.png": {
+    "bytes": 10874,
+    "sha256": "04c42b277747abf699e83736adda9221b2e6babcfd22721803f30fb1700e785b",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-45/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-45/modulo-45.pdf": {
+    "bytes": 212791,
+    "sha256": "c7b0a80ca51115806cb5bad167a8849afe6d585c3a8e7c6de57690c37d7d667c",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-45/modulo-45.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-46/audio/blocchi.mp3": {
+    "bytes": 386134,
+    "sha256": "1088b881d4d0911bde358e74e38f90db3b62d818e8e608778abccc8d27ecc0e7",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-46/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-46/audio/missione.mp3": {
+    "bytes": 207718,
+    "sha256": "3885ef8b6eff95df4c3b20e8b54ec952519f15c07a2763475c020b4e9d18a24a",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-46/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-46/audio/palestra.mp3": {
+    "bytes": 287391,
+    "sha256": "eaee1c0da41cecc0641231d9ac96f550a0881641f1bee476960309e1638d40d1",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-46/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-46/audio/storia.mp3": {
+    "bytes": 1338297,
+    "sha256": "87967db6ea82f95beaffa88a5262b2598503cc64b9da406e07480b053b7c1177",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-46/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-46/cover.png": {
+    "bytes": 7995,
+    "sha256": "703e22077032f18eb53196528d7bed8fe82e8990f018137922bd74d76803f5f9",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-46/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-46/modulo-46.pdf": {
+    "bytes": 209286,
+    "sha256": "7332b34828e8cb3d0d5d9f74828aed2a84b354f6f54831c8150612963635c0d0",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-46/modulo-46.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-47/audio/blocchi.mp3": {
+    "bytes": 423489,
+    "sha256": "825a030c0bdb41be6efb2ec93aeb1ba40f1307977fa046f3483de619266dfe60",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-47/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-47/audio/missione.mp3": {
+    "bytes": 185513,
+    "sha256": "b4276e4fc2f38c43253fa3d556ed3dfc873464b50b2b7edf8c56797926f3f364",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-47/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-47/audio/palestra.mp3": {
+    "bytes": 299930,
+    "sha256": "01300dd6af006939b177917faea19cb66931cc5f6af5746d82008b3970ecc5eb",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-47/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-47/audio/storia.mp3": {
+    "bytes": 1357366,
+    "sha256": "2853341a788b081e21db52c661936146e22786aba547409388f3f565681ae8c3",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-47/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-47/cover.png": {
+    "bytes": 10091,
+    "sha256": "b7a3c4b5d75496db908acfc5dfa2a15dd7b54b4f9c4a9e9772d32e36ced2e656",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-47/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-47/modulo-47.pdf": {
+    "bytes": 214230,
+    "sha256": "c0dc3a1b5f8795bbfae65050e87cea340bd18fbd8d14506993888e85adc8f586",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-47/modulo-47.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-48/audio/blocchi.mp3": {
+    "bytes": 418003,
+    "sha256": "7b174247197d810984133835edaf990e076468a26c4f9460cbeab2d31a2588ab",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-48/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-48/audio/missione.mp3": {
+    "bytes": 186820,
+    "sha256": "08cc38eaafa6a78a3464624f70dba946c47f661388382a1448585b38bf0402ea",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-48/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-48/audio/palestra.mp3": {
+    "bytes": 292354,
+    "sha256": "8ef70ed2822422edcfea7211f61fb4aa0a845d030d57f986fa3288c3c192c225",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-48/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-48/audio/storia.mp3": {
+    "bytes": 1290232,
+    "sha256": "77b9b190f61a5e5d545a47fc93efc2c9057c721561740eb75338294231f43bd6",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-48/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-48/cover.png": {
+    "bytes": 7561,
+    "sha256": "4ce504790ad1c12089b00407579ea8de762b3ea05c8a9dc3229587134be5578b",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-48/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-48/modulo-48.pdf": {
+    "bytes": 208045,
+    "sha256": "8f3f9337782ddf9fcca7da73a4a1798f0bca34624bdb2935ebc9ee73035c1305",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-48/modulo-48.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-49/audio/blocchi.mp3": {
+    "bytes": 430281,
+    "sha256": "696f49cec175af76fc41a42426043a7fc3e6742000001d0ea0d0769fd66c3de5",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-49/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-49/audio/missione.mp3": {
+    "bytes": 179244,
+    "sha256": "9e3d98ba2f559346a88869361959b02eaf47933a9b30de536f547db8465c1ff2",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-49/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-49/audio/palestra.mp3": {
+    "bytes": 320044,
+    "sha256": "5bb293aaa10527de5d18ebdeb8ad3c368b1cfd4daac7af9b9dcd45e4776cfa0a",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-49/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-49/audio/storia.mp3": {
+    "bytes": 1396289,
+    "sha256": "b5ff93b4fcd4395c94a6ac97c29fef94869c537ae8df237e730fa1f993727fed",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-49/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-49/cover.png": {
+    "bytes": 7218,
+    "sha256": "a2ef1824a79d07b914ef4587ff8dab11bba854ea8d747ed2ef12f41e262629bf",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-49/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-49/modulo-49.pdf": {
+    "bytes": 210602,
+    "sha256": "04a56b785a29f20720f97de0b45864ff9e948bf97ad55774e853278281507df7",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-49/modulo-49.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-50/audio/blocchi.mp3": {
+    "bytes": 456142,
+    "sha256": "64726c0c5d85e9f0df68df558226d7eb2db8ed8da974a0d375e37a0e6edf0650",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-50/audio/blocchi.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-50/audio/missione.mp3": {
+    "bytes": 233318,
+    "sha256": "978f1da33698f9e2b2949f1ab75f1a1f97e411e5e4fd444db2b4997e010795e5",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-50/audio/missione.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-50/audio/palestra.mp3": {
+    "bytes": 303326,
+    "sha256": "470ad172940fb680496a2e5d06204fe382f608c2d7e6846fda7605fbe761d3ea",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-50/audio/palestra.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-50/audio/storia.mp3": {
+    "bytes": 1585677,
+    "sha256": "ad95a0bae9550f49eb3c956f66b609cd3d0b20dddb89678d276776d1aff8f727",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-50/audio/storia.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-50/cover.png": {
+    "bytes": 11572,
+    "sha256": "5959f53263b4db12a33a9610981c2423f78cdf2c2b98341a6f07bbfc6c6a25a2",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-50/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-50/modulo-50.pdf": {
+    "bytes": 218391,
+    "sha256": "b52aa2d25cfdceadb9aea49db0d97a82f5ac391ad91426b0dda1272772ca2f3f",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-50/modulo-50.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-51/cover.png": {
+    "bytes": 10949,
+    "sha256": "7fd5aef9613d451e128f09ece607c097a5eaf873ceaf75a91a2361ae0887c893",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-51/cover.png"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/modulo-51/modulo-51.pdf": {
+    "bytes": 517773,
+    "sha256": "9b339927cf06854f21281f0c15177ede3944c7acc16e6f6637bb9ff3b2931d06",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/modulo-51/modulo-51.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/ripasso-05/ripasso-05.pdf": {
+    "bytes": 79420,
+    "sha256": "886452a3b695b23647efd3d2beb2f2eccca5be2a2d1056242d659ddf9a1e821e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/ripasso-05/ripasso-05.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/ripasso-10/ripasso-10.pdf": {
+    "bytes": 80042,
+    "sha256": "8411b467a4f8d2bc248eb33a3524c5e570686d36904c689b3dde05146b50a9ce",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/ripasso-10/ripasso-10.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/ripasso-15/ripasso-15.pdf": {
+    "bytes": 77001,
+    "sha256": "6abc3c1975e53082d0c0591124cae877e45f4e1f6ba2149f201678438643854e",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/ripasso-15/ripasso-15.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/ripasso-20/ripasso-20.pdf": {
+    "bytes": 79011,
+    "sha256": "cea06646f1c9ad3a53360a2fc62b3ddf35d44a52072e5cf0a044a71f4ed75a5f",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/ripasso-20/ripasso-20.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/ripasso-25/ripasso-25.pdf": {
+    "bytes": 79996,
+    "sha256": "744c841823171a202b885e20c940e9f917db931a898d4e87497edd5732962e1a",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/ripasso-25/ripasso-25.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/ripasso-30/ripasso-30.pdf": {
+    "bytes": 79256,
+    "sha256": "3c21a3739d797e8ea9c7988317b0dde658798d2989147be0618c70a9aa6969ab",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/ripasso-30/ripasso-30.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/ripasso-35/ripasso-35.pdf": {
+    "bytes": 78094,
+    "sha256": "3522070e24e25d5255a7c13efe2a1c4ba1e9b54efd2108f4bb755ecd7aef7f80",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/ripasso-35/ripasso-35.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/ripasso-40/ripasso-40.pdf": {
+    "bytes": 80035,
+    "sha256": "6307f4614c71344ab7bf8703f54b33c16d832ae255cbcf3848c6efa9e983e0de",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/ripasso-40/ripasso-40.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/ripasso-45/ripasso-45.pdf": {
+    "bytes": 79952,
+    "sha256": "97447c4550aa2f67928f500b64e608e78aa1b29c69085bdcf14511b834507e3d",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/ripasso-45/ripasso-45.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/ripasso-50/ripasso-50.pdf": {
+    "bytes": 81152,
+    "sha256": "230a3bf8b8865e3eb06e09aa806fe91e3f82aefed6baa946e919185c1066c8bf",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/ripasso-50/ripasso-50.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/verifica-finale/audio/ascolto-01.mp3": {
+    "bytes": 142673,
+    "sha256": "35b96a0720d49f4e30a1f0c4d90e5aeecb2400e269d7215ff65c27aa8fd83731",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/verifica-finale/audio/ascolto-01.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/verifica-finale/audio/ascolto-02.mp3": {
+    "bytes": 113677,
+    "sha256": "ebcb9ee38b82fa393eefaaa2888bdc1b75ce515b89d7f53e07fa291b97b2fba4",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/verifica-finale/audio/ascolto-02.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/verifica-finale/audio/ascolto-03.mp3": {
+    "bytes": 127260,
+    "sha256": "27ba14f9319e306efd11cdb1b17a17d015f6cdc42addf504be48dfdc0eb8d6ac",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/verifica-finale/audio/ascolto-03.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/verifica-finale/audio/ascolto-04.mp3": {
+    "bytes": 139277,
+    "sha256": "65c16929146d237df180f8c7c6135ba1ea3728ade9f3ab5a25c7aa1c9d53ea32",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/verifica-finale/audio/ascolto-04.mp3"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/verifica-finale/verifica-finale.pdf": {
+    "bytes": 162925,
+    "sha256": "a9a10c89cf219467e437e70b5ef17aebb160024e7ff5032e84e21929ebc77d53",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/verifica-finale/verifica-finale.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/volume-01-20.pdf": {
+    "bytes": 4184493,
+    "sha256": "7c8b02809a8d95ee33898d99bd3c803a8f4bb17a6fecf76477cfef1608784a42",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/volume-01-20.pdf"
+  },
+  "/Languages/arabic/il-ponte-delle-famiglie/volume-21-50.pdf": {
+    "bytes": 6300831,
+    "sha256": "0ba0b5cbd8b43880b416d190a1b34aca7920ed09c5d7576c7b3e1c4ea6aa4a63",
+    "url": "/Languages-Media-Arabic/v1/il-ponte-delle-famiglie/volume-21-50.pdf"
+  }
+}

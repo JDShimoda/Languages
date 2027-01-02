@@ -1,0 +1,12 @@
+{
+  "title_native": "Последняя репетиция",
+  "title_it": "L’Ultima Prova",
+  "level": "A2",
+  "module": 6,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

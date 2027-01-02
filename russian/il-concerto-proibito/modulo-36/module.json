@@ -1,0 +1,12 @@
+{
+  "title_native": "Музыка с друзьями",
+  "title_it": "Musica Con Gli Amici",
+  "level": "A2",
+  "module": 36,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

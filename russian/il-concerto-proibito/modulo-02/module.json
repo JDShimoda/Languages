@@ -1,0 +1,12 @@
+{
+  "title_native": "Новая афиша",
+  "title_it": "Il Nuovo Manifesto",
+  "level": "A2",
+  "module": 2,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

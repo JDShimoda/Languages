@@ -1,0 +1,12 @@
+{
+  "title_native": "Чтобы все поняли",
+  "title_it": "Perché Tutti Capiscano",
+  "level": "A2",
+  "module": 44,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

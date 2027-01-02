@@ -1,0 +1,12 @@
+{
+  "title_native": "Что произошло?",
+  "title_it": "Che Cosa È Successo?",
+  "level": "A2",
+  "module": 41,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "Снова в дороге",
+  "title_it": "Di Nuovo In Viaggio",
+  "level": "A2",
+  "module": 11,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

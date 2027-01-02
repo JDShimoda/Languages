@@ -1,0 +1,12 @@
+{
+  "title_native": "Две копии",
+  "title_it": "Due Copie",
+  "level": "A2",
+  "module": 3,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

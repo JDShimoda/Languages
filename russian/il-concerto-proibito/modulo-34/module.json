@@ -1,0 +1,12 @@
+{
+  "title_native": "Голос ученика",
+  "title_it": "La Voce Dell'Allievo",
+  "level": "A2",
+  "module": 34,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

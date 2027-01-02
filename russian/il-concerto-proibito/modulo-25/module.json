@@ -1,0 +1,12 @@
+{
+  "title_native": "Второй экземпляр",
+  "title_it": "Il Secondo Esemplare",
+  "level": "A2",
+  "module": 25,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

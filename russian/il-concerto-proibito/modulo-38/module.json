@@ -1,0 +1,12 @@
+{
+  "title_native": "Лучше или дороже",
+  "title_it": "Meglio O Più Caro",
+  "level": "A2",
+  "module": 38,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

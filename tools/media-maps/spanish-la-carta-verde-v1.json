@@ -1,0 +1,1577 @@
+{
+  "/Languages/spanish/la-carta-verde/Volume_01-20.pdf": {
+    "bytes": 1126407,
+    "sha256": "51ce184fa1afa02758486ca48c7abf0218efc1eb9c167c5563a88a5cbdbfcc79",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/Volume_01-20.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/Volume_21-50.pdf": {
+    "bytes": 1650885,
+    "sha256": "44fed25f811b6cdc63da73d5c48caf19ed313dc697f3bfdbfdae58f2a105c1a6",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/Volume_21-50.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/cover.svg": {
+    "bytes": 8091,
+    "sha256": "f9ec0837cdbb65254936631c3db813ccba5b5ac350e3790719f3198df198bd0a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-01/audio/blocchi.mp3": {
+    "bytes": 270411,
+    "sha256": "976de852149ab5ae1990f61cc2ed9ca7b3ef699b0091b4b8a2fe32b0a846e82d",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-01/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-01/audio/missione.mp3": {
+    "bytes": 112632,
+    "sha256": "7b3d13ca4274c43d67bba9b7f936a0f5778246a184c88c5c1bb3d8294bbd8bd9",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-01/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-01/audio/palestra.mp3": {
+    "bytes": 229660,
+    "sha256": "fcd6fc740eca5c835d687de43798914910aa0b767093d325dc8e58bb810c50fa",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-01/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-01/audio/storia.mp3": {
+    "bytes": 769611,
+    "sha256": "0cc84cd6bf11dcc5972dc62c0816798f0789291978a0dc1df292f7746592e9a1",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-01/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-01/cover.svg": {
+    "bytes": 8091,
+    "sha256": "f9ec0837cdbb65254936631c3db813ccba5b5ac350e3790719f3198df198bd0a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-01/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-01/modulo-01.pdf": {
+    "bytes": 86726,
+    "sha256": "30c8485de90bacb082f6f72d76544560cb531e41ba43bb6babdf4f8c7714f026",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-01/modulo-01.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-02/audio/blocchi.mp3": {
+    "bytes": 278509,
+    "sha256": "79c0f75be2d113760dc40b48a92b82cb1428b3edb7e9e256af2d93596276e8cc",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-02/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-02/audio/missione.mp3": {
+    "bytes": 108191,
+    "sha256": "132801c226ed3b8cca12bfc2df5e12a24a0a56b7516e632b739b200dcab44800",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-02/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-02/audio/palestra.mp3": {
+    "bytes": 233056,
+    "sha256": "be34ef519b4792cad171dbd4d0e7f1777d18b777fda4c74b217f4aba7e6fd56a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-02/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-02/audio/storia.mp3": {
+    "bytes": 760730,
+    "sha256": "3ee68c75c16770afb4c618dd34443ffb3c653a8ffa5c4cf3dcbcb59fe59087fa",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-02/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-02/cover.svg": {
+    "bytes": 8659,
+    "sha256": "1c8f12206d8b6a70ecfddd5b7f800ae14de13498f24bf101851e98fc04397f21",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-02/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-02/modulo-02.pdf": {
+    "bytes": 86904,
+    "sha256": "f0b86ca2c1eb4a83707b81b79e34310543e83a9b56f13734b36c4f3c6a8eaa1c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-02/modulo-02.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-03/audio/blocchi.mp3": {
+    "bytes": 279815,
+    "sha256": "e6469c4a9775189585ba20fc0e3e34d3010c942b8f9391686b65aff9dee65ad6",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-03/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-03/audio/missione.mp3": {
+    "bytes": 128044,
+    "sha256": "abc5eb001b46fc66b4fc7d47286e7b9b4393bf3dced3eef4b0da489d0fab95c9",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-03/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-03/audio/palestra.mp3": {
+    "bytes": 248991,
+    "sha256": "cdc9b363d3c2a9c528162e9549bdfc3b83cfd5b32e4dd768ccaf3243cc860686",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-03/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-03/audio/storia.mp3": {
+    "bytes": 706134,
+    "sha256": "9a4e5c38e52afd7c576cb7cbb13bfb74fe3270b8cfa9991fd44029c27d67f731",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-03/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-03/cover.svg": {
+    "bytes": 9131,
+    "sha256": "8954bd5b3b2e8403e00c344973e7b182a95d1d5be2338a9fc9c384369b919682",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-03/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-03/modulo-03.pdf": {
+    "bytes": 87027,
+    "sha256": "61e5d6d907246e89911103cb86d3a78b4788419eb6f70fd1aae0575397ee510c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-03/modulo-03.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-04/audio/blocchi.mp3": {
+    "bytes": 282428,
+    "sha256": "f8a2c7db5dd18508b8cfa00cf107a35e6bf22a08e0329204947e67a8454d3cd6",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-04/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-04/audio/missione.mp3": {
+    "bytes": 127783,
+    "sha256": "24388c699ced39898a785e95447f975c076fe7b98c4d1463748d55d8809c14c9",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-04/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-04/audio/palestra.mp3": {
+    "bytes": 236191,
+    "sha256": "0664762da9fc3138ef61a1a47354a98362dca7500fe268ba313b8f15b503e4e4",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-04/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-04/audio/storia.mp3": {
+    "bytes": 738003,
+    "sha256": "bc043064e16a1ed01b4b0987d9c61d5067169c76c58e4e1d99bba0e16dbcb708",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-04/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-04/cover.svg": {
+    "bytes": 8859,
+    "sha256": "1a943e95fd20c7766a9d7c6dbe9bb18c5443cd9a9b4dab266f6078133e45c60a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-04/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-04/modulo-04.pdf": {
+    "bytes": 86145,
+    "sha256": "104ccf78c129872c8d29762abd3a4494612f39bb7c5c1d153b797a02ecc00e05",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-04/modulo-04.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-05/audio/blocchi.mp3": {
+    "bytes": 299669,
+    "sha256": "1301441d210be4a35590d2df4a6684eaaaf6dbdb1fb2d674d76d5f7799d824af",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-05/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-05/audio/missione.mp3": {
+    "bytes": 132485,
+    "sha256": "9ae200bd7a9c965b463a0e2f42318164b7a67034af2fe31ff20fb996378abd8a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-05/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-05/audio/palestra.mp3": {
+    "bytes": 260485,
+    "sha256": "827a210e83dbff7253154be10d4f80aca822dfbb12c32e578f448f2acc6dfaf8",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-05/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-05/audio/storia.mp3": {
+    "bytes": 665644,
+    "sha256": "3f77f29625566dc89a033d513e90ff2e29dc10b7f3d65e1116daee1c1bf706d0",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-05/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-05/cover.svg": {
+    "bytes": 7932,
+    "sha256": "4eab222689ee5c18fc5a890c6d8a610e22076ad9b63dfd9a3bc679677d60ab7b",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-05/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-05/modulo-05.pdf": {
+    "bytes": 86794,
+    "sha256": "953caf3f34697b61591319eeee48ee6ac9c5fdd43bcc32807b884d0b43b5da06",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-05/modulo-05.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-06/audio/blocchi.mp3": {
+    "bytes": 297840,
+    "sha256": "5af86999a9f4f4ecd837e02c3d1fb90855a323ed78bc14e45c780a4caab69b9a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-06/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-06/audio/missione.mp3": {
+    "bytes": 126215,
+    "sha256": "443badff7920a87c134642cec494560c1808e6c8319b70d5c60aa8970d45f21e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-06/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-06/audio/palestra.mp3": {
+    "bytes": 258918,
+    "sha256": "b28afcf7fdd9aa6be7c35a157f6eaa33a53ff0bacd5c21fb1a7feae89041c59f",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-06/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-06/audio/storia.mp3": {
+    "bytes": 683669,
+    "sha256": "dfd5542d998966c944fdfe7ea876c2e1aa69bfaa7df834b63024436bd4c5cea2",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-06/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-06/cover.svg": {
+    "bytes": 9120,
+    "sha256": "ab66ff060077f02965b387c2b9025e3be41d85e1816539c85ae7f6a95eefc5fb",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-06/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-06/modulo-06.pdf": {
+    "bytes": 86767,
+    "sha256": "cff43a73e06b50a8a0b7125d6664a22440caa675e916f49b89f3b1a87e5330b7",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-06/modulo-06.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-07/audio/blocchi.mp3": {
+    "bytes": 268583,
+    "sha256": "d4d0fab72732360cfa9013bf37ec93751da84b928d850c158a4643bfdf272fc4",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-07/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-07/audio/missione.mp3": {
+    "bytes": 107407,
+    "sha256": "9619f27844dedfe9976fb46fb98694799ef98ee25fa05dc95adc91bfccf8ab5f",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-07/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-07/audio/palestra.mp3": {
+    "bytes": 248991,
+    "sha256": "8cabecdfd9c2bfc7eeb74eb8900567c11e6f97ba904ee5aa23a5af8ef616af7c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-07/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-07/audio/storia.mp3": {
+    "bytes": 686542,
+    "sha256": "e8abae845ca6473d5441119959632ef87e150f9767d12b8889243bc89e134ce7",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-07/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-07/cover.svg": {
+    "bytes": 6529,
+    "sha256": "b6bee6313df7143c165ebfcde23df6c5dc9e0a2a231b80f7e66512d7b4309380",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-07/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-07/modulo-07.pdf": {
+    "bytes": 85748,
+    "sha256": "9c10abfbc37f0b63221b78e18c038e9918e8132b5449356acb9421fca41db1a9",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-07/modulo-07.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-08/audio/blocchi.mp3": {
+    "bytes": 281122,
+    "sha256": "dd557ae7e7fb4ad86062115a9b48d29c50db03f53714ad204d4bedebd032c9e7",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-08/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-08/audio/missione.mp3": {
+    "bytes": 116550,
+    "sha256": "df87cfb6a33a0a6675bda7eba80ab9d70e93fd14ec057556c40fa170d135992c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-08/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-08/audio/palestra.mp3": {
+    "bytes": 240109,
+    "sha256": "d4a92a66548893f1bca7cebf45f9243dd889fd3f88642b70b23573452fd1e19d",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-08/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-08/audio/storia.mp3": {
+    "bytes": 708224,
+    "sha256": "500bb1068d2d1689a301b3624cda9c9bf21c0ad94e21671160e1e828b58d1c28",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-08/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-08/cover.svg": {
+    "bytes": 6039,
+    "sha256": "8a0f8647b772a750cc6354ab719c65c94009c82066c5063deadb70acc167b53c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-08/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-08/modulo-08.pdf": {
+    "bytes": 85937,
+    "sha256": "fba60f6847e6d4a6b5ec9a4b4e6ed6d94c8fb18ec76932e5d4a909f4b0266ebc",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-08/modulo-08.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-09/audio/blocchi.mp3": {
+    "bytes": 274852,
+    "sha256": "e1ee14aaece1814294c045ad87726eed0d89272a316ad6ad36c80e39855d70ce",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-09/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-09/audio/missione.mp3": {
+    "bytes": 104273,
+    "sha256": "7719f6cec1b58e5074e8ef06854b3d9e899db5aa4437669140a912a7b359d5f0",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-09/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-09/audio/palestra.mp3": {
+    "bytes": 247685,
+    "sha256": "49b3ef391a3e9afdee57a33f24b18d8c003125eef87be37647231ef37cef4a8c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-09/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-09/audio/storia.mp3": {
+    "bytes": 686281,
+    "sha256": "3bc31918b1a2630574580e73576277df29017461318fea1952160bb038a3ae63",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-09/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-09/cover.svg": {
+    "bytes": 6036,
+    "sha256": "c418762b0ef43a36c83d2e6682f75d87577e3ef0aa6828b44623260461019689",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-09/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-09/modulo-09.pdf": {
+    "bytes": 85752,
+    "sha256": "7bbea48fbd5b4b70797571d4d0767b840015b67287b223ac8feefc8f49014ce1",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-09/modulo-09.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-10/audio/blocchi.mp3": {
+    "bytes": 269628,
+    "sha256": "20b749750bf6db5022aeb73d70cb35d238365e5033a27f99016e4f5df016e235",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-10/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-10/audio/missione.mp3": {
+    "bytes": 106624,
+    "sha256": "eb524da58f792825fcffa9096196d18ce1d5f6804ab2c0eb2cddb5d3dbba43e5",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-10/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-10/audio/palestra.mp3": {
+    "bytes": 274330,
+    "sha256": "295e470573eb94f2d6f7d4d5427eaf6c1f0ea25835e7793f0749d7705a0e411e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-10/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-10/audio/storia.mp3": {
+    "bytes": 736436,
+    "sha256": "1616dfb8043e45a7f3dc36cb44c9cab8a146166d9caaff4887b0176813443de1",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-10/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-10/cover.svg": {
+    "bytes": 5013,
+    "sha256": "3831240468733454f9cbb24248435b1aff3e4555e18d2f54244d75dd69271e11",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-10/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-10/modulo-10.pdf": {
+    "bytes": 85948,
+    "sha256": "d3879632e70d7b3871a51be0b5053cc32f91a6b59c23502fbd4e8e6783c15d6b",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-10/modulo-10.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-11/audio/blocchi.mp3": {
+    "bytes": 291832,
+    "sha256": "7326a0d66899282f0f2ef8d6793bceaf57ac1dfb0d6b72fd685ae78d477b4088",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-11/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-11/audio/missione.mp3": {
+    "bytes": 132485,
+    "sha256": "0401ec1bdbadfd5bc1379b3c7a7c745b80015fde0af8b863b7fb43393c301de4",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-11/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-11/audio/palestra.mp3": {
+    "bytes": 272501,
+    "sha256": "c67e8215e5e819cadd8db2f4e3dfb1edfdd655971b8fe103600459bd85175ef9",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-11/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-11/audio/storia.mp3": {
+    "bytes": 710052,
+    "sha256": "94259ac6ed20791c9686b9c49fc6d302130b28e2bcdbb55183d9f9d863d37646",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-11/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-11/cover.svg": {
+    "bytes": 11791,
+    "sha256": "3c1299a0c797d170c9dd970dba18d3324b2665f96e66d9457f259bc434c8acbe",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-11/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-11/modulo-11.pdf": {
+    "bytes": 88626,
+    "sha256": "2796e88dd428390ab912cae6de51a3e81619ecd0015d553c11d6e665f17e5fad",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-11/modulo-11.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-12/audio/blocchi.mp3": {
+    "bytes": 260224,
+    "sha256": "e7d56b7547dfb3d5538f591b423a3896298c44355691b49b28ed1828de6d0571",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-12/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-12/audio/missione.mp3": {
+    "bytes": 119162,
+    "sha256": "4f49f609e019ec06a0a718a8fdfe497450ec8b54edfa3c40079300ed597c1f6f",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-12/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-12/audio/palestra.mp3": {
+    "bytes": 246118,
+    "sha256": "a522e7a6a12895d336df72f61f3e0116b557722de578afd23543f3b7dceb9e0e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-12/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-12/audio/storia.mp3": {
+    "bytes": 638738,
+    "sha256": "2e4463daa84d42213084e2839b2ffbdacff58436ed1226eb28de6bcc6f93031a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-12/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-12/cover.svg": {
+    "bytes": 6670,
+    "sha256": "265dfdce4c3656b3d526f3f5454d88fc22d096ea58bd83886bfdc1091ab5cb69",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-12/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-12/modulo-12.pdf": {
+    "bytes": 85912,
+    "sha256": "9675df43d5936c339c3717bb21c83cff3f5f88bb128db4025d5cec05c417020b",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-12/modulo-12.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-13/audio/blocchi.mp3": {
+    "bytes": 281644,
+    "sha256": "7f0b56b54e5ecabeb7d0ae649c45c2c9f768a90381b1ce76083484f28e15b495",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-13/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-13/audio/missione.mp3": {
+    "bytes": 103489,
+    "sha256": "f9f7b8d8b083bf13f273478c9c81a896c095dc506b4bced23b1b0ecb54b2f1b9",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-13/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-13/audio/palestra.mp3": {
+    "bytes": 253954,
+    "sha256": "dae40b330edea1385546a85abc2a215e765724f6efe07f344e22375a00ff46c3",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-13/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-13/audio/storia.mp3": {
+    "bytes": 688632,
+    "sha256": "e22a69d43f21a900c7dfe0b7850a9179f1099c63d3af6735a3cc84d14a35f925",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-13/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-13/cover.svg": {
+    "bytes": 8593,
+    "sha256": "0d78762a9f0cf58648e22392dac6a23b4b7fc5b4fe7de1826dfab518bb2c8592",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-13/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-13/modulo-13.pdf": {
+    "bytes": 86317,
+    "sha256": "2903d72c54e30c67800bcc64ed1a8f3de5f3ee5c313cab599a62e07b2c15be89",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-13/modulo-13.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-14/audio/blocchi.mp3": {
+    "bytes": 254738,
+    "sha256": "1a519c9f2f71ea7ef27d68a892e97e6091d41b1cd0b7bc412552542bc35f1b04",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-14/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-14/audio/missione.mp3": {
+    "bytes": 108975,
+    "sha256": "79fec3d335b7be920d952e79db2eafdf643940983937e46a0893fb98b4c0ce31",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-14/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-14/audio/palestra.mp3": {
+    "bytes": 235146,
+    "sha256": "51ead5600fb468fbce440d295f5c2a36e02b563ed45068fd34ec33137968f328",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-14/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-14/audio/storia.mp3": {
+    "bytes": 593807,
+    "sha256": "96905365bdb39ba902cfd5ae8d8d20b11e0c23347f8f14e0746b9e631ffa42f4",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-14/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-14/cover.svg": {
+    "bytes": 9545,
+    "sha256": "2c920fba1b8cb172f637a34ce5a4f0f8a9d4abcbe7eab5d7f0b9ffe232acc9eb",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-14/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-14/modulo-14.pdf": {
+    "bytes": 86814,
+    "sha256": "06e295a230026c41aa1b2175c0514719e6c6eb6491c8019344dd06e149b55282",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-14/modulo-14.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-15/audio/blocchi.mp3": {
+    "bytes": 260485,
+    "sha256": "1df8de951c95c1a7ce5fba922bd721703b95c4afa1a53b52caa32e5e2d891d33",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-15/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-15/audio/missione.mp3": {
+    "bytes": 129089,
+    "sha256": "00ac28edd78d74db2969f547fef3db728f104bf8704cc5bccc249c322312e300",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-15/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-15/audio/palestra.mp3": {
+    "bytes": 255522,
+    "sha256": "49225df5b4151922774d5dfad6fd84060a09717a98e684dc8c2a5f9b3ec99bb6",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-15/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-15/audio/storia.mp3": {
+    "bytes": 716583,
+    "sha256": "769109e3c815b6f1054788a74fd8ee829568b406c268b46c915ce86b37b19b5f",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-15/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-15/cover.svg": {
+    "bytes": 7585,
+    "sha256": "e560a92a964ef1a04c5087282c9a8c381e06944814c794a785d91ae518113f12",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-15/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-15/modulo-15.pdf": {
+    "bytes": 85925,
+    "sha256": "e484110625dace7f62095a4c59fe5dd04be595e7efa62b0653864d5f0fd63d11",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-15/modulo-15.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-16/audio/blocchi.mp3": {
+    "bytes": 275375,
+    "sha256": "5db7894e0e43e48e082bfae277f6aad06332e5a610bfe6aaa7554ccb58c404f0",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-16/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-16/audio/missione.mp3": {
+    "bytes": 126738,
+    "sha256": "d9238643122843e0f350be4803e0055a3ccc0fe12fdcfcd7be22da0ea86b153c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-16/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-16/audio/palestra.mp3": {
+    "bytes": 279293,
+    "sha256": "5b5eb5d0ff975ee589240d43a66e879083d21daa31bccab93c796a8de3e70b48",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-16/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-16/audio/storia.mp3": {
+    "bytes": 775881,
+    "sha256": "72f0104c489510cd0aeb69a64c55168bf45b9a8204604778275a7003c12bf78c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-16/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-16/cover.svg": {
+    "bytes": 10733,
+    "sha256": "3a103a1ac4897cfc1b1f478b6e468a1b37cfe0d762b959a4ccc2064419f81432",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-16/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-16/modulo-16.pdf": {
+    "bytes": 88831,
+    "sha256": "0cf905538a56c35f0279016900a9b6b3c43b3514c7ed5e7dfb4510b073ff7cbe",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-16/modulo-16.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-17/audio/blocchi.mp3": {
+    "bytes": 277726,
+    "sha256": "91161f5fecc889d7506b28631fa53a45c474c4f895d451c883c78cb31411d7ee",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-17/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-17/audio/missione.mp3": {
+    "bytes": 116028,
+    "sha256": "e9ed03958ef302bfde0439c7bd04c0deb4d68b4a5bdf00faec0ebcc7d4252db3",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-17/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-17/audio/palestra.mp3": {
+    "bytes": 282950,
+    "sha256": "dba82edd2c7f9fb2a817545fb42824ef42b4ed746b6bc5770224e3471c28d189",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-17/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-17/audio/storia.mp3": {
+    "bytes": 699603,
+    "sha256": "6253046ff946af22936eedc8f35b20cf9a76fc8595b2c73eed70dd4ae6b0b3ec",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-17/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-17/cover.svg": {
+    "bytes": 9931,
+    "sha256": "fc28e0c94ba114a1edfb1b6a7241bbb4534df6e3c795ba19f9908c758943a1b6",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-17/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-17/modulo-17.pdf": {
+    "bytes": 88515,
+    "sha256": "a13e3291c476ebea1863d68dce703d2e1e9a9a0420c083cfb8f1e0f363f622f1",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-17/modulo-17.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-18/audio/blocchi.mp3": {
+    "bytes": 274330,
+    "sha256": "b6c5cfd03d9a7880a6f8ffbfcca87d2abe554bf7b9e5d705087ab3af5c0903cf",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-18/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-18/audio/missione.mp3": {
+    "bytes": 99309,
+    "sha256": "142f794b3eeaca7f22a0d38c077d49351651a4004507d58d26dcbbfe62332546",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-18/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-18/audio/palestra.mp3": {
+    "bytes": 248991,
+    "sha256": "e7935f7c55d623a978891138ee7bc4572493d8e36061a182a38ef3708d4c6036",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-18/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-18/audio/storia.mp3": {
+    "bytes": 653628,
+    "sha256": "dfa91df9a47c9188adf405a46b44159cab8d2f8f8f42cfb80a24e6e43d7b0441",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-18/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-18/cover.svg": {
+    "bytes": 7767,
+    "sha256": "6850232f5830ee46c30420b223e141406baba7759ad17d9a12e14c82e4136eef",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-18/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-18/modulo-18.pdf": {
+    "bytes": 85939,
+    "sha256": "e65f3e9b18b17d299cf07d36a47d5af700af2e22fdee68c68d3c00389eb1f1bd",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-18/modulo-18.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-19/audio/blocchi.mp3": {
+    "bytes": 266232,
+    "sha256": "92ef73588059c909e3981eaf2e579dc33850dd3810826c098ef565367fed7d3b",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-19/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-19/audio/missione.mp3": {
+    "bytes": 109236,
+    "sha256": "0574b301c3ede42001a55b7c5c38831c0239abfa73e717ca60223f965eda0420",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-19/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-19/audio/palestra.mp3": {
+    "bytes": 242722,
+    "sha256": "0f538d820dc8256cfe240aeddd0dc68cdea2ec6c1ab19a3d5158b80b908149a7",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-19/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-19/audio/storia.mp3": {
+    "bytes": 622542,
+    "sha256": "f3c0d0d3e2b7f90d6c5d52281d81ba9b5a6338533b2d0bda4fb6bc7bd26c6764",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-19/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-19/cover.svg": {
+    "bytes": 11160,
+    "sha256": "d65012f20205215974e43fdbe52d9408eded2545b1259999d2769ad62d09eb51",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-19/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-19/modulo-19.pdf": {
+    "bytes": 88594,
+    "sha256": "85b7234e6858bb14a40402a90be878c997991513a7f7ffb7c7cdaec5a37645df",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-19/modulo-19.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-20/audio/blocchi.mp3": {
+    "bytes": 311424,
+    "sha256": "fed375f2698e2c427d2ccd3633adb273accdbfa5d8a0ee60740c67e75d73e3b3",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-20/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-20/audio/missione.mp3": {
+    "bytes": 133269,
+    "sha256": "d022261c9c1b6494034773eb130d59f8442b262387b72187c95818a62d86a85d",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-20/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-20/audio/palestra.mp3": {
+    "bytes": 304371,
+    "sha256": "5b1f29d502f450a55425ff29dfd5fdb1f9bddd3d937d62bf6624b209775a5804",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-20/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-20/audio/storia.mp3": {
+    "bytes": 783979,
+    "sha256": "f31b6f00ed5659d3ad738963f70a735ac01f1e7859137c353c90c78eca3fa07d",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-20/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-20/cover.svg": {
+    "bytes": 10901,
+    "sha256": "5bed6b8376923c41a22005062bc2f1564734a58107490ca213dda692989d9d13",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-20/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-20/modulo-20.pdf": {
+    "bytes": 89243,
+    "sha256": "3be789a98121a130e21845b9accace61ab4c27ccd9e089873bb2644e9382abd3",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-20/modulo-20.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-21/audio/blocchi.mp3": {
+    "bytes": 275375,
+    "sha256": "e18e7e549922da89e6b475bafb707e0b0851eac9bc5ec019f4b36e7534cb4378",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-21/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-21/audio/missione.mp3": {
+    "bytes": 122297,
+    "sha256": "28a37426ed7bc6b3a36fa7730a3e38b2748c3fe819ba6e91e85614580ad1aa38",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-21/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-21/audio/palestra.mp3": {
+    "bytes": 254738,
+    "sha256": "af7b051e39baeb2bc05d2b8d3bf939af6a280ceafa7a79cf88d7df834c922c2c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-21/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-21/audio/storia.mp3": {
+    "bytes": 675832,
+    "sha256": "8280dcfa38af731122d7c095137363a5e8d367743cb7735a1d8e3e7e8d334e27",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-21/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-21/cover.svg": {
+    "bytes": 9918,
+    "sha256": "a7de84e1b9b4d5bb153e8517b1649007de957f4a22990f1a7b6f4221384d7d74",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-21/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-21/modulo-21.pdf": {
+    "bytes": 86338,
+    "sha256": "aa7574a836bc5be3e2bdfd79c7e94fdb2ec48626c5554f974e64424c3f248f80",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-21/modulo-21.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-22/audio/blocchi.mp3": {
+    "bytes": 267538,
+    "sha256": "120f76d9897d88541b3f4332458a6a7af707e79e6e1d57ddf242477b0900c1a5",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-22/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-22/audio/missione.mp3": {
+    "bytes": 132746,
+    "sha256": "c7773d1f175dc29f357a2c801da1947e05df8e5d0a33acc9d044a90421608ff0",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-22/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-22/audio/palestra.mp3": {
+    "bytes": 240371,
+    "sha256": "9de34f9736d3be61b43cfd5cc137b29cba58d1517961c8c0352fbf9466dfb469",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-22/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-22/audio/storia.mp3": {
+    "bytes": 737220,
+    "sha256": "1592f662dd24c61e78554ae31c3ed91ea094aeeff467b2b49ed128810dda37ab",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-22/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-22/cover.svg": {
+    "bytes": 8243,
+    "sha256": "e54395f660d9d3f18b290e8e621373c7da0c36ef733fdf16d4ff1246f3291296",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-22/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-22/modulo-22.pdf": {
+    "bytes": 86835,
+    "sha256": "56acd5fe07a90e742cb5a791f1aad4b6c435018edec6c02fb9218b51e8ff605a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-22/modulo-22.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-23/audio/blocchi.mp3": {
+    "bytes": 257873,
+    "sha256": "76965034ce9c888793c30b855e943d4a246870d8373b8b00c9e37724176b0a8a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-23/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-23/audio/missione.mp3": {
+    "bytes": 129089,
+    "sha256": "8c32fdba44d7a2b4b8be2952735b0f8edb074cc2aad674be63bf15f730a78297",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-23/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-23/audio/palestra.mp3": {
+    "bytes": 227832,
+    "sha256": "b860499c45e8f425852dd7beb5c6dd652c50266ddc70c274f9812f8c7fe5cc12",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-23/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-23/audio/storia.mp3": {
+    "bytes": 721807,
+    "sha256": "8729688fa7d0814a7086d59540f5474c527ed587e4555c4080757309769eaf72",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-23/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-23/cover.svg": {
+    "bytes": 8259,
+    "sha256": "6f367e682102fd6d4c8b41bdf52f63d7c7e6507d8ec6c9665c8482f9a36eb9d5",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-23/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-23/modulo-23.pdf": {
+    "bytes": 86145,
+    "sha256": "c9cf227d108650d5d943ca4c5d0adaf8793fff1f147ac6f3be2570770ea77bda",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-23/modulo-23.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-24/audio/blocchi.mp3": {
+    "bytes": 263097,
+    "sha256": "52073a1421956f71eab0b194236238da13a2a96c6cfd84e7d3e0e2a3b3be93d6",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-24/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-24/audio/missione.mp3": {
+    "bytes": 105840,
+    "sha256": "67528e00bce38428443bb10ba657f0f6a69689fa4231ac78379f8cafaec82546",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-24/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-24/audio/palestra.mp3": {
+    "bytes": 240893,
+    "sha256": "3fe99adb98766e7dc2abbfa7aa961ed894ce8dad3b6df675b572f5b17ea9d294",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-24/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-24/audio/storia.mp3": {
+    "bytes": 665905,
+    "sha256": "4b9b797a1b4c28a59bafd71a7693cd76d84cd7de03d156845d9b355dd520dba9",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-24/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-24/cover.svg": {
+    "bytes": 10633,
+    "sha256": "a766b76fea7b740c64077afda95a10fc6d865fc20019d3583739c0fa53cac444",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-24/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-24/modulo-24.pdf": {
+    "bytes": 88420,
+    "sha256": "32fa80f2999383b7dbeb83380b465c9447ee5e2be83191e3d80978ecec8ec1b1",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-24/modulo-24.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-25/audio/blocchi.mp3": {
+    "bytes": 276420,
+    "sha256": "7277288411fcde621c13cf5119c4178eb8471ec7323e83776aea5b0c618927df",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-25/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-25/audio/missione.mp3": {
+    "bytes": 125171,
+    "sha256": "8b07f50dfa9b9ac3a26d5c23f6457315779dcc5fc0004cf46536d789031140f8",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-25/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-25/audio/palestra.mp3": {
+    "bytes": 258134,
+    "sha256": "5efe76d53ec136ec4ffb4f927b26049ff4b26ab8cd5d6b2e47b35d44f9af9243",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-25/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-25/audio/storia.mp3": {
+    "bytes": 684452,
+    "sha256": "976da6c2a6797a6ba3d757c548c86631d76928c1f97c62bd49df38dca9ff0263",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-25/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-25/cover.svg": {
+    "bytes": 8354,
+    "sha256": "71c0933246e881dae7443cbd378e7eea3441d1b46dd6bf7ef9845f3a7b2712ad",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-25/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-25/modulo-25.pdf": {
+    "bytes": 86628,
+    "sha256": "0a608976c9740cc3c89d9bf599f9a70c2e2fbd8bf339951aa481f1efa1b05e03",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-25/modulo-25.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-26/audio/blocchi.mp3": {
+    "bytes": 300975,
+    "sha256": "ea4a09cef70becc5624ce8277d53f0348815c6009a2f503e68f15573027389b9",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-26/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-26/audio/missione.mp3": {
+    "bytes": 142934,
+    "sha256": "69fdb8f6b5201c1fb5281efb0729fc9de2d2f5d31c2d26c2ad12eb6d3b0b2e9b",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-26/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-26/audio/palestra.mp3": {
+    "bytes": 255522,
+    "sha256": "126021f4ba7290a7dec59cb0608ff1c434087d1e238b3b313b2da6005a0be69e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-26/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-26/audio/storia.mp3": {
+    "bytes": 713187,
+    "sha256": "babd96372fa1b4942de6cd06c5f3856bf3e0a4d51c365dd2e37005b2cbcf2b8c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-26/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-26/cover.svg": {
+    "bytes": 11730,
+    "sha256": "138e5703dbf5b5c248e7670e77756b78fdfbff9d61fb3cdc131f22ebb33923af",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-26/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-26/modulo-26.pdf": {
+    "bytes": 86510,
+    "sha256": "58636b6e6b69f81a4f7a0f686bab2847437c676b956170d47de5bd96c8415c1c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-26/modulo-26.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-27/audio/blocchi.mp3": {
+    "bytes": 321873,
+    "sha256": "74b4e94edd3ae3ce2b22895394bdf57383a9dd32e803b339b8668cd6e1640484",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-27/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-27/audio/missione.mp3": {
+    "bytes": 136926,
+    "sha256": "8fdbce6106f500425ac0936cc05defdd114aa4ee70af002eee7181d5650af563",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-27/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-27/audio/palestra.mp3": {
+    "bytes": 252648,
+    "sha256": "8b227126e0861d6d5df7b0cafaceb16b693f1bfe12840b5307d9783c063205d4",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-27/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-27/audio/storia.mp3": {
+    "bytes": 796518,
+    "sha256": "d6226001544d3f2914a4a025918eaf4f16f1d4a639188474392cb003bd94035b",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-27/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-27/cover.svg": {
+    "bytes": 8882,
+    "sha256": "5c945a43da3cc9159e1f31bb60de9253e9fa423ad637ff5f04f68c2f1fe3ea83",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-27/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-27/modulo-27.pdf": {
+    "bytes": 86789,
+    "sha256": "5e79a6aaee71cdfb3b9f84997f6d22cf7e62a16f6d5e36c1aea8e25d5b718d2e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-27/modulo-27.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-28/audio/blocchi.mp3": {
+    "bytes": 301758,
+    "sha256": "4fcd9a3eda3e00aada4439c7108ee330d61fb744bed5636738d9dfd411c93281",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-28/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-28/audio/missione.mp3": {
+    "bytes": 125171,
+    "sha256": "7cab214f5554116b71d21c8e6bdd04380eed74d9d8a3dc6676ea65488c2e194e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-28/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-28/audio/palestra.mp3": {
+    "bytes": 244289,
+    "sha256": "f9b5d2a90c2b71b427b4d0928c467169545bcb9724cbd252447bc84ff50ef545",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-28/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-28/audio/storia.mp3": {
+    "bytes": 667995,
+    "sha256": "80e78b96f1b9bec540c748d7237084639bf81fcd80c9e901623266b082261d9d",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-28/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-28/cover.svg": {
+    "bytes": 11086,
+    "sha256": "ecbc675765d9dc2529dd3bcdf4798aa3abb495afd3379fac56c7867c3db38115",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-28/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-28/modulo-28.pdf": {
+    "bytes": 88610,
+    "sha256": "eb90443390ee8a3a310c83364eb21dfd6cad5fe20152f38b376f4fd7bb424d4e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-28/modulo-28.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-29/audio/blocchi.mp3": {
+    "bytes": 286346,
+    "sha256": "a4d7abbeb03f3a94e3e91da620d6b28de030757c8f6696c947e8c48db07fcc4c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-29/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-29/audio/missione.mp3": {
+    "bytes": 116289,
+    "sha256": "852d1c2340020bd63adc2cd4974b193372873b1f1589b0da8e1c4b8ea20ee620",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-29/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-29/audio/palestra.mp3": {
+    "bytes": 262313,
+    "sha256": "30e9ac527bc4a64a7e714040daa1f17d8d55a0d3a595693238da617ac3a683dd",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-29/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-29/audio/storia.mp3": {
+    "bytes": 751064,
+    "sha256": "1bdccab817ccc4f17af5f46565414f7ede0a3c2748df7239d1a303da9c849963",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-29/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-29/cover.svg": {
+    "bytes": 10509,
+    "sha256": "8a578aeb658d0c0687015c20f4f9b732f5f47a2d7a809ec2372469a40d8380d5",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-29/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-29/modulo-29.pdf": {
+    "bytes": 88687,
+    "sha256": "835e52e7b215b8687c911125e9298a97d2d50ecba966ad0d63e3416bf17bedbb",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-29/modulo-29.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-30/audio/blocchi.mp3": {
+    "bytes": 293138,
+    "sha256": "3ceb0a4e16b4b8a8a08eec6df862a16fa563209f899a3ecca7260782c170cc70",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-30/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-30/audio/missione.mp3": {
+    "bytes": 124387,
+    "sha256": "919080b2c8ae5d72e6f77865ac5db6b5fabf7320308470ec39c9bd2e719bb1dd",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-30/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-30/audio/palestra.mp3": {
+    "bytes": 269889,
+    "sha256": "c72ce53890b5552819eecca1def5d42a1abb92637c0d8cd7aeb15606c307fab0",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-30/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-30/audio/storia.mp3": {
+    "bytes": 783979,
+    "sha256": "37948750ecabcafbd7960ba0f3cef1d484a11bf3d2d88d938c80c942cd25a9fa",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-30/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-30/cover.svg": {
+    "bytes": 11888,
+    "sha256": "0d45576b2ef11bff721ff81d6319ed3fe89d5ec2e440e9a305f85c52d8e02471",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-30/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-30/modulo-30.pdf": {
+    "bytes": 89125,
+    "sha256": "f80082cdb2f5301638e13bb122d0ebdad604aa5c5ab22daefbdd7b1743335ad6",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-30/modulo-30.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-31/audio/blocchi.mp3": {
+    "bytes": 295489,
+    "sha256": "0778923791c90f15f0a438ad6f69e6ab9813a534a248b8cc4f26102e8b6f785f",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-31/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-31/audio/missione.mp3": {
+    "bytes": 114722,
+    "sha256": "1dfb2784b3a3486d20f2f85e2e9d22284470606757f99c74d23680369956cd55",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-31/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-31/audio/palestra.mp3": {
+    "bytes": 256828,
+    "sha256": "4daa56c7624bdc49ceb9f50d9cb29995e5ba4e1bce433e021220018ad33c8095",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-31/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-31/audio/storia.mp3": {
+    "bytes": 745056,
+    "sha256": "eb3885de4393acf51e0e6d091d6fb123e83db700a423c4c67d4bd04405661ddc",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-31/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-31/cover.svg": {
+    "bytes": 11081,
+    "sha256": "7fb5e304f870ff0692c3afd128e9b0f98c860227cd95194689eecced80dc58ef",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-31/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-31/modulo-31.pdf": {
+    "bytes": 88692,
+    "sha256": "fd0765bc18fa4e7ff27176a04490068a2bb85bec5896b4112795bac840dba630",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-31/modulo-31.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-32/audio/blocchi.mp3": {
+    "bytes": 298101,
+    "sha256": "cd20c7034938132c517c25b68d49e1eb9de54c6881284577f4eeb13a44bc8323",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-32/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-32/audio/missione.mp3": {
+    "bytes": 129350,
+    "sha256": "210e16ba7bd581139e3671b9db125a8d47843c4afbb9bf95ea9384456a8de82a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-32/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-32/audio/palestra.mp3": {
+    "bytes": 255522,
+    "sha256": "62acf9c9eb457c55d243c3ba780c77470447e0c130949404a26911c038b7e28a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-32/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-32/audio/storia.mp3": {
+    "bytes": 695424,
+    "sha256": "56a011b3e8d0d96d2db33f6c53ab1f946f00b73165b8b6b105d700eb0bf1fe60",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-32/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-32/cover.svg": {
+    "bytes": 10323,
+    "sha256": "aad599b1eb21707f473344ce828ce851b280fd456593a02eff4e7f7ebe11671e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-32/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-32/modulo-32.pdf": {
+    "bytes": 88543,
+    "sha256": "eb36094c70d646b2ed1d081f3ace917cf82d3f6709e4bfc74d9b1626f068c969",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-32/modulo-32.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-33/audio/blocchi.mp3": {
+    "bytes": 280860,
+    "sha256": "20a999d5a57c0dff0fd60f28345f4a53eb772db33a70005e0edbb8ffebdc9b0d",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-33/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-33/audio/missione.mp3": {
+    "bytes": 118901,
+    "sha256": "32a7c9ca1857e2b9e94690796dc3907427bc250d26a2a6b9f97fbcec5d7a3c5a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-33/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-33/audio/palestra.mp3": {
+    "bytes": 253954,
+    "sha256": "b9e4fa974c6fac06f6fd79242b952c35d432b67ae31d7c46cebcc822de014038",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-33/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-33/audio/storia.mp3": {
+    "bytes": 736697,
+    "sha256": "021c8cc78d69f22e0fa3b37dffdae37f042b033245443f376f60f5bdbe4448d6",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-33/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-33/cover.svg": {
+    "bytes": 11565,
+    "sha256": "2a8a45bd848cd2c1dcc83cfb8ddaa63a3b8f140ddc51afd4e629300897ea0a7e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-33/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-33/modulo-33.pdf": {
+    "bytes": 89220,
+    "sha256": "73b53578a428cfc929e1146bff5629d8266c90587209813f772109f1e413e7b2",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-33/modulo-33.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-34/audio/blocchi.mp3": {
+    "bytes": 292615,
+    "sha256": "20b1dbe7117bfeb150a7d35be7d1a5e5325052df7e1d15875000095b7a5cab73",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-34/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-34/audio/missione.mp3": {
+    "bytes": 125693,
+    "sha256": "94a28da3c2907159823bf32be777351c1cbf484e00f4426cea05f98aab508302",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-34/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-34/audio/palestra.mp3": {
+    "bytes": 245856,
+    "sha256": "3570e4e740126822d9f153279d3227a2b106798cee4ceea414d64da04b323127",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-34/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-34/audio/storia.mp3": {
+    "bytes": 717366,
+    "sha256": "3609e9aa5fb38d57311dfebdba3d356e7860f48f452b2b6baf487774095fa123",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-34/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-34/cover.svg": {
+    "bytes": 10922,
+    "sha256": "7514b0a12df93cc7e7f81e0548683accda4d1e945e16681d3ea332732e5fb4c0",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-34/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-34/modulo-34.pdf": {
+    "bytes": 89189,
+    "sha256": "618508e220df43fb852611937c21c37995227df98214138de076af9c938cc4f7",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-34/modulo-34.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-35/audio/blocchi.mp3": {
+    "bytes": 294444,
+    "sha256": "e6bab69363224fef886ea51394ba514f6741f83c2fe6eaa80c7677b4eac74a35",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-35/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-35/audio/missione.mp3": {
+    "bytes": 132746,
+    "sha256": "25e5a9b0e50537e89676f299defdd8b6f122b509008bcc5a391ae962660d8acc",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-35/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-35/audio/palestra.mp3": {
+    "bytes": 263097,
+    "sha256": "604ef05d6c7e544f00beb07161e62cd03409b1ddd3e3fb55d7cc2953f80446ad",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-35/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-35/audio/storia.mp3": {
+    "bytes": 671391,
+    "sha256": "2331b9bc813fc3219604919a6d27ff117f390c70833d404f64dd187db8284ad5",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-35/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-35/cover.svg": {
+    "bytes": 10738,
+    "sha256": "b3f7279e4e87ae3a176d5977e8a435f7ed6549c31fcb6c983f710f6912ddd0e3",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-35/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-35/modulo-35.pdf": {
+    "bytes": 88870,
+    "sha256": "e55a4c86419f6c6fdab6d21768310c80146df69cc6a4187860b46412b068a53f",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-35/modulo-35.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-36/audio/blocchi.mp3": {
+    "bytes": 289742,
+    "sha256": "645ec6adfdaea6583ec88989dc393ef337773f671ca3a8412f7bcb586e3d519f",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-36/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-36/audio/missione.mp3": {
+    "bytes": 122036,
+    "sha256": "576223f3161984cfae6f9608671a55e8c4f7fb9225c1400b5f99a6387f50e671",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-36/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-36/audio/palestra.mp3": {
+    "bytes": 304632,
+    "sha256": "f304f633c0e440f52cfcbaa1f57171312ba07f65b8f37c59caab2b240aff71f9",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-36/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-36/audio/storia.mp3": {
+    "bytes": 729905,
+    "sha256": "b0b5045ebbfb79bf0d6084d5164dce47c8dfb32857356b0680f57a9261288413",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-36/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-36/cover.svg": {
+    "bytes": 16766,
+    "sha256": "045b810c47354d5a0c94fe764f51a0efc6f3fd7c3b1fbe2827417585e7df82aa",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-36/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-36/modulo-36.pdf": {
+    "bytes": 89536,
+    "sha256": "7fe8741103015d257f3a08ece10d9f8bc6794c2e4570b65c0b63f29f952aa0a7",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-36/modulo-36.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-37/audio/blocchi.mp3": {
+    "bytes": 303064,
+    "sha256": "d48c229702cbc6008f6a7df62407c2ff6c237027fb6cadaf93e3acb1edc8b8c9",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-37/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-37/audio/missione.mp3": {
+    "bytes": 121513,
+    "sha256": "2edbea7359f8084e4b3d23b9a3d319ec471a2457d5cf398a40f5dd97533383c2",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-37/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-37/audio/palestra.mp3": {
+    "bytes": 276681,
+    "sha256": "fb38c7bf99b5bf993723e713b36aaf806da4eb0cf63512b96af8540a1039f807",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-37/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-37/audio/storia.mp3": {
+    "bytes": 768566,
+    "sha256": "316608cd97f3c4f48836df58c8cec39dfd6e5b1ae88e089907a39a6b6270f995",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-37/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-37/cover.svg": {
+    "bytes": 10936,
+    "sha256": "56de8ca446dcb93aa5c7f962395a0a29044b4300909d15ec253292e1eba74b12",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-37/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-37/modulo-37.pdf": {
+    "bytes": 89062,
+    "sha256": "6e1076be98247fcef2b1e76f1b190020973a5e20fde7eaf4b8faa9805de71d10",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-37/modulo-37.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-38/audio/blocchi.mp3": {
+    "bytes": 289220,
+    "sha256": "7760754915bc3dc2c66d18b8a4d30066f09fe3097ba972364fb6d8ca9772ee96",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-38/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-38/audio/missione.mp3": {
+    "bytes": 119424,
+    "sha256": "483e658f4580bd072aed38a8ece0c89dc2c75c35ba2deace294f7397bf04168e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-38/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-38/audio/palestra.mp3": {
+    "bytes": 258918,
+    "sha256": "c240d19935c0228512f0016bfe56202433bc60b0bdb8148d9e1e836b2faadf25",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-38/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-38/audio/storia.mp3": {
+    "bytes": 692289,
+    "sha256": "e78706221382d12ec4bfabee6cdeabd3f1dd7ce5c95e33728128b9c1eafcb1e9",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-38/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-38/cover.svg": {
+    "bytes": 8345,
+    "sha256": "3d1de16b547e0cbbe630125c779d94bb9e6b034c0699a0e1bbf751f674209300",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-38/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-38/modulo-38.pdf": {
+    "bytes": 86331,
+    "sha256": "d471bc14af32bb104b9f0cdb83709f85c1db1a420c4faece2792c5e73fa4378c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-38/modulo-38.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-39/audio/blocchi.mp3": {
+    "bytes": 291832,
+    "sha256": "6bf4e30b4471f8b9759025226a735ea5777da27a4e33c247fc22f526fc0b9cbd",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-39/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-39/audio/missione.mp3": {
+    "bytes": 112371,
+    "sha256": "c6cc38d5dc329c2e36e8722846875ee08d2239b50a57c281868c46a9a37c551c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-39/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-39/audio/palestra.mp3": {
+    "bytes": 275375,
+    "sha256": "7d5815464c332594651e52dfdbbd7726fff6ea66c185cf34a526234066d70c2c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-39/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-39/audio/storia.mp3": {
+    "bytes": 753415,
+    "sha256": "cfb864a3214bea0689511ad5a256be83cb37ae0522efcb7c0e6d9652b2d0e39f",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-39/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-39/cover.svg": {
+    "bytes": 10480,
+    "sha256": "9defa627b82eea3f3c28f98019748ac07dbb46eab2e7131816d44b9d51e981da",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-39/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-39/modulo-39.pdf": {
+    "bytes": 88544,
+    "sha256": "0fa4519ecae6a529a238c10fd510dafe92deb4509b29a507e72a519a1342f407",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-39/modulo-39.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-40/audio/blocchi.mp3": {
+    "bytes": 318477,
+    "sha256": "163d2d0d59895bb4ef585e72a3b2edebf15e606d903c023c56325a00b514e06f",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-40/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-40/audio/missione.mp3": {
+    "bytes": 135881,
+    "sha256": "3217a5cde7b4273f83ee24a0ab699ae5f22fe6fce45e440ad0dd49df4a8636e0",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-40/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-40/audio/palestra.mp3": {
+    "bytes": 300452,
+    "sha256": "0c187c47f898769bf22ca7244b27e4ec15ed95016525985fc2ad98ef3abf2e3b",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-40/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-40/audio/storia.mp3": {
+    "bytes": 770395,
+    "sha256": "23435392507cfffce3bf5816cf058e602ba38999459e94c415c93bfb5319586d",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-40/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-40/cover.svg": {
+    "bytes": 7908,
+    "sha256": "917db7be9ec43018231e9270b195e303ab0d826e013e1148063e43f3c42a88bc",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-40/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-40/modulo-40.pdf": {
+    "bytes": 86760,
+    "sha256": "7b33d5f8924209d28831479ec55ee1130024f91c987f469e50ecf2301b1efdeb",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-40/modulo-40.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-41/audio/blocchi.mp3": {
+    "bytes": 298624,
+    "sha256": "fb0aacc9036e8c94e4f84feac7239e75ff69bf4da9b49979897d896efa833ec7",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-41/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-41/audio/missione.mp3": {
+    "bytes": 126999,
+    "sha256": "56762b84ec46d9ad273657c6663c5422063c763297725884a1cadc993d9c8998",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-41/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-41/audio/palestra.mp3": {
+    "bytes": 258395,
+    "sha256": "f4f39858e2a03b108ed9ac2e865327ee3bb8f8ded5485676998222409052ddba",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-41/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-41/audio/storia.mp3": {
+    "bytes": 833350,
+    "sha256": "1b552ac9c6f6204569612b71a47ab86ebd712529ae7afbd0d422ab5cfcf9a221",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-41/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-41/cover.svg": {
+    "bytes": 8345,
+    "sha256": "69389bda7723129be453e67158f202f033e66fc686030fb385815c7d981a44ef",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-41/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-41/modulo-41.pdf": {
+    "bytes": 86294,
+    "sha256": "6c5105a58fa4c15128fd3865b8dee1d16828ff0985a4597202b031caead75ede",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-41/modulo-41.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-42/audio/blocchi.mp3": {
+    "bytes": 291571,
+    "sha256": "978fbf2221f92f27882e66d475ce900947afb428b99e8e8b7a726d4ad4d6848d",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-42/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-42/audio/missione.mp3": {
+    "bytes": 147113,
+    "sha256": "53d726073a924ab43b842baf289139292b0dfb1985532db8fa4d18fb89648543",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-42/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-42/audio/palestra.mp3": {
+    "bytes": 230444,
+    "sha256": "3fa38098b7ca5b85faebb2490504db98f6cc2031ffbbb1e1ab9ff25e8fdc82f6",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-42/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-42/audio/storia.mp3": {
+    "bytes": 686542,
+    "sha256": "feadfa228923877c190167543c9af56f11d19e096133eeb70d12cffdd7015a0f",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-42/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-42/cover.svg": {
+    "bytes": 11288,
+    "sha256": "3f600615dd882275af8d835967644a8d63a1330fb786625ec30a91cec1c0690c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-42/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-42/modulo-42.pdf": {
+    "bytes": 88625,
+    "sha256": "d235e66238dab588a74e2787e3c095d5665338c7a100bcc7716b654d164a730c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-42/modulo-42.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-43/audio/blocchi.mp3": {
+    "bytes": 323179,
+    "sha256": "073442782e5c3c2c134398996b3e4c9633f435059b9aceb395f0c1e1068016fd",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-43/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-43/audio/missione.mp3": {
+    "bytes": 116811,
+    "sha256": "fa11923b6f20df4cf4c76e81389330fb4bf59911d955cf474da00cb696ade75e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-43/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-43/audio/palestra.mp3": {
+    "bytes": 273546,
+    "sha256": "2da7cf1db18e78b0db9e17145cf9e432f184eb5da10cdd30f886d05a965cdc55",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-43/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-43/audio/storia.mp3": {
+    "bytes": 720762,
+    "sha256": "0c55b05ba0426f4132a8058bf097248c42cc3f6ebf17ea09fc9d5f1b0dd1a904",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-43/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-43/cover.svg": {
+    "bytes": 9115,
+    "sha256": "c8fa940ee7695d7a9624409bdf58cf0277ce98fe879386fb35dc5792bb5fb5a2",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-43/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-43/modulo-43.pdf": {
+    "bytes": 86987,
+    "sha256": "2582981d3f828ba2a37f17596ad1b0001abd5f202d46d885fcdad2f1b469636e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-43/modulo-43.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-44/audio/blocchi.mp3": {
+    "bytes": 308550,
+    "sha256": "25701205a453d3efba72e682c884d39ea14eb0391088f51cc6c59f0b7a885038",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-44/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-44/audio/missione.mp3": {
+    "bytes": 135620,
+    "sha256": "aedc084f43b49cda8e19a5e6d251f771b039eb71e6490de159e4ec7116051a99",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-44/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-44/audio/palestra.mp3": {
+    "bytes": 267277,
+    "sha256": "1e436c265e9ba7a066f558fa42d5f5af9755bc686f5f0f8e60e1b636dc81e621",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-44/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-44/audio/storia.mp3": {
+    "bytes": 788681,
+    "sha256": "be0c79fb0e192d5ffb8343d57153504b566c2c2c3d6a3b8213c6280c3f2543c9",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-44/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-44/cover.svg": {
+    "bytes": 10953,
+    "sha256": "b9786bfdcbb876bcce62c605e453c840aed8e8ae1652754163abd785f04fc648",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-44/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-44/modulo-44.pdf": {
+    "bytes": 89430,
+    "sha256": "94c28dfa8a0f24d29c826e7a832c1959aea1b715f2b372a6f0a767c9dd3efbdb",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-44/modulo-44.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-45/audio/blocchi.mp3": {
+    "bytes": 308550,
+    "sha256": "1798c93a33b5741dddb9496e65c2d468aef7dfce0ae8e7f9ac5a51605010c0cf",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-45/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-45/audio/missione.mp3": {
+    "bytes": 139799,
+    "sha256": "5d3942bc7f999f3af32d2b3f55a883d4081679eb36804e8782751bf57ef496f5",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-45/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-45/audio/palestra.mp3": {
+    "bytes": 268322,
+    "sha256": "955cb89b363ae36d9769ba9fe7850c1d8a77306da3dfe5565722de21935d0963",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-45/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-45/audio/storia.mp3": {
+    "bytes": 734607,
+    "sha256": "71f09f3973f47e2bc6890fda12dbeb35c0b7d9940426e84ad8ed77f7f84d1930",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-45/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-45/cover.svg": {
+    "bytes": 9065,
+    "sha256": "0db677531ebe38adfc6dd35049f657e83146272eb86a78a9b259bd2e04ae7148",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-45/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-45/modulo-45.pdf": {
+    "bytes": 87000,
+    "sha256": "65f0808e114d80dcfc679eea03cdf2b2f4005d210fc657a18b7ba4125342d9f4",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-45/modulo-45.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-46/audio/blocchi.mp3": {
+    "bytes": 300713,
+    "sha256": "7a2c68b9735bcddd8159de0b4b998177c9219116ebf430e2da52e6383830e5e1",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-46/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-46/audio/missione.mp3": {
+    "bytes": 126215,
+    "sha256": "0eb0079d9a2474cbc0ab4ac83b214adec54a1a00f152e3e6cf69ff705251dace",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-46/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-46/audio/palestra.mp3": {
+    "bytes": 284518,
+    "sha256": "7fa26b05fcef5f902277ba43836ac32e3178339f68a0ba37333581e58854de7f",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-46/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-46/audio/storia.mp3": {
+    "bytes": 817938,
+    "sha256": "6a024f420e45b3fb0bf597a51fd6545f4360b088e5f42a39ebfde0e329e5128d",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-46/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-46/cover.svg": {
+    "bytes": 8657,
+    "sha256": "76517f4b6a8603b70ae064380d73fa1ea3cca8c1847450ece0a3f00890afa546",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-46/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-46/modulo-46.pdf": {
+    "bytes": 87555,
+    "sha256": "dbe8b3736a8857fa5f0d6a79e7b71e90263d8d3619912414bc7d835eb14c3651",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-46/modulo-46.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-47/audio/blocchi.mp3": {
+    "bytes": 304893,
+    "sha256": "55a5d4953d305a5121e626dbd131b36d2138420e65e007e41c73ec5b4b773a74",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-47/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-47/audio/missione.mp3": {
+    "bytes": 133530,
+    "sha256": "1f16c22fa2f7a99f1eb0f15f7b5c9ab7cbb7fa31f73dcfce29cb037ddb1247ea",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-47/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-47/audio/palestra.mp3": {
+    "bytes": 253171,
+    "sha256": "c1fc18b9ed6db160a17fcb3073d9e87000f76db553f42278e4c106a72f3d391e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-47/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-47/audio/storia.mp3": {
+    "bytes": 727032,
+    "sha256": "470825e61058d6967f381b170921614f64b607cd9f0b5780da071d82fee2d05a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-47/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-47/cover.svg": {
+    "bytes": 6121,
+    "sha256": "436f57b6b0c8f32991bac135684f99cd1deaa98cee875411cd4c43f5d73ec670",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-47/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-47/modulo-47.pdf": {
+    "bytes": 86198,
+    "sha256": "e362ed06fee62fdf65218e9946effc18543096b626366d142d575f2fc24402c4",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-47/modulo-47.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-48/audio/blocchi.mp3": {
+    "bytes": 321873,
+    "sha256": "fb41e5349fb1dfda67e53888cbb4c45802ec678040aa0a2ae7deaf7f08e3c760",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-48/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-48/audio/missione.mp3": {
+    "bytes": 123603,
+    "sha256": "848fbb79d1369bcec17c86b32cb7aaa5b4930d3c61922a9cd4847d501d6fa8f0",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-48/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-48/audio/palestra.mp3": {
+    "bytes": 298362,
+    "sha256": "96aca2c05333c8ac7bf662b01377c263e892d2d2eadbe974170e4bc76c6283e7",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-48/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-48/audio/storia.mp3": {
+    "bytes": 781889,
+    "sha256": "42355d82f0d189786c7949a99cf47c61cbc2e6f1e9ffbe9eb223c7a7686098de",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-48/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-48/cover.svg": {
+    "bytes": 10597,
+    "sha256": "62b233e02769dc2ca68a263a1a84ebdae0fd67e1506c8ce431ddb2bc9df88f13",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-48/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-48/modulo-48.pdf": {
+    "bytes": 87812,
+    "sha256": "09f59f9b06bbe104c78e47494cf2b19676b3933d03c38865bc102a7db17fb942",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-48/modulo-48.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-49/audio/blocchi.mp3": {
+    "bytes": 323701,
+    "sha256": "168c53269c7d4105689027f4364cdf83fcf93c18257ccd1b820f6012ca2a4a41",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-49/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-49/audio/missione.mp3": {
+    "bytes": 131701,
+    "sha256": "5dc1b134b130997e996145b7b656475c045b0ee1f98fcc86f0638f5dfe8184a8",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-49/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-49/audio/palestra.mp3": {
+    "bytes": 287130,
+    "sha256": "58fa475e793eaf469f23c565891004c49d1924d5f34f66e7bb975d8676b67b42",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-49/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-49/audio/storia.mp3": {
+    "bytes": 830477,
+    "sha256": "38b08d9db8ef32ab4201a281a84c8bf9c20ba1e07c9c2a32e742ddb968deddca",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-49/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-49/cover.svg": {
+    "bytes": 10670,
+    "sha256": "5d121a7ca3f7ec691eef1969d288165c1a3de9bb3b1d83c5a77567e6943dbdce",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-49/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-49/modulo-49.pdf": {
+    "bytes": 89188,
+    "sha256": "98b270acc36c2f2a056f13cf2cb2943c1e81e63305094b0ea764d4ad414a1cdf",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-49/modulo-49.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-50/audio/blocchi.mp3": {
+    "bytes": 360011,
+    "sha256": "d708f1a59f5f4bc8d2324d27fd4d8741af9b99bd9fd1a7ab26ad15ead5f690de",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-50/audio/blocchi.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-50/audio/missione.mp3": {
+    "bytes": 143456,
+    "sha256": "e42439305917d1c5d5047fd787f0c4c27ae2e04e530e207b1eb7dcb7a8900102",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-50/audio/missione.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-50/audio/palestra.mp3": {
+    "bytes": 282166,
+    "sha256": "87e9a382ec8e1e2c3a1f2bf6420a45494c12d99396166d95aa5b4a0801ba5d55",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-50/audio/palestra.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-50/audio/storia.mp3": {
+    "bytes": 933922,
+    "sha256": "83b43ead808c4ac713840c22d4296b6f008bcfd1801866ccb6f3c2cc0dfb8513",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-50/audio/storia.mp3"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-50/cover.svg": {
+    "bytes": 9547,
+    "sha256": "3c3e8d0566674708f2c6ee49b5a8e399453f91aac118fc6d6536e0b3d5c285a7",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-50/cover.svg"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-50/modulo-50.pdf": {
+    "bytes": 88559,
+    "sha256": "86fec42cb65028b04d97ca48d58bb884cd6545a6dfaf4c534600441aa2b2095e",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-50/modulo-50.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/modulo-51/modulo-51.pdf": {
+    "bytes": 136449,
+    "sha256": "07869187bd101373ae4181e47425068c84e9b844bdeb20785a783915ce90f227",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/modulo-51/modulo-51.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/prova-finale.pdf": {
+    "bytes": 43675,
+    "sha256": "e7f5b6c68004d2829c64fca6d42388be51b3c4b744761aedf90ef85ad2e20e97",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/prova-finale.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/verifica-05.pdf": {
+    "bytes": 56274,
+    "sha256": "fba4ea62d61a9bf640e589f313352180353958f8e269db20679cc7a5b178f6ea",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/verifica-05.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/verifica-10.pdf": {
+    "bytes": 56229,
+    "sha256": "13234b631867526535a1e394377b0904c97bfa005838db10faf6816c62672ffc",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/verifica-10.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/verifica-15.pdf": {
+    "bytes": 56029,
+    "sha256": "da4b49c59285014e384a1e6e76c0cd0c718399e73a235edb6ebb2f4b882a9c5c",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/verifica-15.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/verifica-20.pdf": {
+    "bytes": 56510,
+    "sha256": "a5c1a3a532762b345cb07284f1ea9f7b11024029eabda81e29bc44a3001930fa",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/verifica-20.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/verifica-25.pdf": {
+    "bytes": 56197,
+    "sha256": "c42a1e83a5aa266ef8efb1f0678b314bca9df1352d8c456e8dccecc39b116032",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/verifica-25.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/verifica-30.pdf": {
+    "bytes": 56059,
+    "sha256": "6facefa57ef63b4f38807b67460c9e347b4771ae36bb989fd05eaa27e458196b",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/verifica-30.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/verifica-35.pdf": {
+    "bytes": 56271,
+    "sha256": "cd8a3f68ad0e630d85f26a033547d791d31b7b76d70a4138f726c5923e344d50",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/verifica-35.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/verifica-40.pdf": {
+    "bytes": 56258,
+    "sha256": "e0bc9dfbe52d56dcd3bfbcac228b03c92a4ed976874bb34cc938c3ee4edb3300",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/verifica-40.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/verifica-45.pdf": {
+    "bytes": 56202,
+    "sha256": "621ae40b064d57ad50573388d8d60479403f4e4ff3dc3bec5f0600cb046abf2a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/verifica-45.pdf"
+  },
+  "/Languages/spanish/la-carta-verde/verifica-50.pdf": {
+    "bytes": 56420,
+    "sha256": "5c18b79ad561f36a6d6ec1ba87351d0cfdb9d223e1d30a8c6fe3591fa74ca31a",
+    "url": "/Languages-Media-Spanish/v1/la-carta-verde/verifica-50.pdf"
+  }
+}

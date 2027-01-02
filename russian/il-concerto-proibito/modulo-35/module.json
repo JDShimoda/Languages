@@ -1,0 +1,12 @@
+{
+  "title_native": "Перед первым выходом",
+  "title_it": "Prima Di Entrare In Scena",
+  "level": "A2",
+  "module": 35,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

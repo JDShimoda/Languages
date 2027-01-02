@@ -1,0 +1,1752 @@
+{
+  "/Languages/portuguese/o-brasil-de-bicicleta/moduli-01-20.pdf": {
+    "bytes": 2533233,
+    "sha256": "6fc5cc8944cefe40f3d978f4725e424170a035c74fde979e00d71819ec2d2a7e",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/moduli-01-20.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/moduli-21-50.pdf": {
+    "bytes": 3774799,
+    "sha256": "270b459b2f6eaefa4f90d675f3b0dff3c242ad0b5cfec0cb0ba9c21e86d332bb",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/moduli-21-50.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-01/audio/blocchi.mp3": {
+    "bytes": 274591,
+    "sha256": "e843d04e3eeacb30cf6558595bc56484c1cbf58a2fc403b09ff225f145dbcf58",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-01/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-01/audio/missione.mp3": {
+    "bytes": 629595,
+    "sha256": "8bb21645bce43bd04e582d55844413cfb29cfee84fec61720fb5e45e1379138d",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-01/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-01/audio/palestra.mp3": {
+    "bytes": 254999,
+    "sha256": "669e179e9586bf02c67f2d09d0675850419830d4378d78d0e18e408fa7c3b983",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-01/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-01/audio/storia.mp3": {
+    "bytes": 882460,
+    "sha256": "a47ae6adbb5dc2312969cb0abf5c4e75e3ba358856e2e1d5495dc1fac27feb95",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-01/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-01/cover.png": {
+    "bytes": 68344,
+    "sha256": "88e0ce54cf981bb6569a6609a5663cd855e834e57f90c3eca8a1c8f8b9d82e41",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-01/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-01/modulo-01.pdf": {
+    "bytes": 149264,
+    "sha256": "10e762158049230fdade884d03d382ac9383207aea307d1bd8bc9015854d6875",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-01/modulo-01.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-02/audio/blocchi.mp3": {
+    "bytes": 301758,
+    "sha256": "59f71d5e06dc2e3d232364819e1c4bfa0b93948bdebfe4cc59e209f9a4cab713",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-02/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-02/audio/missione.mp3": {
+    "bytes": 601122,
+    "sha256": "b396dc5697b18db2b63972f2aeac1e1fd39448fb6d61f00ac4407e3fe2d5b14c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-02/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-02/audio/palestra.mp3": {
+    "bytes": 256828,
+    "sha256": "a34860094a8a306cb65f0e6bfbfb99fd0bedb29f6c95a02f802aff408c6fdaf4",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-02/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-02/audio/storia.mp3": {
+    "bytes": 855554,
+    "sha256": "5cbe0ef708d320d9b20639bc8f42aaba041798e2df1ace8113d16380fabd04a8",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-02/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-02/cover.png": {
+    "bytes": 63440,
+    "sha256": "913dcd3a8c4917ed551b17b2971c43882dd3bb9ac861105549e7bcbb97eb9b39",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-02/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-02/modulo-02.pdf": {
+    "bytes": 143983,
+    "sha256": "ff53ec7d5ab8eabdd23a42419cbdfc311cc0555d1e7ab9b1d4ec81a59ad2f04c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-02/modulo-02.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-03/audio/blocchi.mp3": {
+    "bytes": 310901,
+    "sha256": "5305462e7dd57dd572e93205d22392c44e637066c1e51858400796e611077b87",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-03/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-03/audio/missione.mp3": {
+    "bytes": 607130,
+    "sha256": "37d1f3e460ed6307b93c4124be79d0d29b372edaf642b97b586cd330c2530a79",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-03/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-03/audio/palestra.mp3": {
+    "bytes": 260485,
+    "sha256": "97d32c53eedb0030dc20dddf3c201a76445445d60e986254447272aa5041cd6c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-03/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-03/audio/storia.mp3": {
+    "bytes": 806705,
+    "sha256": "cebed913a937fa27004fdb342a91b8da91196d0e5b797c21cff27067ee072a3e",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-03/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-03/cover.png": {
+    "bytes": 66175,
+    "sha256": "f6032ca9acc446d695304f341b0d567aa1dfae81728a3fa6c167011017b29762",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-03/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-03/modulo-03.pdf": {
+    "bytes": 140477,
+    "sha256": "fcc57c582828b0c7ed73477f4efea1ee35c37d0c0cce862285ee25fb5c39858c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-03/modulo-03.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-04/audio/blocchi.mp3": {
+    "bytes": 298885,
+    "sha256": "d9ac6593b4211ee1828c8d695e492419ee10ee5b6855a222df8025fa814137be",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-04/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-04/audio/missione.mp3": {
+    "bytes": 599554,
+    "sha256": "6a90e5221244b14fb8280ce9b80cb8e717fc1e10a9365e659d858aa4f01f1ba3",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-04/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-04/audio/palestra.mp3": {
+    "bytes": 238020,
+    "sha256": "001e6e054bf0f46d46ef06bad71d484bd7d6402c2d17ce33ed74a64cb290ae6f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-04/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-04/audio/storia.mp3": {
+    "bytes": 798346,
+    "sha256": "1d332b1c11202063313bec4fef5f9af1bca710e25895e68f7973d1afd9b0a84d",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-04/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-04/cover.png": {
+    "bytes": 59722,
+    "sha256": "ad245c89f5689bdcff12a1c20d3c4c20cc28194e96ea15f88cf07ed800298ce7",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-04/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-04/modulo-04.pdf": {
+    "bytes": 132882,
+    "sha256": "fe99064894ad7d56ab0c3261eb0f8360a34862e375b92479b2100cf07395fd15",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-04/modulo-04.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-05/audio/blocchi.mp3": {
+    "bytes": 316126,
+    "sha256": "5b3e74f5b76ce11173784ac6ce9ae971317fb5ed03809c13374d0146496ea9da",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-05/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-05/audio/missione.mp3": {
+    "bytes": 612354,
+    "sha256": "4a43f3da050489ecd12b46e8d5528145a92537cabba5c9e4f4b705a1ad1ad203",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-05/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-05/audio/palestra.mp3": {
+    "bytes": 277726,
+    "sha256": "bb7b3d71da12052b9b64a6d2450cbe1166a81e2c2927ecad316be492f95200c8",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-05/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-05/audio/storia.mp3": {
+    "bytes": 929220,
+    "sha256": "39971921e7e064b0072bc42d65488d671d6cb5e996ff498b765b7f20aa849a2f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-05/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-05/cover.png": {
+    "bytes": 61895,
+    "sha256": "937bb84876b035d115bcb513579bcd7cbf5b6fd5f67e90ab0176a88bba998de1",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-05/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-05/modulo-05.pdf": {
+    "bytes": 138158,
+    "sha256": "976a626a2f8dd3efae63f62d6ae5575e4a9bcf349810a9e56708919d2a80d1d5",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-05/modulo-05.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-06/audio/blocchi.mp3": {
+    "bytes": 349301,
+    "sha256": "fb57ee9c2a20eb7d16be084ae6460902c74cfd277e125aa17156f639170580e1",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-06/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-06/audio/missione.mp3": {
+    "bytes": 626722,
+    "sha256": "62ce4ccca95369d97553b4bd106e1f31a144b8c431ff0d48da40b4c5f6949b42",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-06/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-06/audio/palestra.mp3": {
+    "bytes": 259962,
+    "sha256": "5e40608af11f723c058931a9326969d0925c7917a564bb5adb8259b1102fdf08",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-06/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-06/audio/storia.mp3": {
+    "bytes": 852681,
+    "sha256": "1edf0b89d7de8ae30c469fbcd78e81394a3c2a4f5c3ef49deff8487dcacbfed0",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-06/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-06/cover.png": {
+    "bytes": 58060,
+    "sha256": "b1500d9e7e8496591323c2f87a1f0875560eb093558bdf4f59a7b755663f8d5a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-06/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-06/modulo-06.pdf": {
+    "bytes": 141607,
+    "sha256": "fff9d4d8b77be0e86c4e368f90ca3b90474db0cea07a10656b65c9a8264d1df5",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-06/modulo-06.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-07/audio/blocchi.mp3": {
+    "bytes": 321350,
+    "sha256": "cbdca43c1353910e38b37b61007dfc7b91f25cde5b72880dfd9b7f266edbd8a4",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-07/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-07/audio/missione.mp3": {
+    "bytes": 601122,
+    "sha256": "76d6ef67eb3c5d7f0e2a6c5e1d4e478d06b4aa1ac6fa79a9cc8d79b07836e5af",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-07/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-07/audio/palestra.mp3": {
+    "bytes": 269628,
+    "sha256": "53758459576e419ea1e7c63f7966c5edc928bf3de6db0f9be37e3e0c928325c0",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-07/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-07/audio/storia.mp3": {
+    "bytes": 770395,
+    "sha256": "81b64b9aa84152eba612b16fa5026f3e0921e5bf7719bceaf2c14a105c8dd2d6",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-07/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-07/cover.png": {
+    "bytes": 63700,
+    "sha256": "21b1d3ac5d9ab74acbd754508f1702bc85462d48d654dd1b09100b71cf2f9eb0",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-07/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-07/modulo-07.pdf": {
+    "bytes": 142733,
+    "sha256": "8c3e0e5bf1cb7a98b028c54a093098dd224cf8bcb1623cbc9c1d58f3de3877d6",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-07/modulo-07.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-08/audio/blocchi.mp3": {
+    "bytes": 328664,
+    "sha256": "33743f1932a860c315d2f3a3db3aab3d7d38ca9f1df201fe8e1ee2bb2507785a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-08/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-08/audio/missione.mp3": {
+    "bytes": 616534,
+    "sha256": "df92f027c3a5acc32e2925eca50c1e8ce299066b6194d48e0d9faaf9446dea57",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-08/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-08/audio/palestra.mp3": {
+    "bytes": 238020,
+    "sha256": "4c4ecaeee0ea5298b1c9b0bd480c2c5c31c129df5a1007a6b06b29136cf4e4d8",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-08/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-08/audio/storia.mp3": {
+    "bytes": 769350,
+    "sha256": "12e066e0d7a845496ce67ff50e2b688ae18824ead44748f5180ad4b6c15a1afa",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-08/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-08/cover.png": {
+    "bytes": 59577,
+    "sha256": "f85601fff91496ccd5eaaa4a2aacf91d69f86186ec8da085e43a3e4f927d8595",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-08/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-08/modulo-08.pdf": {
+    "bytes": 144520,
+    "sha256": "7f9946cf165d0696be104580d3d3942ab68444d9ef78a10d3ec1090e1c0e1d27",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-08/modulo-08.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-09/audio/blocchi.mp3": {
+    "bytes": 351391,
+    "sha256": "920c3df4f44841f9940c6a139946fcbdcdd14200a4933fa7893d82a726d7610a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-09/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-09/audio/missione.mp3": {
+    "bytes": 623587,
+    "sha256": "cf36b942477f7f5182157fb62df4b45e925b23f5e5236a4880f2688dbee2e3b0",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-09/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-09/audio/palestra.mp3": {
+    "bytes": 278248,
+    "sha256": "7128ba22c4865eadfc2f68072556b7ac7c13c279dc918b6cac099e255319a6e7",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-09/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-09/audio/storia.mp3": {
+    "bytes": 829693,
+    "sha256": "dc1e393d6332010ec5366abc1086a87e8319b929fbe27b87b8ce1dbdf0d69419",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-09/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-09/cover.png": {
+    "bytes": 56722,
+    "sha256": "550f2cce804ccc0b53e1f34900685c379038e8e9bd571d3ef7ab93200217f4e5",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-09/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-09/modulo-09.pdf": {
+    "bytes": 138789,
+    "sha256": "7ecf254c16add568c443c80aa085b0b4087f8aca993b9abec97b4631be5999d0",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-09/modulo-09.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-10/audio/blocchi.mp3": {
+    "bytes": 358183,
+    "sha256": "9f8f5789c72436e588c6a5cd3f751564633faf55c1c94083da3ee61271ca5d7a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-10/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-10/audio/missione.mp3": {
+    "bytes": 623326,
+    "sha256": "e07969299c2635d698b9dd853542759c1ab455ae1104a1fad923bfdd177bf7e5",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-10/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-10/audio/palestra.mp3": {
+    "bytes": 262836,
+    "sha256": "4b49b9e001f724afa3d5d2291d29b770afcf3e16c2e73580d891c28d0f3777e4",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-10/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-10/audio/storia.mp3": {
+    "bytes": 959522,
+    "sha256": "b65d9039e0a6a3a59b7a5f67dfa22d6ab018d3d6956fdf7e348e13d116cd029b",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-10/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-10/cover.png": {
+    "bytes": 75076,
+    "sha256": "d731ca0d9809fef22aaddd8ad38be1171e98f3c40f0dbb42bc4d373aa9d49aa7",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-10/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-10/modulo-10.pdf": {
+    "bytes": 151353,
+    "sha256": "8e862e1e6a2572aafc25b33cf472527cc176e94491bcd44649f97112236e6410",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-10/modulo-10.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-11/audio/blocchi.mp3": {
+    "bytes": 334411,
+    "sha256": "c155ede8a22047b9948bce8dd76fdb65ed951a88d2108515269786fca6db8bb4",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-11/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-11/audio/missione.mp3": {
+    "bytes": 582313,
+    "sha256": "3568909929c23339f6cf0c4bf16b839a62d96261331f7b8f9ef1a8e1b35ef14a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-11/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-11/audio/palestra.mp3": {
+    "bytes": 298624,
+    "sha256": "d96f1ebbb0e1e08f812a71d369f15652458681fd86306424a45e77dfac6cff94",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-11/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-11/audio/storia.mp3": {
+    "bytes": 882983,
+    "sha256": "2040f88357df9acdc5c906287e28252cfaef7037397f24f083c39b8368d336cd",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-11/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-11/cover.png": {
+    "bytes": 61862,
+    "sha256": "e40c0ffe283b89e87bcaa1abab560eb80fe8c88cbf3a6127e6f024991b660386",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-11/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-11/modulo-11.pdf": {
+    "bytes": 133174,
+    "sha256": "bf9e4b447d7647c9003e0cfb8974dbb011a72ff2db4b6a491cae5d9f277aa754",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-11/modulo-11.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-12/audio/blocchi.mp3": {
+    "bytes": 317432,
+    "sha256": "f81657ffaa7a00054cd3585a548e3cc4f21342b1cb447c6bf95cf106b37e52c2",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-12/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-12/audio/missione.mp3": {
+    "bytes": 575260,
+    "sha256": "9d2aa47dedc97b874fa9653bb83fb5025853049866f443499e018be9f46ea170",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-12/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-12/audio/palestra.mp3": {
+    "bytes": 239064,
+    "sha256": "e30767015939b13f818fc63e3aeefd7c2b034e68d68e94641ca83ba3b71c49d7",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-12/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-12/audio/storia.mp3": {
+    "bytes": 857644,
+    "sha256": "3de7a499bcf5ade1a7bf3bb8b54e5e03a249632663c8c1942990ca6514f425ff",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-12/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-12/cover.png": {
+    "bytes": 56987,
+    "sha256": "8944528b523be5c4f3eb44d298bc30ea5c32f65e52f48c947126984920e13817",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-12/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-12/modulo-12.pdf": {
+    "bytes": 138899,
+    "sha256": "878adafbde6784e4c68b97bebed36bc455df6b9ca8d067defd5bf96bcffb5635",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-12/modulo-12.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-13/audio/blocchi.mp3": {
+    "bytes": 356093,
+    "sha256": "7178ffe6e45abe685df4e5f62e48308377190378bc073ad63965bd059e1e77bb",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-13/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-13/audio/missione.mp3": {
+    "bytes": 619669,
+    "sha256": "9f76f70e85198eaebcaa5fec7938625ed3c2299f4c52f9c80acbace3d9c4ab9b",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-13/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-13/audio/palestra.mp3": {
+    "bytes": 250036,
+    "sha256": "52ff675ea9f44a5185753566be4f8da323e5a33779d2657c7c5b0f598aa4892f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-13/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-13/audio/storia.mp3": {
+    "bytes": 872534,
+    "sha256": "5c971bf7e94bfc254014262ffd94bc17b49044f75b4587a76d782ce2c69310d9",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-13/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-13/cover.png": {
+    "bytes": 60540,
+    "sha256": "b69e3ee9349f08e0be0df1f0aa1f8e4a30a2d8565e7b990e1288c44b1fe31bba",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-13/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-13/modulo-13.pdf": {
+    "bytes": 135236,
+    "sha256": "ae34ca4709119025e06ea4a622dc3ff0b2fa854a155cb8970e89cdfeb7187467",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-13/modulo-13.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-14/audio/blocchi.mp3": {
+    "bytes": 373595,
+    "sha256": "78ea1b78bfc03815cd24edfb8e1353d178ac8d04eef1af078b2f797dda1e7217",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-14/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-14/audio/missione.mp3": {
+    "bytes": 639260,
+    "sha256": "1a8035eb0fd9ace9a1463acde7873d9008f4b68458714a8bb838716b66998514",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-14/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-14/audio/palestra.mp3": {
+    "bytes": 297318,
+    "sha256": "c6f01fe30d19daacfefd04720d08c2611304f3f0f2e1ed2f28b8384157432c34",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-14/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-14/audio/storia.mp3": {
+    "bytes": 859995,
+    "sha256": "f961f9d45b8a074e9afe8553e227e79602e3d6779253cf9e35d4ea6951f88348",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-14/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-14/cover.png": {
+    "bytes": 61377,
+    "sha256": "3642cb5fd9e0bf792e7f005ba114ece77f979a5e03e6ce721b2ec96174d9c76b",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-14/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-14/modulo-14.pdf": {
+    "bytes": 144118,
+    "sha256": "b8822f0c7bdce8c0e39cd14ca67b4216954a948e92a3c3fbd378a2a923396648",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-14/modulo-14.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-15/audio/blocchi.mp3": {
+    "bytes": 430542,
+    "sha256": "6d1c467ccf009744d72ef0a666720fd8f7a19007dde9ae9378407874ce7de4fa",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-15/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-15/audio/missione.mp3": {
+    "bytes": 634820,
+    "sha256": "047a1c2221fda24098a2e20820e6239fbbe8a577e8e30c094d36f83015fdc5cf",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-15/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-15/audio/palestra.mp3": {
+    "bytes": 269105,
+    "sha256": "b0e43312775a9da711400b15792ea4e976bbd866f4491bf14fbf2e579b3823e8",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-15/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-15/audio/storia.mp3": {
+    "bytes": 863130,
+    "sha256": "cc9891e237fc356b5d823429b96283c1c76ceb06646b907f0f26cba3aba54d0e",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-15/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-15/cover.png": {
+    "bytes": 59419,
+    "sha256": "7cdff1d78090b05048f2500e90e26f57434b86b7f2b4f74b8be8def23d6e6578",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-15/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-15/modulo-15.pdf": {
+    "bytes": 141890,
+    "sha256": "7c4496473a433266ccf3e399485300b21004b5952338e8d63db8c70e8b933b3d",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-15/modulo-15.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-16/audio/blocchi.mp3": {
+    "bytes": 354526,
+    "sha256": "eaec5103398669f84ccb6ce6e85ae6a356a3935c9aac248c3b8c3805fbad81d2",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-16/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-16/audio/missione.mp3": {
+    "bytes": 607652,
+    "sha256": "7874997d5602e3927043d302357670421c20a685de0ba57ac850f8955349e674",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-16/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-16/audio/palestra.mp3": {
+    "bytes": 254215,
+    "sha256": "524ca6fc031dbf8e032342f02bf2de0a220b9a5c7f359fead8647f85bdbb2115",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-16/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-16/audio/storia.mp3": {
+    "bytes": 839620,
+    "sha256": "5e8cf2315725750db658ed39c1f1fc2037c206859ecde7f739fa0622e5837dcc",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-16/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-16/cover.png": {
+    "bytes": 55505,
+    "sha256": "c4c3b4c1affbdc0c2d5cb02e8ef1150bf5053d1b10320fa955a316850867b10a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-16/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-16/modulo-16.pdf": {
+    "bytes": 127940,
+    "sha256": "be5075c531a60bb21abfa6ccf77b44e816074cd3f219354c333e92918813f8a0",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-16/modulo-16.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-17/audio/blocchi.mp3": {
+    "bytes": 374379,
+    "sha256": "a2b6058ea1cc204a50367578469c329656d03cdcde8d23833c5d01c1ab248f7d",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-17/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-17/audio/missione.mp3": {
+    "bytes": 661203,
+    "sha256": "c942697c0662ad0f530f4955952704b9f03056190c8a0722efcc00356551d46e",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-17/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-17/audio/palestra.mp3": {
+    "bytes": 271456,
+    "sha256": "7ea6b7268359c3df58b58084f6c0469bf1a58e376d4730a0e896822db452aa85",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-17/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-17/audio/storia.mp3": {
+    "bytes": 856338,
+    "sha256": "4393ac2669165269ebd22b1e31d247368ff90bc1763b79bd65f49204400e2e2c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-17/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-17/cover.png": {
+    "bytes": 58707,
+    "sha256": "e7981e0a7d6b621fb2f3182be8a584170fdeff18c17f303a08c2ffa8f47f23e1",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-17/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-17/modulo-17.pdf": {
+    "bytes": 139773,
+    "sha256": "db7fead666e806659804230f6c181c5d1e3ec1cc64f9b6dd320bbb213c48e2c4",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-17/modulo-17.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-18/audio/blocchi.mp3": {
+    "bytes": 364191,
+    "sha256": "3195a5936c7b04c121579b2d2a974ab3e64ff4a202bbf52d743ad9ba08d0e51e",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-18/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-18/audio/missione.mp3": {
+    "bytes": 617318,
+    "sha256": "3f00236eaa482c8d497e75812f1766e9687e00563e228d183677a606e1ca00ee",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-18/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-18/audio/palestra.mp3": {
+    "bytes": 241415,
+    "sha256": "7c1f3b47c9170ecd953888a00fec6042d10b9025ae04a92a823b08820d6d1d67",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-18/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-18/audio/storia.mp3": {
+    "bytes": 868877,
+    "sha256": "1d5c9d907762a3e3a5786ce588659614aef2a531822523cd4a0e7d8b5d58d298",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-18/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-18/cover.png": {
+    "bytes": 61690,
+    "sha256": "5c2fa8b0490183e5d68d00d4b47cdb4f5cb685626f8ae58c5d1b556ee2dfc913",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-18/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-18/modulo-18.pdf": {
+    "bytes": 133152,
+    "sha256": "b2a5a7710da8779f14924e7afa645702dc0522bd540234d932b9437892612657",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-18/modulo-18.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-19/audio/blocchi.mp3": {
+    "bytes": 368371,
+    "sha256": "a79be3d00690cda1b1d9e6da55a1957828c6423c48304e1f3b8960a824f1310f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-19/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-19/audio/missione.mp3": {
+    "bytes": 616011,
+    "sha256": "cf4abbe096cf590a4f81d3846381307d1564f30c02642cf67b8d0ca08beca574",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-19/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-19/audio/palestra.mp3": {
+    "bytes": 263358,
+    "sha256": "4401a9e94803d0c23eec3eb1baed14c77a08b7024bc0e310a18f186a8a18307b",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-19/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-19/audio/storia.mp3": {
+    "bytes": 883244,
+    "sha256": "692bf380b2a190f41601d0981e625f76f23103012894a095f44495d4f0f8be32",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-19/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-19/cover.png": {
+    "bytes": 69834,
+    "sha256": "28176f0c26fcc9e338c029080919f4db5cf138843203e6c2b37d09ea47899238",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-19/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-19/modulo-19.pdf": {
+    "bytes": 152227,
+    "sha256": "e8b9acac7fbed396257d6c7d304e1a168fc6297b7c078f6eb57e4bff2bbca5ab",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-19/modulo-19.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-20/audio/blocchi.mp3": {
+    "bytes": 395538,
+    "sha256": "7ea3fbf4e1be6191807444dcc3e54aff5756f0810e9ad35a4cb6acc60e3933de",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-20/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-20/audio/missione.mp3": {
+    "bytes": 673742,
+    "sha256": "a81d6cc6fe316684a587708eacb2a515cfc84e78f5e711f48b345ded768a313e",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-20/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-20/audio/palestra.mp3": {
+    "bytes": 299669,
+    "sha256": "eb87e66cd1294caa49874f2da978b31f3634a3942899373e49cedff1a45bc256",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-20/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-20/audio/storia.mp3": {
+    "bytes": 1003146,
+    "sha256": "96f677cad366d15ee757ae146ca8e06795d3c69d53d9b9e02ac722266acc0d2e",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-20/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-20/cover.png": {
+    "bytes": 79358,
+    "sha256": "51440342522db7eba38d1c46249d0b07767cbfc592353797a0bbc747bfbcba94",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-20/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-20/modulo-20.pdf": {
+    "bytes": 157084,
+    "sha256": "a9a8f898eacc512f106fa8e764dafab2a1fd9cbbb9535ebe31520bf617c6c065",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-20/modulo-20.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-21/audio/blocchi.mp3": {
+    "bytes": 443603,
+    "sha256": "c726f99c782836c9dc5df5316646830653f3902cdc173db140062c4440904bca",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-21/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-21/audio/missione.mp3": {
+    "bytes": 610526,
+    "sha256": "e7eea0d06bbed41d92d45bfc030e105f1107a48f3aa4b0bede4c04ee5cf34e80",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-21/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-21/audio/palestra.mp3": {
+    "bytes": 285040,
+    "sha256": "5fae44b817b937a1c86aee059a977ce41f599fd6619cabf344b6ff1e50fe4279",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-21/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-21/audio/storia.mp3": {
+    "bytes": 964485,
+    "sha256": "6df182e76422082fb18f158daa7f33c533dcea53cc508b66caab2316726ed155",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-21/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-21/cover.png": {
+    "bytes": 59769,
+    "sha256": "9a27c6879e3808f7c32ec9f1d783f812922893f9245916826462d23ffe467be2",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-21/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-21/modulo-21.pdf": {
+    "bytes": 144831,
+    "sha256": "b8853092aa43e64d5b55bb9cde705fe7b54f25b0af8ab7c950fc3bc4982a8767",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-21/modulo-21.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-22/audio/blocchi.mp3": {
+    "bytes": 442297,
+    "sha256": "9073675954a2f6d819345b8b0b5e81af1e4eaf408e116a4f61120554b5c98ec7",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-22/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-22/audio/missione.mp3": {
+    "bytes": 611048,
+    "sha256": "3a33818c533c87a3dcc334d466ca4262f43c301642ddeb3aecf3e94f21ac46cd",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-22/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-22/audio/palestra.mp3": {
+    "bytes": 277464,
+    "sha256": "27a4090cdb119680a68b9532b02c3c0c7d5b7758ab9b4de30137d95043721682",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-22/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-22/audio/storia.mp3": {
+    "bytes": 995832,
+    "sha256": "cc109a0741b3e92f01e3e080da3464d5a3900f399dcf5ab6d7377aa0fd024f45",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-22/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-22/cover.png": {
+    "bytes": 68007,
+    "sha256": "646053a5b456fdbe28b722cd8868fd04373c7778f7a7ea85df8322000203f978",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-22/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-22/modulo-22.pdf": {
+    "bytes": 146521,
+    "sha256": "27e1cfc53b05dc8883c32ee92bec0c034cb0a8c031a5e27e857de4da6f8f5005",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-22/modulo-22.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-23/audio/blocchi.mp3": {
+    "bytes": 468942,
+    "sha256": "3c450e358339a985bbae1d63797cb36b8ec5fdb1d3baa2e09ee8b88bce4c87cd",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-23/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-23/audio/missione.mp3": {
+    "bytes": 595375,
+    "sha256": "6b83e083050a80de86f5cf61b3f71f50012f6c20ce069286974f389bd7f4b02c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-23/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-23/audio/palestra.mp3": {
+    "bytes": 259962,
+    "sha256": "0f5b9fde3cb1be326e933c9ee950edf24aa607f4184fa13f65cbfc9a89c84e43",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-23/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-23/audio/storia.mp3": {
+    "bytes": 879587,
+    "sha256": "6d08d12a2e36a2e1de98315c7c96fc64322f01f340b4921d6438d24985d79533",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-23/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-23/cover.png": {
+    "bytes": 69610,
+    "sha256": "3b014f54aaeb0a59066efe6ec778b9d68a8f8d1ad1a36465f52d63124fd36aa9",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-23/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-23/modulo-23.pdf": {
+    "bytes": 146206,
+    "sha256": "73a74f8bae712eaab00f80588532a44b010de68d25e072706eec08a47bd34c4a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-23/modulo-23.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-24/audio/blocchi.mp3": {
+    "bytes": 456142,
+    "sha256": "86aaa33639bdce009a307df5e8e7a2321c6cf08183e78ac4fd7bb9509339b2bb",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-24/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-24/audio/missione.mp3": {
+    "bytes": 640828,
+    "sha256": "f8d0938e4203ac5674caefb032cb36ba239db0177995e6d19e7e1b1a27e6700e",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-24/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-24/audio/palestra.mp3": {
+    "bytes": 277987,
+    "sha256": "4ce9285b7482e96646966be15b750a7d4a7a69e050070b79e23ee656e0cb3d1c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-24/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-24/audio/storia.mp3": {
+    "bytes": 924518,
+    "sha256": "5acd98ee7033d5cc6dc45938b39965c1924de663fe91d3a2a3910eda8c6ba56d",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-24/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-24/cover.png": {
+    "bytes": 68160,
+    "sha256": "942953d8509fb22a5dbe1b48c1783504440bea86b8b7db146734974a47a6fff5",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-24/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-24/modulo-24.pdf": {
+    "bytes": 146346,
+    "sha256": "23c0f472ebcd9c441e5771d7c613d6ce469cf9c6390485960ba7aa0023c5224c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-24/modulo-24.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-25/audio/blocchi.mp3": {
+    "bytes": 468420,
+    "sha256": "20c4fb128eb70e9a4575541a04012731f9c18228c6e2b1655f33d55a073b8771",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-25/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-25/audio/missione.mp3": {
+    "bytes": 700387,
+    "sha256": "e645959f6d0c972b70718556abc3cc3f08c58c45046855855b05458ff8febf42",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-25/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-25/audio/palestra.mp3": {
+    "bytes": 338069,
+    "sha256": "2bf186c99d7b3e53ee3e1d727318e25779d8da473c1d020f77c1d2195123e377",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-25/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-25/audio/storia.mp3": {
+    "bytes": 1020387,
+    "sha256": "bbc7b0092e6469b6b5e675cab5a0c05c76fff6103dedb5c30b160decd0c754d0",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-25/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-25/cover.png": {
+    "bytes": 61833,
+    "sha256": "cbae75294a32d215cf06185fff2be64bdcb1c963dc5755beee194f5a547482f2",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-25/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-25/modulo-25.pdf": {
+    "bytes": 148163,
+    "sha256": "595455d21630f102f4cb4bf98dad0cb1c6aa1f1fa151e0c96744fa75cd9123b2",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-25/modulo-25.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-26/audio/blocchi.mp3": {
+    "bytes": 489318,
+    "sha256": "e6ade65be6cba13de2c4dcc587e3d2bd6741bbc53f1c5f4f600612ef84ecbfa4",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-26/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-26/audio/missione.mp3": {
+    "bytes": 674264,
+    "sha256": "1a342f1c0d605e1d638262d628c31e6c4b5d8f1913470734adc8b1f084c4ce3f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-26/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-26/audio/palestra.mp3": {
+    "bytes": 299407,
+    "sha256": "a99ebf0b580f100db27a368ddb4dc7585ee84f804cb52e94674285c3b093feb1",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-26/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-26/audio/storia.mp3": {
+    "bytes": 1030052,
+    "sha256": "839af48348f4e17c4fc2faf6f53ad415e77921f5b6e26e13cb784296b6f8104b",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-26/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-26/cover.png": {
+    "bytes": 64144,
+    "sha256": "c359098923d54050f561b717b9a6bcfa77f28479086d71f4af3cd53a46b2d8af",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-26/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-26/modulo-26.pdf": {
+    "bytes": 147774,
+    "sha256": "4fdbaff64af4a0fb95c34d2eb60d07ab0b5a4c1c6c0d27ff542f03b559a3c44e",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-26/modulo-26.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-27/audio/blocchi.mp3": {
+    "bytes": 503162,
+    "sha256": "e14c93c4b7ca5574131c5de56d3b5b00195666f53113b965d1df28921e3f19e9",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-27/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-27/audio/missione.mp3": {
+    "bytes": 635081,
+    "sha256": "3180694dce27acb39914e1e83813e4d1ca1520b2a19bd337abc80ae6e7cf5dda",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-27/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-27/audio/palestra.mp3": {
+    "bytes": 297579,
+    "sha256": "18cda783d5edc6b0c864d4d203eb7c7451d15d23475f7260af0f9f64262ca1d6",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-27/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-27/audio/storia.mp3": {
+    "bytes": 1010460,
+    "sha256": "65d87ed7812c47fd90a00703cf27b55d07354318b704c40d114d339a6f7c3393",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-27/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-27/cover.png": {
+    "bytes": 66248,
+    "sha256": "c855d24a40c8a037b070cf7b8e66319644ab3d0b90f25b9e21ef7f411190feec",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-27/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-27/modulo-27.pdf": {
+    "bytes": 143198,
+    "sha256": "16de6620e624ba935f7dcc81552cca012154e82b9c7c0c1772b89f1b43a6eacc",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-27/modulo-27.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-28/audio/blocchi.mp3": {
+    "bytes": 498199,
+    "sha256": "ecfbf55dc0646fac26403f963e09bf689019550388b5fbbf563eb08574bd86ac",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-28/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-28/audio/missione.mp3": {
+    "bytes": 676615,
+    "sha256": "1fa1927ab39c7cb257c0fec7bd1dca449d380b00014ef1134017aaf887508875",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-28/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-28/audio/palestra.mp3": {
+    "bytes": 316387,
+    "sha256": "b4957efe874008f9c083945a75ee591f89c610eac132535e2bc08fc3ffc8a44f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-28/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-28/audio/storia.mp3": {
+    "bytes": 980158,
+    "sha256": "cad69ee478f654435f98afc95f151135f5525cb269a8d2405e0097ed7aa11386",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-28/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-28/cover.png": {
+    "bytes": 64647,
+    "sha256": "b641bed1675110f7e1c739e8acbc16c64842fcbb0051ac48b6a1e8ac3d6027a8",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-28/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-28/modulo-28.pdf": {
+    "bytes": 140401,
+    "sha256": "cb7c1cdd3e2c76826e812d80f416cb132d4f4f1b44b58c7c5fc641cb66fd67dc",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-28/modulo-28.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-29/audio/blocchi.mp3": {
+    "bytes": 483309,
+    "sha256": "60c80ff0621d6312091774359a75d73fc9537a4d8f78203af8c6a7e895c67115",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-29/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-29/audio/missione.mp3": {
+    "bytes": 628289,
+    "sha256": "aedc80a0edd2fcd50c50dbdb342844ed1c1ed4cd81046b6d1b4b0ad789fe6efa",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-29/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-29/audio/palestra.mp3": {
+    "bytes": 301236,
+    "sha256": "91df2c34fda112c5fcc42b9489b2c58ab65248ee2c152a935c5fb932ca3b65b7",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-29/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-29/audio/storia.mp3": {
+    "bytes": 960566,
+    "sha256": "e51ad995f15f3f78a0a251adf203b82a0ee10e10f67e0c636fc738ce6d4af3be",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-29/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-29/cover.png": {
+    "bytes": 69836,
+    "sha256": "08eb8a3b267ec6d891bc6fa0e8a3d82320f4582c19d945a0e729f98c34a033b6",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-29/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-29/modulo-29.pdf": {
+    "bytes": 145486,
+    "sha256": "46b2065285990da7439573395d8adacd7bcb1acd5ab54ab6282fd94a8beacd3c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-29/modulo-29.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-30/audio/blocchi.mp3": {
+    "bytes": 475473,
+    "sha256": "e6cce9209c220d2989fc77e2f8ff3946bdc4abfb236acfbfa25494480ef608d3",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-30/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-30/audio/missione.mp3": {
+    "bytes": 662509,
+    "sha256": "fabcc10b38a6e83ff04736eee76ac96926260cedcbd26e1d6f91106394979ba3",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-30/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-30/audio/palestra.mp3": {
+    "bytes": 318215,
+    "sha256": "828a450330aa2b680b775b23cdb84cf2a65eb515b988765f5dd4427ce28a01b3",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-30/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-30/audio/storia.mp3": {
+    "bytes": 1021432,
+    "sha256": "c26e35e822a6a8c9ba9f7b70c89aa4216f57b23d7f256c9d16a4aef117e2be0c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-30/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-30/cover.png": {
+    "bytes": 63919,
+    "sha256": "f46a8effc76cfe586c0b1d4905a593e976c50e879f640d85725f2ec7c18f837e",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-30/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-30/modulo-30.pdf": {
+    "bytes": 140341,
+    "sha256": "fb6991e5b1fc09e45af644bd927cbbd58e65f89d0943e4d239b822cb38f38cbe",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-30/modulo-30.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-31/audio/blocchi.mp3": {
+    "bytes": 541040,
+    "sha256": "1defaf62566f8fe3e48dafece9749a1a517e2793f8d50f12512b687b8fdb6b1b",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-31/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-31/audio/missione.mp3": {
+    "bytes": 655195,
+    "sha256": "aed485b85b785c2f19ac5511033275c991ba0c038363652b1d7801fed69da19c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-31/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-31/audio/palestra.mp3": {
+    "bytes": 294444,
+    "sha256": "6c8f132311290f4d0cc5448e76d3da026cf44330787de5f7aa3d05cf74b2f3d5",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-31/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-31/audio/storia.mp3": {
+    "bytes": 1049644,
+    "sha256": "27beea4267f6898e6e69469ebcf38fbf9b3693719aa68c226d6b70e172bdb4be",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-31/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-31/cover.png": {
+    "bytes": 64501,
+    "sha256": "447a4ebf3603d06354b05c12a6aeddf65b73180b15f713b7b54315c668332ca1",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-31/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-31/modulo-31.pdf": {
+    "bytes": 150286,
+    "sha256": "34ffa3e6f0a7b394ef0453cb2e5e88e31e262c3766cc503d918a73e62d498b30",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-31/modulo-31.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-32/audio/blocchi.mp3": {
+    "bytes": 496109,
+    "sha256": "4913045bcc773c0d2c78bd8763bebb6696212a0925d649b83f5ddabdc9bbd159",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-32/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-32/audio/missione.mp3": {
+    "bytes": 663032,
+    "sha256": "865873c252f55a6231781ba83e5b1aa52b1e9ac985904377adca4d99bdf659fb",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-32/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-32/audio/palestra.mp3": {
+    "bytes": 327358,
+    "sha256": "649e2a17284faf0f7910a15cd83dea92d1582fc4180bde8e0f2874086201544a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-32/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-32/audio/storia.mp3": {
+    "bytes": 970493,
+    "sha256": "18d2873d6f7b4702ce96dc460922b56eb57a3d7b548b08563a2a41547c6576b9",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-32/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-32/cover.png": {
+    "bytes": 64291,
+    "sha256": "9392f417905c79234a131e08e63bc199e0878b6a600d4c8403bd484ae4f1b27f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-32/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-32/modulo-32.pdf": {
+    "bytes": 148857,
+    "sha256": "3ec0f9d79b88df003aed7d8601040acbe7d55e6105276dd08613f5a295af9516",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-32/modulo-32.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-33/audio/blocchi.mp3": {
+    "bytes": 535293,
+    "sha256": "b20f2603f0cea4ab7128ad8f2fdd17499b8eed8b7f2e7d43786a404471a10dcd",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-33/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-33/audio/missione.mp3": {
+    "bytes": 696207,
+    "sha256": "a98e263e2cfedf91925f636f16e5c7f62560394451e071b3d8046e3b9e1beb94",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-33/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-33/audio/palestra.mp3": {
+    "bytes": 305154,
+    "sha256": "ce03951c8e4359eb7145a914ddd618d11d101030848d0233b5f3a7a172b5c4bf",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-33/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-33/audio/storia.mp3": {
+    "bytes": 994264,
+    "sha256": "71376c370335434a1fad0c3a7edb2cb5ee4e97bf436bc101270322431dcb5391",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-33/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-33/cover.png": {
+    "bytes": 61253,
+    "sha256": "414218833432732638cb036398092abb2a132f05a43a8cade83fdce2bb7288bd",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-33/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-33/modulo-33.pdf": {
+    "bytes": 146581,
+    "sha256": "2767574ab8c3e79a14620ce6428b2232083e32ef3cba4caee65813aa4a96e6f6",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-33/modulo-33.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-34/audio/blocchi.mp3": {
+    "bytes": 526150,
+    "sha256": "aa85bc166536aee7db8bdf6108d5bd84ce884066f054c2fedca3b8efca201d67",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-34/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-34/audio/missione.mp3": {
+    "bytes": 694118,
+    "sha256": "db23ae6641a7760dc184659998880d472083c58a50763aa3b5b86ca58e0210c6",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-34/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-34/audio/palestra.mp3": {
+    "bytes": 298885,
+    "sha256": "6b5874eff741c99ad7adf8b9e6104ecd732f4cea4026dabe82dbfc727e2ab05a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-34/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-34/audio/storia.mp3": {
+    "bytes": 1002362,
+    "sha256": "27eb3d4f0ec88bdbf478636853c6372a50502b180ac0a7fe35719f45a0617b08",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-34/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-34/cover.png": {
+    "bytes": 65802,
+    "sha256": "a824212975fa777cf68b5a69ba456933748bbd49edead2d51642fecfcf98ce7f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-34/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-34/modulo-34.pdf": {
+    "bytes": 142529,
+    "sha256": "bd31ea152567be81a10f6da6477c4374297bbd1493d321da26cc1f44612da4f1",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-34/modulo-34.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-35/audio/blocchi.mp3": {
+    "bytes": 535032,
+    "sha256": "9755a40ecbcbc8c2a2087c4b26a461e3735e95e05192ef14b98538dfb9aa0739",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-35/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-35/audio/missione.mp3": {
+    "bytes": 642134,
+    "sha256": "5853e8c050791e3de86ce892230a47339e1c21f0422be10d604a04d410cde691",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-35/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-35/audio/palestra.mp3": {
+    "bytes": 308028,
+    "sha256": "6c2076944e66f953832059e4ca891e59ad9dccbc48638c081c6a8adb25b4349f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-35/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-35/audio/storia.mp3": {
+    "bytes": 956126,
+    "sha256": "2b0fdad0e8e9fab22eed5b26529b0cefaf16051e12dd44b5c9d591c4db86f3b8",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-35/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-35/cover.png": {
+    "bytes": 60176,
+    "sha256": "394b7a022ee0c4c1ff1445d6aff566f6d48fe510d54004294464061b20fd91a3",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-35/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-35/modulo-35.pdf": {
+    "bytes": 140010,
+    "sha256": "a76e490a7f64b96d4c02e6f4862cab1964342892e5bb829717a4e6033ed11e4c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-35/modulo-35.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-36/audio/blocchi.mp3": {
+    "bytes": 498983,
+    "sha256": "839463ad3e986bf2044d1f098a42eedff1bb0aaccd85fb64ecf11a7180b245ed",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-36/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-36/audio/missione.mp3": {
+    "bytes": 608436,
+    "sha256": "f6366ae43b272336c6f0d663582c82f5b78b2216495b1292dc75b4c479e8ffff",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-36/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-36/audio/palestra.mp3": {
+    "bytes": 300452,
+    "sha256": "5ae2cca277218eb3927f7654470e85d1b4df939e377c4a2905d9bbb0857c4038",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-36/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-36/audio/storia.mp3": {
+    "bytes": 870966,
+    "sha256": "fe5d8d3471e1ad8e4b0e2db2da8accd13b93aed0bfb8af4e9bf05cf622a37be1",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-36/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-36/cover.png": {
+    "bytes": 65017,
+    "sha256": "42b76ea69f3de514c5c2a85aaeb88d963476ab1e05898b04888a8f15503e8626",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-36/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-36/modulo-36.pdf": {
+    "bytes": 143672,
+    "sha256": "c7c4b5458d3d25c6cf53627bee09fae68a9216735f9db41a719e17e11ee19cc3",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-36/modulo-36.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-37/audio/blocchi.mp3": {
+    "bytes": 539995,
+    "sha256": "6ebcc79dfb5d904d85187131a3594d14b947a6451eac3dc44c3cd7f0b107ab67",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-37/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-37/audio/missione.mp3": {
+    "bytes": 610526,
+    "sha256": "f993528b2dc0527643a6adc283df22d480ed556d8c0f57bdfc7fc0ddc6aa566b",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-37/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-37/audio/palestra.mp3": {
+    "bytes": 315603,
+    "sha256": "1a3df4d8d82cb44d7d99776583bbe55d39e9f4f08b5139efe9c7491ff9592c6b",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-37/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-37/audio/storia.mp3": {
+    "bytes": 856860,
+    "sha256": "a2551a9ca9dee43d4712f611631150a5e72ff7b3a744d550f13df146bb59aa5c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-37/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-37/cover.png": {
+    "bytes": 68716,
+    "sha256": "b9191bb1516bd226acefaf016817dca1fbaad1c29216ccab5075f7a6291b931f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-37/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-37/modulo-37.pdf": {
+    "bytes": 145251,
+    "sha256": "9d05a0efcc53afb33c47e40465eaeb0aeeae38c8a69e37d1182a77d82c6442a8",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-37/modulo-37.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-38/audio/blocchi.mp3": {
+    "bytes": 535554,
+    "sha256": "04f599f2be4790b2c2354c6330729e8715153a824d339b96eaeef59817d7a706",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-38/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-38/audio/missione.mp3": {
+    "bytes": 620191,
+    "sha256": "774ed457b4329a44630b4532e181027371f90b363c8ed22b3a372fb20d7af982",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-38/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-38/audio/palestra.mp3": {
+    "bytes": 345122,
+    "sha256": "4228ac24630e42643f9fbca3e4a0d65e246549d9ba0ee0aa89f9e037d412cb76",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-38/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-38/audio/storia.mp3": {
+    "bytes": 838052,
+    "sha256": "48dbe10cc7e41434a7be8363ac9b9ff37d37510b979b2c01da01b3ddd1471533",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-38/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-38/cover.png": {
+    "bytes": 57670,
+    "sha256": "804265677b8328b2de881deb09d575d971135f9c343b879ecfd9aed80401bfd2",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-38/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-38/modulo-38.pdf": {
+    "bytes": 140302,
+    "sha256": "342fc64d1ff4474d77344c218b73d970b1a0ccf7974d97c0500d3cd02b79b9bd",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-38/modulo-38.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-39/audio/blocchi.mp3": {
+    "bytes": 509432,
+    "sha256": "0baad6be5832cebd77124dd0d9a861e6c871411c20a66b52c3a450069f1a4f26",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-39/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-39/audio/missione.mp3": {
+    "bytes": 616534,
+    "sha256": "81ad9e3aa0f0a90bb3728d28c818dd1a06260b1babba325b5503ea6e52934c4d",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-39/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-39/audio/palestra.mp3": {
+    "bytes": 280599,
+    "sha256": "0fe4cf7a32a7c63d5310e6ef96fde288b84e7ef7d8e7b1dedb4779aebb98ac5c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-39/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-39/audio/storia.mp3": {
+    "bytes": 941758,
+    "sha256": "b7a6e17c8b7d377f184c507946578e1ff4da01d3ac11d964e4e773e266e5987a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-39/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-39/cover.png": {
+    "bytes": 56440,
+    "sha256": "8b21530974e19c31ec804d992183ef02955ea64cee22b973e4c72311ad8e257d",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-39/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-39/modulo-39.pdf": {
+    "bytes": 130088,
+    "sha256": "fea129ef589833d7466dca98f2cd9034803f9b160cdd5bb810b5255ec3450810",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-39/modulo-39.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-40/audio/blocchi.mp3": {
+    "bytes": 547048,
+    "sha256": "1f4ef37e372a772b2abce0bcbc268b67f380e0226343056a6c9ae41d8a971883",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-40/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-40/audio/missione.mp3": {
+    "bytes": 615750,
+    "sha256": "821d02dce47db99a033f3892da9f74def933f1384c6ab6a0be6ff4e68b6e704a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-40/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-40/audio/palestra.mp3": {
+    "bytes": 336240,
+    "sha256": "b4d1197257a59a29aa0494ab1796ccccc5228ceb88e6a2d165e2d7da65261703",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-40/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-40/audio/storia.mp3": {
+    "bytes": 982509,
+    "sha256": "008b452faf7846253bf27587a45725fe3ce5993cc20411b0d7674e303eb2c4dc",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-40/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-40/cover.png": {
+    "bytes": 65226,
+    "sha256": "29f486dadfe6aac79aae624d918beb00cf20ed4f1980546bd23bba01b70d3af8",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-40/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-40/modulo-40.pdf": {
+    "bytes": 152014,
+    "sha256": "d95419ca7c5929fcf0ea7fe7ab50a151c6e27cde8e40189ddc69e4ae5ee70e13",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-40/modulo-40.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-41/audio/blocchi.mp3": {
+    "bytes": 563244,
+    "sha256": "08c314a793a9728bbeb7543ccd0af6b2da0e49016927344e521ba700194f3820",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-41/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-41/audio/missione.mp3": {
+    "bytes": 668779,
+    "sha256": "09e18c754c06f8f48b9f2f5ef68679de3e4b74a1402cb6a85690f0475befe8d8",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-41/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-41/audio/palestra.mp3": {
+    "bytes": 327358,
+    "sha256": "ab18393b2e075c7592f8f0c42139cc7598fdf26ee17820ac54acdaccfa92def3",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-41/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-41/audio/storia.mp3": {
+    "bytes": 898134,
+    "sha256": "f1b982cf8b76b000b7ffde6afb3081f0b3e63a2e926f07e67a9846c860bb4185",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-41/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-41/cover.png": {
+    "bytes": 65640,
+    "sha256": "09aaa5ff48d28cad2ea2273cea614c04ae760f0ea032b6f83a8274ebc63d0e6f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-41/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-41/modulo-41.pdf": {
+    "bytes": 147523,
+    "sha256": "d5d0beba7b5216971efe8821956e787eb7886bc48b138c5be1ed53ddd67dcdc3",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-41/modulo-41.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-42/audio/blocchi.mp3": {
+    "bytes": 540518,
+    "sha256": "bc115bcfe34de85ac9f16ad58820eb4ab100f29f59696fcfcc102f0737551a5a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-42/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-42/audio/missione.mp3": {
+    "bytes": 646052,
+    "sha256": "d3517a7b16b968aeb199a3d4e28fe97a14d496751e0e882b00984064691700e2",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-42/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-42/audio/palestra.mp3": {
+    "bytes": 304632,
+    "sha256": "f8ed1c3f81be2bf38561c3b78ca089d09b79a9f5d97692be3ff3810fe3105321",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-42/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-42/audio/storia.mp3": {
+    "bytes": 787113,
+    "sha256": "d4a3173fcf3c0555c35376c87ed8f77f63e5b4e129f71cdaf41a52865bc8bea9",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-42/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-42/cover.png": {
+    "bytes": 61727,
+    "sha256": "56e6278d237fffc074222542c97643be792271ab81795b5bab8a3f9cac3f2eca",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-42/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-42/modulo-42.pdf": {
+    "bytes": 141945,
+    "sha256": "d230020fda7fd2a009707422ee6cf72ab99ea08d834723d044f44793efb87352",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-42/modulo-42.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-43/audio/blocchi.mp3": {
+    "bytes": 548877,
+    "sha256": "748c0219f032a5b78393b173de4051721538dc85c9a0562a0ae00ac301d1e0c6",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-43/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-43/audio/missione.mp3": {
+    "bytes": 628811,
+    "sha256": "4d722c377ba61817a715d255198ac73005a959662c80a55627ceb9ab00b10be6",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-43/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-43/audio/palestra.mp3": {
+    "bytes": 336501,
+    "sha256": "d9323dcbcea3f1d91efd19e1c4dc98d22b50ef78053074b2bb8653f16bd16d78",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-43/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-43/audio/storia.mp3": {
+    "bytes": 916942,
+    "sha256": "4c4236909bc6aa1b5d9c4e15463342f97f5f8fc446f8e160d1cf954e3da2edcb",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-43/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-43/cover.png": {
+    "bytes": 61395,
+    "sha256": "668e9af52c663438c0075826009a402ea77069a2b9f1a553c0beccd0baaea7ea",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-43/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-43/modulo-43.pdf": {
+    "bytes": 143875,
+    "sha256": "b0093fdaf7d833bb0db7d31cfaef2fe1427e57e48d62a162da4eab371c52bc03",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-43/modulo-43.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-44/audio/blocchi.mp3": {
+    "bytes": 501073,
+    "sha256": "7e133e852643afe80978b2f068f03ba609983b1bcb331577c8be110eb5ed589f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-44/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-44/audio/missione.mp3": {
+    "bytes": 640305,
+    "sha256": "ef533a320e03e36e7d776a67349be18aa2e4f85fb0a2a0c1782fb7d29a39f2cb",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-44/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-44/audio/palestra.mp3": {
+    "bytes": 311424,
+    "sha256": "835ac669d28fb2c922ca4eb9a5a13e65dc755130f4a05dfc67df47ba8f1194fb",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-44/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-44/audio/storia.mp3": {
+    "bytes": 890558,
+    "sha256": "cfd74a3f73d873760b7e7e8f1b94132d3f25d447ce5a874f96e4199fd481825c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-44/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-44/cover.png": {
+    "bytes": 66653,
+    "sha256": "6b0eaf1cc9f827d5e0ce183bcb8fa846b0716003355d620b6925c8e4b59a94aa",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-44/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-44/modulo-44.pdf": {
+    "bytes": 152806,
+    "sha256": "8c10f5263cf0ab681b528d46ab1e75bf5687aae9291429f75f0c4d47730ab1cb",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-44/modulo-44.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-45/audio/blocchi.mp3": {
+    "bytes": 580746,
+    "sha256": "16bffb1d52c7d18d04b6f7f86d3e35b626cb03b7bb0b7c9104e3771ab2200a4d",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-45/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-45/audio/missione.mp3": {
+    "bytes": 645269,
+    "sha256": "a6ffe28e306a86e24df804d2495dc40d475f3374d3694d395d26a5d706cbe872",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-45/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-45/audio/palestra.mp3": {
+    "bytes": 339636,
+    "sha256": "780fd6fa7f5d696f45a2284b0528aa45c303aaafdab801f93f695419d6d12fcb",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-45/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-45/audio/storia.mp3": {
+    "bytes": 860518,
+    "sha256": "f71ba8a2f6a057fca0b66714c274b5ff99ec477580f9ce8a649356a017c32c4d",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-45/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-45/cover.png": {
+    "bytes": 62938,
+    "sha256": "7e0ff05de08b081f30b7c12cd2e87402dd8930ccff25eef3ed5add14b6aa5dec",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-45/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-45/modulo-45.pdf": {
+    "bytes": 144525,
+    "sha256": "4afd2f279b7aed555f70f63a551cfd70280090d58bc76eb9fc7c716772507daa",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-45/modulo-45.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-46/audio/blocchi.mp3": {
+    "bytes": 552273,
+    "sha256": "5a766d9e2c813ece37e23443bf9d7bdb13bc450e4379b89f39193104f7060212",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-46/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-46/audio/missione.mp3": {
+    "bytes": 673742,
+    "sha256": "799522fb9ef03ab64ec60e27a099729c8de11cda495f4e53434633d781d11849",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-46/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-46/audio/palestra.mp3": {
+    "bytes": 351913,
+    "sha256": "0fb61409522d87cbce3f259ba44e859b10a36e3946a0ecb2601a4ebcd9b9568e",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-46/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-46/audio/storia.mp3": {
+    "bytes": 860256,
+    "sha256": "ffa22ddf88b839acb94e8e7175a3425dadd2a9cd7c7ee214340726d93f95ee68",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-46/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-46/cover.png": {
+    "bytes": 75820,
+    "sha256": "77156e82db4a05b05e9cd4d4b6b7d8fc111184c9d718ab797e38da8710774b77",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-46/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-46/modulo-46.pdf": {
+    "bytes": 151642,
+    "sha256": "087d8a9c15b4edae054719dd362e9ddba867dcc2c3aaed22255fd98b43c3c472",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-46/modulo-46.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-47/audio/blocchi.mp3": {
+    "bytes": 511783,
+    "sha256": "9195d184e99792c8b60d24aafaafc8f041e39411067cb886f484a75f89e16346",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-47/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-47/audio/missione.mp3": {
+    "bytes": 668779,
+    "sha256": "d194368415e6cc1be1cabd121fcf14b16b2265111d044042c108867fced9c07f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-47/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-47/audio/palestra.mp3": {
+    "bytes": 317432,
+    "sha256": "d1298834529a950bef8094745e6d7c71511347777f3a82727891f3defdd64262",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-47/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-47/audio/storia.mp3": {
+    "bytes": 836485,
+    "sha256": "a9844fc3903f88e64b9ef4d7ca334f7c9b7180789cb737765b5b06852e555c9f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-47/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-47/cover.png": {
+    "bytes": 64451,
+    "sha256": "663aa87f7f7521b685395b726f84ec817c0aa9dc67c341e5e162b1ee9e314e95",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-47/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-47/modulo-47.pdf": {
+    "bytes": 146114,
+    "sha256": "26c9f97d7fde1eb82920346f10553ac66fbdc99aacc73bb99fa186ed2480a573",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-47/modulo-47.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-48/audio/blocchi.mp3": {
+    "bytes": 554101,
+    "sha256": "af82665b7cab891a562f164eb37fc1283db10dbaf80e618131abcf5491bfe199",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-48/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-48/audio/missione.mp3": {
+    "bytes": 626199,
+    "sha256": "9df5924361b1ab70d5391c72043587d97f1a5c7fa6369a7d4fd058ce193221ad",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-48/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-48/audio/palestra.mp3": {
+    "bytes": 310901,
+    "sha256": "c24f823d02cf1ba3620406df1e9dff4d5cc0b299ee2a555b0da4861b02e0a743",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-48/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-48/audio/storia.mp3": {
+    "bytes": 917464,
+    "sha256": "32cad650695afeea77dcc36e55ac011e11758404bd78fbe1200d7b512d54a469",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-48/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-48/cover.png": {
+    "bytes": 62348,
+    "sha256": "a18bcd3b757c1e1d7d5d0d520346318c6c2b6a8407a0aae47f0f940e6bcadee3",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-48/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-48/modulo-48.pdf": {
+    "bytes": 135426,
+    "sha256": "3f99dc8caf75ee0da98cb9dae1671a07d0ae04c979f36d6dbc5871f47078eb0a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-48/modulo-48.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-49/audio/blocchi.mp3": {
+    "bytes": 613660,
+    "sha256": "5e9e7bdac39f30e69b9c548716ee0baefa4ee45a95e1092d1291d0339b3ed2d0",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-49/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-49/audio/missione.mp3": {
+    "bytes": 663032,
+    "sha256": "a6e4db28ae060a6d14a8150959610229a6c6c6cde2662207f3225ed98ab50da7",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-49/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-49/audio/palestra.mp3": {
+    "bytes": 343293,
+    "sha256": "38f1d48b686ae545668bdbaaf2bf207aed5001d0f904358bc0ea5ab94b699fcb",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-49/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-49/audio/storia.mp3": {
+    "bytes": 982771,
+    "sha256": "853e588ac885c62d2c14c06962071d4068f1e657bbff943106542203a4cb5de8",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-49/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-49/cover.png": {
+    "bytes": 71152,
+    "sha256": "a11394be6141364e05056e12b455166b1cff6409304c41b34548a8b1e991c50d",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-49/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-49/modulo-49.pdf": {
+    "bytes": 149708,
+    "sha256": "0258f6e1f473f6c0799c5e39f4f209bf1846e2e468a3b91323f5c69e020a19e2",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-49/modulo-49.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-50/audio/blocchi.mp3": {
+    "bytes": 593285,
+    "sha256": "3131412de6e6d2057a6993d045e36f4bd18fc0b16d8f5fc6a9b4023f6ff6764d",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-50/audio/blocchi.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-50/audio/missione.mp3": {
+    "bytes": 816371,
+    "sha256": "c32e1969af40101071f4eace852aabbc1fd788e235797ed8148e2aebd8561740",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-50/audio/missione.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-50/audio/palestra.mp3": {
+    "bytes": 371766,
+    "sha256": "9af556c53cf9e57a9a7de9b7405b850bfff8f3a17576c8e0ef5624e64da5dd9a",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-50/audio/palestra.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-50/audio/storia.mp3": {
+    "bytes": 1080730,
+    "sha256": "e40938924657db40d5f7ac9b829ecdfcfdb959b7b8e74830379d9e2bed8f8d95",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-50/audio/storia.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-50/cover.png": {
+    "bytes": 64353,
+    "sha256": "be55d833cb4998c246e41222fb88b5a3c30b988fa02195679917a3b73bca9175",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-50/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-50/modulo-50.pdf": {
+    "bytes": 150529,
+    "sha256": "10c59226a988232a17897ebe4bed27d190a2bbf4f28c7991af6431276bc77d09",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-50/modulo-50.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-51/cover.png": {
+    "bytes": 58420,
+    "sha256": "49dd3afccc2f0438d532d3fe9714b8226609d081b73fbc608cf337f0360cfedd",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-51/cover.png"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/modulo-51/modulo-51.pdf": {
+    "bytes": 209353,
+    "sha256": "b5728a266ecb0e2f116e6aaecea3d8de263386ca71925e66961d13a27a7a74b1",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/modulo-51/modulo-51.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-05/ascolto-01.mp3": {
+    "bytes": 55424,
+    "sha256": "7c94b6e60bfee76966c3f60c434f9e41493636f8ad094005e0d4bec9eea369d8",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-05/ascolto-01.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-05/ascolto-02.mp3": {
+    "bytes": 46542,
+    "sha256": "7a1cfee9137464cee3d167d0e1e13c269acb642923afc3cdc11550a8d96c1d4b",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-05/ascolto-02.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-05/ascolto-03.mp3": {
+    "bytes": 42362,
+    "sha256": "6323e5c5052d7811fb6564d0412b24f384db552c79d7a86332334ecad5e026b8",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-05/ascolto-03.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-05/verifica-05.pdf": {
+    "bytes": 55687,
+    "sha256": "f9940c58656887b5e0aad803e1e5c9832ee753d8672b3a9562af9b476c179a4e",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-05/verifica-05.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-10/ascolto-01.mp3": {
+    "bytes": 48109,
+    "sha256": "b5c4ce5419307267b72d7007da5aee58788109b86cff85cfdc468e37dc0fbdf5",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-10/ascolto-01.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-10/ascolto-02.mp3": {
+    "bytes": 37138,
+    "sha256": "8b34f5a03984b6212b80ba398517c29377a14a5c31db6699acf1840d45cea6a6",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-10/ascolto-02.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-10/ascolto-03.mp3": {
+    "bytes": 40534,
+    "sha256": "e86ca6738718f9ba2ce55575dda1719d67a8ec76682be93abccb23845a9b035b",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-10/ascolto-03.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-10/verifica-10.pdf": {
+    "bytes": 55664,
+    "sha256": "ead9c58e1a0b135d5c9b8d8c3fd28d9eb9613d35af3c18767b705a2af8698044",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-10/verifica-10.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-15/ascolto-01.mp3": {
+    "bytes": 50460,
+    "sha256": "24fc6d2a4fbb8c3ff2fff43d64dbd3788bda93efb00a4d633709b888375dbf3f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-15/ascolto-01.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-15/ascolto-02.mp3": {
+    "bytes": 45497,
+    "sha256": "ab41355ac2a3fedbf973f70720ea6508094cde412fe76d3329444c75eec0d936",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-15/ascolto-02.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-15/ascolto-03.mp3": {
+    "bytes": 39489,
+    "sha256": "240bf2b2a830a1d17d46b50c2f4c8eb0c0d08b3a70472fd8449ede98c2a8e637",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-15/ascolto-03.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-15/verifica-15.pdf": {
+    "bytes": 55983,
+    "sha256": "db6044b793504bf15bbc3834193d883284fa0d63f5c781394ab2adf05835666c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-15/verifica-15.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-20/ascolto-01.mp3": {
+    "bytes": 42624,
+    "sha256": "79cf128e44a45d790468a05c4fbef6c6116fa3247a26245b7881441e0eb23283",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-20/ascolto-01.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-20/ascolto-02.mp3": {
+    "bytes": 55685,
+    "sha256": "9b3433317cf02abd018ce85313cc7dd9e3354a92440907264a585a7912610308",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-20/ascolto-02.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-20/ascolto-03.mp3": {
+    "bytes": 41056,
+    "sha256": "9bd85a1eb6bf22c5eb9ef689fa31b3bd45fa307f2c994ef0fd6063df36dd0df9",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-20/ascolto-03.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-20/verifica-20.pdf": {
+    "bytes": 55663,
+    "sha256": "d4cacac62ceebd2b9c0f24e5525f8aae0441f399ef97701f91dbf37286318d74",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-20/verifica-20.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-25/ascolto-01.mp3": {
+    "bytes": 45758,
+    "sha256": "4f32e018c518175dfac4be58d6879cb0b1263de6784ef0049c7d26f98729dc95",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-25/ascolto-01.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-25/ascolto-02.mp3": {
+    "bytes": 38444,
+    "sha256": "f1744a2f73c7a6cb2e05ea43b18d858179773bf121d1718a812903b6b1e64a23",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-25/ascolto-02.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-25/ascolto-03.mp3": {
+    "bytes": 34787,
+    "sha256": "bfd8c6c63772d8a05e4c6db86e230cefc24e8bf72c53363f232da2d786666b6c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-25/ascolto-03.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-25/verifica-25.pdf": {
+    "bytes": 55809,
+    "sha256": "4e57412f907957c22b2da391571aeda4e012b229f9df117fe2930b8123598408",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-25/verifica-25.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-30/ascolto-01.mp3": {
+    "bytes": 47848,
+    "sha256": "5c8ce57ba19fac57284ce6fd57a42e2c26ec7cfc8ae43183c796fb9c179a3a3f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-30/ascolto-01.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-30/ascolto-02.mp3": {
+    "bytes": 45758,
+    "sha256": "dec79555af5364e7b3bb81b17237885c53940c3816ce8bb0292469e7b326a936",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-30/ascolto-02.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-30/ascolto-03.mp3": {
+    "bytes": 46803,
+    "sha256": "ac0041bace56d10514b507ba7d912350c7d72a90352e720d17a56f40cb257db7",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-30/ascolto-03.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-30/verifica-30.pdf": {
+    "bytes": 55959,
+    "sha256": "5bc17d38c011418f767940d515e977c65315f700f7a3c7c10c432640a120269f",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-30/verifica-30.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-35/ascolto-01.mp3": {
+    "bytes": 47848,
+    "sha256": "0eda20bed6b76a51846a22444bb2bf0ddd595544fcaf660487d2874f1f764ed0",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-35/ascolto-01.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-35/ascolto-02.mp3": {
+    "bytes": 48109,
+    "sha256": "9f396b7ea779ee0789509b1b5a066a593034341a6e78b6df0c2752df3bd4ac8d",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-35/ascolto-02.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-35/ascolto-03.mp3": {
+    "bytes": 41840,
+    "sha256": "95bec9bb8c9451c5043d19b6f5eac3eced008803f3ec564e7aa7be5719ec6d94",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-35/ascolto-03.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-35/verifica-35.pdf": {
+    "bytes": 56039,
+    "sha256": "8f98d359558418893a47ba5dda67515f6858dee3e3bc7ee59321e882ef42c6f3",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-35/verifica-35.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-40/ascolto-01.mp3": {
+    "bytes": 41579,
+    "sha256": "756564c645a4e9ba35efa7c44f4b484ef97fe1fa218ce4dbf59ffc7d6cd1e997",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-40/ascolto-01.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-40/ascolto-02.mp3": {
+    "bytes": 46020,
+    "sha256": "dce7931c779afca5b5bd9eda4ed3878e2ad18646f293bf484c0d13fc6f339062",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-40/ascolto-02.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-40/ascolto-03.mp3": {
+    "bytes": 45497,
+    "sha256": "a5ac0a96065f14820ae2b4adc68305701829399507510100ed08266421dec1b6",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-40/ascolto-03.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-40/verifica-40.pdf": {
+    "bytes": 55665,
+    "sha256": "c8021d4a7a81614b864bda0de262a64d38cc5e29e1745780a352fffcab4400e7",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-40/verifica-40.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-45/ascolto-01.mp3": {
+    "bytes": 46020,
+    "sha256": "7e4097ff91f726f780f429f52bcd2c79fabd784cbf4799b4bf095e31d6b2d7fa",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-45/ascolto-01.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-45/ascolto-02.mp3": {
+    "bytes": 39228,
+    "sha256": "6705879ebf9514d41845b9a3a950057dfafadd29f149a7a11ed774fd04b0d687",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-45/ascolto-02.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-45/ascolto-03.mp3": {
+    "bytes": 40273,
+    "sha256": "2cf8d2727d2eaf2f4a27cdff3efe7a25bb0daf6c36843e9a76e37f08841698b3",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-45/ascolto-03.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-45/verifica-45.pdf": {
+    "bytes": 55931,
+    "sha256": "58d31a6262af2f49976664a92b55a2a1b97751de9284b7f46fa92ac7dcbef7b2",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-45/verifica-45.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-50/ascolto-01.mp3": {
+    "bytes": 46020,
+    "sha256": "4b3b5ef22273501b34ba3ddc7bc2e34c47f7050c83506cba7032bde905ddc767",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-50/ascolto-01.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-50/ascolto-02.mp3": {
+    "bytes": 54901,
+    "sha256": "4fc4b1c0dd8fc45e8b40dba0cd6483089c8ab00264b88930b1af731673900615",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-50/ascolto-02.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-50/ascolto-03.mp3": {
+    "bytes": 42362,
+    "sha256": "2740ca36c41e37b2b7413e8d7cc9f81d623022b635db938c3c309be35a888644",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-50/ascolto-03.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-50/verifica-50.pdf": {
+    "bytes": 55751,
+    "sha256": "ebf6869dea3abec464b9fcd2899cbd867acc33638c1e0bade97daddc623eafa3",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-50/verifica-50.pdf"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-finale/ascolto-01.mp3": {
+    "bytes": 71097,
+    "sha256": "451ae6d107af7ccef565cea7673974dc7629cd6f9a06dc00158bc7456b2652f3",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-finale/ascolto-01.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-finale/ascolto-02.mp3": {
+    "bytes": 54379,
+    "sha256": "8179d303cdb3bb91a86ba7b42fc162b885cdc19388a0ff3a2c99a7e6a96143de",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-finale/ascolto-02.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-finale/ascolto-03.mp3": {
+    "bytes": 58297,
+    "sha256": "6251082665bfd75363202ab2fe9864a9b4458cea2c46c44630ca9641c1fd1f2c",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-finale/ascolto-03.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-finale/ascolto-04.mp3": {
+    "bytes": 45497,
+    "sha256": "d302083edd3944f65dc9fefa1f562fc4c36c75622dfd18182d18d65276ec1e9e",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-finale/ascolto-04.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-finale/ascolto-05.mp3": {
+    "bytes": 52550,
+    "sha256": "dc73494af1dcfdf19d36225a202d4d228e6b6f3ebfbf57bbaeca993cdd0f49f7",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-finale/ascolto-05.mp3"
+  },
+  "/Languages/portuguese/o-brasil-de-bicicleta/verifica-finale/verifica-finale.pdf": {
+    "bytes": 57073,
+    "sha256": "aa7afba8d63b1910eacb4c71c2b89cf727102d79a4bb814f6e5ab441f62db9b9",
+    "url": "/Languages-Media-Portuguese/v1/o-brasil-de-bicicleta/verifica-finale/verifica-finale.pdf"
+  }
+}

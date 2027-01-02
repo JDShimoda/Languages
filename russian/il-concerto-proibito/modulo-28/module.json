@@ -1,0 +1,12 @@
+{
+  "title_native": "Комнаты на две ночи",
+  "title_it": "Camere Per Due Notti",
+  "level": "A2",
+  "module": 28,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_native": "Условия концерта",
+  "title_it": "Le Condizioni Del Concerto",
+  "level": "A2",
+  "module": 4,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

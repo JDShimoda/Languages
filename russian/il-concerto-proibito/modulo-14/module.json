@@ -1,0 +1,12 @@
+{
+  "title_native": "У отца Анны",
+  "title_it": "Dal Padre Di Anna",
+  "level": "A2",
+  "module": 14,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

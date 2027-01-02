@@ -1,0 +1,12 @@
+{
+  "title_native": "Весенний вечер",
+  "title_it": "La Sera Di Primavera",
+  "level": "A2",
+  "module": 1,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

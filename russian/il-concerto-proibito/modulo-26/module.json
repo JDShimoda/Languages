@@ -1,0 +1,12 @@
+{
+  "title_native": "Сколько это стоит?",
+  "title_it": "Quanto Costa?",
+  "level": "A2",
+  "module": 26,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

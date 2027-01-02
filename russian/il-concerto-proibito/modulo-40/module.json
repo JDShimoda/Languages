@@ -1,0 +1,12 @@
+{
+  "title_native": "Общий вечер",
+  "title_it": "Una Serata Insieme",
+  "level": "A2",
+  "module": 40,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

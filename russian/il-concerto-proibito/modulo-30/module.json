@@ -1,0 +1,12 @@
+{
+  "title_native": "Дорога на Волгу",
+  "title_it": "La Strada Verso Il Volga",
+  "level": "A2",
+  "module": 30,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

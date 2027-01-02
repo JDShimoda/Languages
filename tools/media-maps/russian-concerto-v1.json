@@ -1,0 +1,1587 @@
+{
+  "/Languages/russian/il-concerto-proibito/Il_Concerto_Proibito_Moduli_01-20.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/Il_Concerto_Proibito_Moduli_01-20.pdf",
+    "sha256": "bc5b111f2eb9cf91f88a24b7fbf0ce1e973cdf1fc5bd06f8f76c9bf1ab3684c0",
+    "bytes": 3521677
+  },
+  "/Languages/russian/il-concerto-proibito/Il_Concerto_Proibito_Moduli_21-50.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/Il_Concerto_Proibito_Moduli_21-50.pdf",
+    "sha256": "9cea2b0eb20d3f19c759c2b5aced4ca06e4f5c0b2796ef5770b8046ca9d4d64b",
+    "bytes": 5569268
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-01/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-01/audio/blocchi.mp3",
+    "sha256": "f6b22afcf6cfed71148663f2fa511e443b66e23803b8683e53f00df9b7523133",
+    "bytes": 343606
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-01/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-01/audio/missione.mp3",
+    "sha256": "76c40593b0dbc3f7e1e355478cb1e0d2acb5c1578269d5f99b90aef7c4f8b987",
+    "bytes": 99099
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-01/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-01/audio/palestra.mp3",
+    "sha256": "2a3e3ef735b2c88eed5f9dddf4a9ef52bbb3239bb38cbaccd9537cd0549b281f",
+    "bytes": 295645
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-01/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-01/audio/storia.mp3",
+    "sha256": "c86de49a332c2baaee041e2753c937a45dbbf0c8791940926613969dc4783540",
+    "bytes": 966991
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-01/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-01/cover.png",
+    "sha256": "ec31b6751cea15cf29dbab69cdd3fc0c56f2f52eff8e02cbd6a57032f23ed462",
+    "bytes": 21007
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-01/modulo-01.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-01/modulo-01.pdf",
+    "sha256": "a7bbc454ac5266cd904f91e6102c883e1d3e4d4d41b78a895b2dc33d35ffcb86",
+    "bytes": 253135
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-02/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-02/audio/blocchi.mp3",
+    "sha256": "d890eba7515da74a44b23623d61ff87f88ed05ca3023604f689a567b83c0636e",
+    "bytes": 320409
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-02/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-02/audio/missione.mp3",
+    "sha256": "614312b43a318b9b7ddc6a71b03b873cd7f374f824a922662f2f7cdc258d371d",
+    "bytes": 89486
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-02/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-02/audio/palestra.mp3",
+    "sha256": "5d75ff48da048ed9ed4f9afeb7b90a9b08f8f1a367509cb718fb57ae01a6659f",
+    "bytes": 279972
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-02/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-02/audio/storia.mp3",
+    "sha256": "a725b6229eb339f2e1a477584efc9ff47eb5143fad53c7fb32cfb048ba921478",
+    "bytes": 1027177
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-02/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-02/cover.png",
+    "sha256": "aa32ad580f4a115859efd3776cb992c0c165b3e4217c9390037bdb541cdc230b",
+    "bytes": 16413
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-02/modulo-02.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-02/modulo-02.pdf",
+    "sha256": "27161ac71a26bd6b5e6f62392d0f608a2267e1b8972b82f244d49ff96e66054b",
+    "bytes": 223092
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-03/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-03/audio/blocchi.mp3",
+    "sha256": "0ce096cf4b96f7309c9bb507b49b04e4def15395fad6b653ac81d7d91e64e33b",
+    "bytes": 331381
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-03/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-03/audio/missione.mp3",
+    "sha256": "29e88ac97f4ef91301e9b5f437d2629815270e12811e7a7f1e75a639d5ebd372",
+    "bytes": 94083
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-03/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-03/audio/palestra.mp3",
+    "sha256": "b3477be2178d5b380d7216c77b9bd440aed96eba42f86db359c279e134fd5e9e",
+    "bytes": 286555
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-03/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-03/audio/storia.mp3",
+    "sha256": "0839fbf67671dee13c9e984f62e8627970df1c45ddd7ceb7d954a8d394c980fa",
+    "bytes": 1027804
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-03/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-03/cover.png",
+    "sha256": "7e9d3c0cf3a20a9c92133b061a7dfadea67b2b1c7faf70a14d2840782e2d8157",
+    "bytes": 36665
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-03/modulo-03.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-03/modulo-03.pdf",
+    "sha256": "d55ed12a4b7d8b4b7a3b34a6701e5047643df498bb4f3147330ad3965216e427",
+    "bytes": 433954
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-04/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-04/audio/blocchi.mp3",
+    "sha256": "48607690e379ef144ea3077980080c8772cb7d2ee6946ce92ba172d086617016",
+    "bytes": 330440
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-04/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-04/audio/missione.mp3",
+    "sha256": "397dba87a907a9f70509a9c28638cdfe2326664e71c0e1a6784a3c6362e403d2",
+    "bytes": 94292
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-04/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-04/audio/palestra.mp3",
+    "sha256": "48e634205cbee0ae4f1fc89b9b8c30eb3b17aec44a628426149dc813338878b5",
+    "bytes": 286868
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-04/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-04/audio/storia.mp3",
+    "sha256": "f1321174d3994e33f326a0743ef9eed6e389a8d8e52b20a640b94213fb5a9470",
+    "bytes": 1002936
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-04/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-04/cover.png",
+    "sha256": "bec042b86038c75b1912a5aac85a8062f05175fe8a2735f82e262d25da06926e",
+    "bytes": 27188
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-04/modulo-04.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-04/modulo-04.pdf",
+    "sha256": "4f36d5f70c95526c1037c477a61eac5b2b904a1ca791f17122d05e6ec8f51c02",
+    "bytes": 328812
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-05/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-05/audio/blocchi.mp3",
+    "sha256": "d92dc611426fa2bf5febcb1b9b5cf2fb705c8daec6d84ba6b7edc54571d4edaf",
+    "bytes": 327619
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-05/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-05/audio/missione.mp3",
+    "sha256": "75aa147c14df28ab0f34bcc7e026dbe55e9e671193b61c2d0256fa973e0bc38d",
+    "bytes": 92829
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-05/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-05/audio/palestra.mp3",
+    "sha256": "3297ae10496a69ef978a2460583f886610864efb5e0c1885a319f671fc589cc7",
+    "bytes": 282793
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-05/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-05/audio/storia.mp3",
+    "sha256": "a57ea0a4ef0f39702877e300dd00fe7b455bc9cd2fd81e1c99dc4d9d290beb7f",
+    "bytes": 925404
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-05/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-05/cover.png",
+    "sha256": "581a1110f2ca3641305a55e6ecdcf6a53f907014e52b8194c35ba7e7c4ef513e",
+    "bytes": 15671
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-05/modulo-05.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-05/modulo-05.pdf",
+    "sha256": "85a07435343c3f17459c464037b4d2adfecdce7526b67dc2ea0b935202885c19",
+    "bytes": 216833
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-06/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-06/audio/blocchi.mp3",
+    "sha256": "1f836472a784e4a3ce78e8c984a81be2e2445189ff446e4db29012fdd52149d1",
+    "bytes": 310378
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-06/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-06/audio/missione.mp3",
+    "sha256": "3ce48c16c4abff4d7049c49f3b4f6252f98766eeb0189342057f57be7afc25be",
+    "bytes": 93665
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-06/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-06/audio/palestra.mp3",
+    "sha256": "0a5c417e6b5d861aef23de299ea1212ff12b17647110be7c8a5895a3573c4eee",
+    "bytes": 269941
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-06/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-06/audio/storia.mp3",
+    "sha256": "671ddbb879447a0c471f511db72aa8233bd4ed0750b718e0466178b1797e278b",
+    "bytes": 823213
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-06/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-06/cover.png",
+    "sha256": "890b21f0460c7e09aede88160e119187b107b3ae9215599a1aae05fb0f9e6bc5",
+    "bytes": 19085
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-06/modulo-06.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-06/modulo-06.pdf",
+    "sha256": "0c6fe301c61faa504bc78ae93961d064467e3d26678a941b15790c40fd7fa734",
+    "bytes": 236808
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-07/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-07/audio/blocchi.mp3",
+    "sha256": "f7cf5c37071303ba3900d57a45cfb66ef439711534ac5962f5dc07684d04cb76",
+    "bytes": 323230
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-07/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-07/audio/missione.mp3",
+    "sha256": "0362e8f175eb2a2a9d335b7b41f77e1dc463c299af3a91aba82804297248514e",
+    "bytes": 102443
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-07/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-07/audio/palestra.mp3",
+    "sha256": "7f6b81b81aeb180dc1e26e9cef6fec05c4b52b609b2172e2d69ff29aa745b2d2",
+    "bytes": 275270
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-07/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-07/audio/storia.mp3",
+    "sha256": "293a0bd379e6ff288358661366814348e358ba5bddb5bb10404dba4472b0a203",
+    "bytes": 857068
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-07/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-07/cover.png",
+    "sha256": "71e6220313fc6ca0b4c62467d60af7ec00bea60b5ffe6af5025e79f133d0b817",
+    "bytes": 39051
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-07/modulo-07.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-07/modulo-07.pdf",
+    "sha256": "97ea672e6e3d5d03a76400415c148456ceddd22800e542f250639d53b6b13ffd",
+    "bytes": 462775
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-08/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-08/audio/blocchi.mp3",
+    "sha256": "8274ac6dee0f7ce23550a12e513e3f8e9d0e4472112b74fe89cdc092e4cc1d71",
+    "bytes": 333262
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-08/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-08/audio/missione.mp3",
+    "sha256": "5c7d67bce88b7ba117151ae2433cc428dc566fa4fc54dda6f822637fd99d77d4",
+    "bytes": 95337
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-08/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-08/audio/palestra.mp3",
+    "sha256": "a9cc0828e9d3eea93f6b62eaf9b4182ea3cc1b9352c5d2bfe84025aa9d1fffb8",
+    "bytes": 281539
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-08/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-08/audio/storia.mp3",
+    "sha256": "9eb518109172f91964dad7a0afb98f3086855df9325ed42bbc91a1714438bbce",
+    "bytes": 784970
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-08/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-08/cover.png",
+    "sha256": "f3b6100e4d8342897e9fbb475724726431113b5b88ebd4cd4ac4e895b9ae9a9e",
+    "bytes": 15428
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-08/modulo-08.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-08/modulo-08.pdf",
+    "sha256": "8caaeae02cd800572988cf5071ff5c9d89eb9c3681438c80fbe98454e1fa47bb",
+    "bytes": 212548
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-09/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-09/audio/blocchi.mp3",
+    "sha256": "d4a6b43c4795f3ad04b018f35319fdd7b4239188cf719d2e7bf8b1708257b5c2",
+    "bytes": 320409
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-09/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-09/audio/missione.mp3",
+    "sha256": "a76f67120ebf94e3b97849949351253cef990608ea05143215e3f528851806dc",
+    "bytes": 89068
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-09/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-09/audio/palestra.mp3",
+    "sha256": "74a4244d4820fd1c96a3a47af278cff937282ee1f2dd2b16fc7436db7187394a",
+    "bytes": 281226
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-09/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-09/audio/storia.mp3",
+    "sha256": "9080d1db07d759c94a0b9eb9c071d0a964fb0946284cc97130ee33af9478ec22",
+    "bytes": 784552
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-09/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-09/cover.png",
+    "sha256": "8f25cd690367a6e06dc423b9528b007b86e0aee5b04f72a44bb74288d48fa7dd",
+    "bytes": 19950
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-09/modulo-09.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-09/modulo-09.pdf",
+    "sha256": "131ac25ac58ec41b68fdc31b01797dc79251afdd4a41b3a0f2e32f9c886315b8",
+    "bytes": 245195
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-10/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-10/audio/blocchi.mp3",
+    "sha256": "f916685b1303936b85a7c301a7b93504e65af928d9c1656b665c5ff10da5147a",
+    "bytes": 345487
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-10/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-10/audio/missione.mp3",
+    "sha256": "8174f7a95d2479de8131e41a189fc53361d65366b4c3add6b04bf16a0d0453c8",
+    "bytes": 102234
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-10/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-10/audio/palestra.mp3",
+    "sha256": "ac9da97b35ed8069240d0d13856fe364340637ff04e71c244361fab14eef097a",
+    "bytes": 298466
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-10/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-10/audio/storia.mp3",
+    "sha256": "bbf031304e36ba2fbeead28cffdbdb8524b58521d593b9d6015761ed4102bbbe",
+    "bytes": 822795
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-10/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-10/cover.png",
+    "sha256": "1b10bd5cf760dd7f5d1fad235649ea14a75f8207c8a0c4fb3a847913644c490c",
+    "bytes": 26647
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-10/modulo-10.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-10/modulo-10.pdf",
+    "sha256": "423c2b27232b1841b27ec7b829acd6f9c326f7551c1320e1817c3abdd0493ae3",
+    "bytes": 317964
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-11/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-11/audio/blocchi.mp3",
+    "sha256": "050fe5f8245a615de2afd4eb6a53038cc16af647068e8163929d100180d79a2c",
+    "bytes": 338590
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-11/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-11/audio/missione.mp3",
+    "sha256": "4bd34122035cce659ceaf03580b79a08039bc08deba4f95d1d393cb2db4ba723",
+    "bytes": 101398
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-11/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-11/audio/palestra.mp3",
+    "sha256": "d6bcef832337d2f38c91bca48debf61db2ed2ad6016371e8b6bfec41ab7a9450",
+    "bytes": 286241
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-11/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-11/audio/storia.mp3",
+    "sha256": "e00b03d3441778510d97b2fabe17e0e4eda89385e8f317c3f8305d44ecff177e",
+    "bytes": 792702
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-11/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-11/cover.png",
+    "sha256": "09ad721df96495594d164937383412dd2e2da36e565e5cca3de2a80dc143374b",
+    "bytes": 32211
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-11/modulo-11.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-11/modulo-11.pdf",
+    "sha256": "aae3b41ababa3edf0a0c334fe10dc0960f643244f37aaf5ce449d540cd4775a0",
+    "bytes": 383686
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-12/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-12/audio/blocchi.mp3",
+    "sha256": "ba39c1d2551002d7e3e31db50bd9b56417ab268769d25bc3af5ec3f290893909",
+    "bytes": 324171
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-12/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-12/audio/missione.mp3",
+    "sha256": "80b86161b62346c133c19bd50c70c1460235f3a4b18f662e47e66ee9c72d2f63",
+    "bytes": 84888
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-12/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-12/audio/palestra.mp3",
+    "sha256": "536aca91ca7f44ccec733d47d8caa70eb1dd23566cf9acdde53a7e7a110d84f6",
+    "bytes": 288122
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-12/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-12/audio/storia.mp3",
+    "sha256": "2a6f26fa4d74a964de81c74c9f5ab32ec0539b2b67fdea4a2fb3430575387763",
+    "bytes": 858113
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-12/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-12/cover.png",
+    "sha256": "98e996e7ecd9bf19eaa24e0025ba27e12d1e9b8944a37d30ee67f5c555e7ea4c",
+    "bytes": 17289
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-12/modulo-12.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-12/modulo-12.pdf",
+    "sha256": "b66d1b0441e9680068aae8a26ca632fec1414b1f8e3dc8edacabc1811508aecc",
+    "bytes": 233769
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-13/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-13/audio/blocchi.mp3",
+    "sha256": "6697e4381ae0e438f657de9e8dacf0e0cad4f4ccbc0ecdfac9341a9f446df1be",
+    "bytes": 295332
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-13/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-13/audio/missione.mp3",
+    "sha256": "d2ac5f9eaf8a7bf0f46115918b74e811dbee60c6293e82b489b576b2d2d41b68",
+    "bytes": 85515
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-13/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-13/audio/palestra.mp3",
+    "sha256": "87e62d838f6437fd1030896cc2afc4b01260a918b9f2c86784211558cfa51f1c",
+    "bytes": 260537
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-13/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-13/audio/storia.mp3",
+    "sha256": "84ea274b983e9d4f18433e01414b0339bb47732041d700c3d9da76b199b0c038",
+    "bytes": 839932
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-13/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-13/cover.png",
+    "sha256": "7b78513ef45047dfe781205e374a5c2e9ab323f5ba73724fb39651c97e48cf74",
+    "bytes": 29463
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-13/modulo-13.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-13/modulo-13.pdf",
+    "sha256": "27e6a54c1d281b40918a80b277d5bbc0f065cd43b80ce7aa365e1e316debfb8b",
+    "bytes": 342956
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-14/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-14/audio/blocchi.mp3",
+    "sha256": "e157494562a6b8fdb62a4adfcfdbd49772746409b224f47f5ef2128abb990df7",
+    "bytes": 316648
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-14/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-14/audio/missione.mp3",
+    "sha256": "07dc6bf47625d14149fd772d64d0937f2e849a07f111bffa13d7431a4bf176cd",
+    "bytes": 94292
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-14/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-14/audio/palestra.mp3",
+    "sha256": "e04e20f55a53490d09dde2080f8d9726319293329f176424a1699a1ff5fcf958",
+    "bytes": 269627
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-14/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-14/audio/storia.mp3",
+    "sha256": "604aafaf317c67fb62fa0ff38f621d8a08b94ee512f0843025f475615467794d",
+    "bytes": 866472
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-14/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-14/cover.png",
+    "sha256": "77badf5409b3686a2223c01158de385fd22328d56fce342b76bc29d48a0fc6d7",
+    "bytes": 19296
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-14/modulo-14.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-14/modulo-14.pdf",
+    "sha256": "987c248515561949119501671997eda428f8582a2f574e58fdfda1481faca9cb",
+    "bytes": 243586
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-15/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-15/audio/blocchi.mp3",
+    "sha256": "1614ed83aa4f19b70c6a2e15b182eee4b7e51decddc734dcf9db0d7c8bcd7cf0",
+    "bytes": 362728
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-15/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-15/audio/missione.mp3",
+    "sha256": "1824f42763d47e7197bb99e46290dc38b0e6cdd07b68372517140628a6c446f0",
+    "bytes": 104741
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-15/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-15/audio/palestra.mp3",
+    "sha256": "32bbba76fbdf7aa3c03f80b82dafa555e3f66458d5bc4417b386233d9c2cb9bc",
+    "bytes": 304109
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-15/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-15/audio/storia.mp3",
+    "sha256": "e35c72abc066cf5004e8019a9ccb39698ed221aefd75fc7046965014314866d5",
+    "bytes": 840976
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-15/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-15/cover.png",
+    "sha256": "ff4421dcd35f344e0e0554ca1e7db627b3c9257a8209faced120cdf1a339aae7",
+    "bytes": 26567
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-15/modulo-15.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-15/modulo-15.pdf",
+    "sha256": "82e1c7752b9b8359c96f46a46afe3e1a004191cc9d9dcc5b589db20baabdeaa4",
+    "bytes": 321169
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-16/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-16/audio/blocchi.mp3",
+    "sha256": "8aa90368e3bd7795a0ac987382e98bbe2d1cd60584cfc3813c96814677e63ea0",
+    "bytes": 371505
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-16/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-16/audio/missione.mp3",
+    "sha256": "dbbfa76bf47d201e2f3d83c17de27b49154475a2f367988737256e7829193ef6",
+    "bytes": 106622
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-16/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-16/audio/palestra.mp3",
+    "sha256": "bcb3f027497c8fed492a23204f677df9781f6fc0574780f0bd84be34ebef6c7d",
+    "bytes": 319782
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-16/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-16/audio/storia.mp3",
+    "sha256": "36b521a55a34d3bee8b8c6001566268a0e28871c9d0a9a8063818911b18023c0",
+    "bytes": 867726
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-16/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-16/cover.png",
+    "sha256": "cabb9ffa1950306fc941e2738d4cc769ed21f727a6281dc90f8b59e571067cfa",
+    "bytes": 26676
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-16/modulo-16.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-16/modulo-16.pdf",
+    "sha256": "a20bc70ded502b6a6294d152a435a78ce6183677158a24a4c0b3d39a69d1d847",
+    "bytes": 337613
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-17/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-17/audio/blocchi.mp3",
+    "sha256": "30bd22460024a7a798f9aeb43eea3a30d4d57ffefe73d1a8c3ca329ae9b92959",
+    "bytes": 333888
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-17/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-17/audio/missione.mp3",
+    "sha256": "3d4a61b86e42c2028df1ad0681a04f3935ea97da8a1c00ffbb04f664db323f7e",
+    "bytes": 98472
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-17/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-17/audio/palestra.mp3",
+    "sha256": "fb6d28a2a030f6e0de469194d605369cbfe27b9d4e59c4d86d54ac1d4fa817a4",
+    "bytes": 279972
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-17/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-17/audio/storia.mp3",
+    "sha256": "84c1adaac6af679a580bc7f345f730248986adf935f8e9275ebe48fb7e3708f3",
+    "bytes": 838678
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-17/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-17/cover.png",
+    "sha256": "dcd400b9ecb0f84fc8a4d5320ca5c7bf894938d6047cb57826d6377ca96ddf3d",
+    "bytes": 26484
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-17/modulo-17.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-17/modulo-17.pdf",
+    "sha256": "51c3e21cf174404235131f12986db22fcfb100c5eb4ce8d26e010d1bd7187ac2",
+    "bytes": 320963
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-18/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-18/audio/blocchi.mp3",
+    "sha256": "8c6b2368e3b6dd103760f833454b610498604ff09071f7588fff95d9cd743d83",
+    "bytes": 309751
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-18/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-18/audio/missione.mp3",
+    "sha256": "a7f07e5d7d9c63e688a45df8e180ed863981f709a5188570141b21d20b7ca8f1",
+    "bytes": 86560
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-18/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-18/audio/palestra.mp3",
+    "sha256": "19dc0aecdc6224590175f7d48cdf252dfc4190959a9898d48cae9dad149b2479",
+    "bytes": 267119
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-18/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-18/audio/storia.mp3",
+    "sha256": "98233e3cfc3808ca01854c319bb3d665e18977ed1af10fd69566112943b7f113",
+    "bytes": 909104
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-18/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-18/cover.png",
+    "sha256": "2ef97aec34542d09b5be138e14a04b6ca55101c74945003e3fe2e3387af373aa",
+    "bytes": 13938
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-18/modulo-18.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-18/modulo-18.pdf",
+    "sha256": "b499656f848acc72ba85b2501d9b609ff4b569a5d54edc89afc6d676677edb30",
+    "bytes": 184810
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-19/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-19/audio/blocchi.mp3",
+    "sha256": "47d30369ef68b3b8c7eebf2427959921d5b26ffa0b7ccd98ba79ec5316d00bf9",
+    "bytes": 382163
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-19/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-19/audio/missione.mp3",
+    "sha256": "39be6182977619081236ce01d25aa5a7aba9d6e7cdbff8af453329b590fe3088",
+    "bytes": 116235
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-19/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-19/audio/palestra.mp3",
+    "sha256": "90d38a5b54e5d83a8984d9bd022fdb1c378c07046596ac3b75543b15b79c6e24",
+    "bytes": 322917
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-19/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-19/audio/storia.mp3",
+    "sha256": "2683babb695ba95a3cc374a6119c7d0c27b1fda41f0d41a0aad37098629e2695",
+    "bytes": 917045
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-19/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-19/cover.png",
+    "sha256": "46f7ac8a2561f3e3fec6d18bc2a4d0437e0ea8ed5f57fc2d9bc3d46e9c78a4c5",
+    "bytes": 34641
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-19/modulo-19.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-19/modulo-19.pdf",
+    "sha256": "2ac9502f13a33ff51abe82129325fe79086ec8e3f5633f176ffaddbbe4f93024",
+    "bytes": 415916
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-20/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-20/audio/blocchi.mp3",
+    "sha256": "7e25e4606772f3f9f4559d8203a076f18b6c50be2fc1a99c0ab734ac4b117870",
+    "bytes": 366803
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-20/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-20/audio/missione.mp3",
+    "sha256": "a049e6273483c18384c21f2d7a545996f159310bb3dff7a3ec7f181231525647",
+    "bytes": 105577
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-20/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-20/audio/palestra.mp3",
+    "sha256": "39fb9bb3005538ca017189ef2e08e5d09dc0a6279e30f5fa42db416d836d0478",
+    "bytes": 314453
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-20/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-20/audio/storia.mp3",
+    "sha256": "5b284518a4a3f9123bf1eeca6c25e8e9385e1679f2fd9c23932033a62a76fb7f",
+    "bytes": 937734
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-20/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-20/cover.png",
+    "sha256": "0d0a5897307cd5b8fed5b27b4dbfd962913ea411fd5c3d8f68aecbdc1667cef1",
+    "bytes": 42157
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-20/modulo-20.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-20/modulo-20.pdf",
+    "sha256": "6dabca56c1f2ad5943fa74aa6cc6ea38bc6a63c5f40a1f8145429b409287d100",
+    "bytes": 516219
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-21/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-21/audio/blocchi.mp3",
+    "sha256": "a0dcd51553b3fdff331feee9d2168fdc211b6abed29c374adea5426031635591",
+    "bytes": 315394
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-21/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-21/audio/missione.mp3",
+    "sha256": "50bdf9120f961182bc92376060e193efc8ad70af8c1f7f8091272e69ed39ad53",
+    "bytes": 100144
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-21/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-21/audio/palestra.mp3",
+    "sha256": "ba5cd2596a5df0341f625c8c53e458ffb9d209f20e51c587bb8a18d8cc526726",
+    "bytes": 274643
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-21/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-21/audio/storia.mp3",
+    "sha256": "0be15f8ceb7e2d0855eb7e0d4494e98078f3b98d221053d9910f0865b74431e4",
+    "bytes": 923523
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-21/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-21/cover.png",
+    "sha256": "06a5dbe4f7b97326dc0e949d65dd7927c572541b0c3f54d87e6ff20fdd89d63b",
+    "bytes": 24658
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-21/modulo-21.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-21/modulo-21.pdf",
+    "sha256": "e7efca2f9de520aa6393304c8ec35d91dd15fc4bf9a7a9d5f97b9a3f8e876aa4",
+    "bytes": 299661
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-22/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-22/audio/blocchi.mp3",
+    "sha256": "3b4f2af6fc00d9ca04e42ccc0ae36cebd686920c0a4d0bc26ad505ed9f985683",
+    "bytes": 287495
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-22/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-22/audio/missione.mp3",
+    "sha256": "0757f82fd5d43fe91c4099f9619703e4bd57bbe3ea881de32c4453a904ebcf2b",
+    "bytes": 86560
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-22/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-22/audio/palestra.mp3",
+    "sha256": "9d7aeb658b1e478a6999f556b4ea473b13a5b89012c3153f7ac26f1fd6ec6418",
+    "bytes": 242982
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-22/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-22/audio/storia.mp3",
+    "sha256": "245d20570c8d0be3f7ce2c0097440062512abd88895894c9d0e251d33cc8412e",
+    "bytes": 1019236
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-22/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-22/cover.png",
+    "sha256": "d88325f0d26e11e76c87f65996c55362822b52be58ca4e7e78895384a171f2dc",
+    "bytes": 15860
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-22/modulo-22.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-22/modulo-22.pdf",
+    "sha256": "5b003b788edf454649e44bf6c4cbb7e764cc97604068eaecfae42cef6cceefdc",
+    "bytes": 221068
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-23/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-23/audio/blocchi.mp3",
+    "sha256": "c99c7aea87036a4356f7b49fbe97bb0ff03d5ba648f1261afe790c6ead5268e2",
+    "bytes": 287808
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-23/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-23/audio/missione.mp3",
+    "sha256": "3fbb08ade7b20dae3702567aa311bcab65b9919ed4f72c91be4bba9c7dda010d",
+    "bytes": 79246
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-23/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-23/audio/palestra.mp3",
+    "sha256": "f3c3b0de894b71e04d1d7c5bec7e7cf436df3d1ae7123b2e5e868274563310ff",
+    "bytes": 256462
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-23/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-23/audio/storia.mp3",
+    "sha256": "1da84ad7e4c6ec452241c248b285c1f0e94af26fb48de42e18194566ae7aabca",
+    "bytes": 954452
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-23/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-23/cover.png",
+    "sha256": "73a611f31522bd90b88c28644c65655faf955619f32eaa490a74d8a58803ea19",
+    "bytes": 19013
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-23/modulo-23.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-23/modulo-23.pdf",
+    "sha256": "6e9fcac1fc98916c959107d580e2a1e6a6669e2e2c867e24b52452709bb8540e",
+    "bytes": 240271
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-24/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-24/audio/blocchi.mp3",
+    "sha256": "b16e9d5844b67e748b726f0c692d4a3b8a9ae7d5c9c6b4c2eafb343134a7b3b2",
+    "bytes": 327306
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-24/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-24/audio/missione.mp3",
+    "sha256": "e286125eeb487269f47dca09089b5ce45906119290659a8fe2fe2631940dcf60",
+    "bytes": 98681
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-24/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-24/audio/palestra.mp3",
+    "sha256": "7b06e50088853709c435055cbf0fe6647b86dfbb3736c86f7322472e248b0093",
+    "bytes": 271508
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-24/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-24/audio/storia.mp3",
+    "sha256": "995802fa2a6f0e780a7ff7de19393957d983932ea997da7f044a28cd691eb7db",
+    "bytes": 916418
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-24/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-24/cover.png",
+    "sha256": "64e85db173e2cf960af2ade66336036637e2a3ccb84cc11d6cd5dd3598fba159",
+    "bytes": 17636
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-24/modulo-24.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-24/modulo-24.pdf",
+    "sha256": "1dc9e984dc9cba6db307426c0403f51e2386efe358089b9f8ec86c1be4ce06ee",
+    "bytes": 232478
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-25/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-25/audio/blocchi.mp3",
+    "sha256": "90e3e26c16247817b03ff67cc4bb7ba386cba6b3b217fecc1bdb4bcaa87d3e0a",
+    "bytes": 287495
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-25/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-25/audio/missione.mp3",
+    "sha256": "88104a12d432cef24375e6eb47d523ace9635dd2e8e308498339564a427e56f8",
+    "bytes": 86351
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-25/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-25/audio/palestra.mp3",
+    "sha256": "598178737ae0f54b8f512ee15b9144c46780a61f4633b9ccbf4dfaf90a91d8d5",
+    "bytes": 253640
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-25/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-25/audio/storia.mp3",
+    "sha256": "8397ff898d807dc3bef8d2a66fd20f3ed029aa0d0ea68bb767e494d38a4d5b84",
+    "bytes": 1028222
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-25/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-25/cover.png",
+    "sha256": "3ae5d630bc1f9b1cf6ab4dbe6c7f3e1daa8e0ef8d87f59d49f5ed0ae6cd2125e",
+    "bytes": 41977
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-25/modulo-25.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-25/modulo-25.pdf",
+    "sha256": "6a272c8812539914f0299c79e2e35708b223ce683a80e0cebb555fb0f847d423",
+    "bytes": 490721
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-26/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-26/audio/blocchi.mp3",
+    "sha256": "c041dfcae0906ca4009ae272ba50c508267199c4ffcb5fa0dd24b6c558aa3bf9",
+    "bytes": 327306
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-26/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-26/audio/missione.mp3",
+    "sha256": "2c4841a51d448f29a2dc304d3151d550059231f7be283ff24ac582829c91a389",
+    "bytes": 94710
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-26/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-26/audio/palestra.mp3",
+    "sha256": "1f1cfacce422ce67891681e5112db98adc099daeb5c988deffa90fe6702736b5",
+    "bytes": 279972
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-26/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-26/audio/storia.mp3",
+    "sha256": "6fb9dbd9bfd99dd568cef2cee731c61f9b8eaaa569408bf1b68cdc2b241b66da",
+    "bytes": 945466
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-26/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-26/cover.png",
+    "sha256": "d4c66af3aa973b2ecabfea87f43bc1ec061b1544ba715fcb53cbe0586d1b5d0e",
+    "bytes": 38984
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-26/modulo-26.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-26/modulo-26.pdf",
+    "sha256": "6a4201feabbeb10c46e147d2bc82e8f42efeadb1d8fdd2475daeb4bb1128497c",
+    "bytes": 481439
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-27/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-27/audio/blocchi.mp3",
+    "sha256": "00a0d5fe1804d80ef7f1578b9ffb73130f88b82e23467e827b83f574757eac42",
+    "bytes": 309438
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-27/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-27/audio/missione.mp3",
+    "sha256": "8f8fb8b57011c3cd5bff8fe52480c302fe27ffad8f215d9b682f0bd218f6aa55",
+    "bytes": 92412
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-27/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-27/audio/palestra.mp3",
+    "sha256": "618c05d6de0c6c9266f5f6e77f462b313177fc67ca8e1608337d14d431f04bc4",
+    "bytes": 265239
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-27/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-27/audio/storia.mp3",
+    "sha256": "9cd4fe8fa9c4a0612409e2f328910c9dc93bfb14e23e5e56533440da3ca376ca",
+    "bytes": 905551
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-27/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-27/cover.png",
+    "sha256": "bbd2b8ee5da2bf65b2239510259cf203875c30b161e56a0ed81801f282539e60",
+    "bytes": 18296
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-27/modulo-27.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-27/modulo-27.pdf",
+    "sha256": "2bc5e4ac204c42d6d8bc5a66ce06d9a3f0cde9eec429c77ab33809aa531ba918",
+    "bytes": 254956
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-28/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-28/audio/blocchi.mp3",
+    "sha256": "fe251ab4a0de20cbfb0af57c83d618cf8e7be82d7ce9e0bc6fea2ee26c0249af",
+    "bytes": 335456
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-28/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-28/audio/missione.mp3",
+    "sha256": "5f32e8dcf27d94992184e7ade6fbf02db6e15fdc8ddb44962b73f9ebdc46f5fa",
+    "bytes": 92203
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-28/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-28/audio/palestra.mp3",
+    "sha256": "5948129dd20bb605b56739d4cf368ec3be79d47ad34d1fbb95a18c5df1f9b23d",
+    "bytes": 304109
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-28/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-28/audio/storia.mp3",
+    "sha256": "e606df9eb5245a0df488381962059d058b8de65cb014d218edce94307ef06ece",
+    "bytes": 891549
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-28/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-28/cover.png",
+    "sha256": "b3837d25a1decf4103b975bc4e1207b9feb08a8a7ee174c305e3cb21c329acd5",
+    "bytes": 17625
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-28/modulo-28.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-28/modulo-28.pdf",
+    "sha256": "42fc92a71203a30a7b61a27381b7306cf1606332b1701201d0fd508d025e7508",
+    "bytes": 236458
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-29/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-29/audio/blocchi.mp3",
+    "sha256": "8bd7ad4d02c6fab6081e83089effb3ca4a4be1639a234433aebf94da72743133",
+    "bytes": 326365
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-29/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-29/audio/missione.mp3",
+    "sha256": "7710f9e835686374a6dfe5e73f17679e0fc35b705c9ee2a126183979ef5a6abf",
+    "bytes": 91576
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-29/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-29/audio/palestra.mp3",
+    "sha256": "325728c8d1a89c75e8e2add49315c54bafeed9fb176e90dc9bc232b87e3b9639",
+    "bytes": 279031
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-29/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-29/audio/storia.mp3",
+    "sha256": "e7dcb33ec48ce8288b5ef83e13fc93f46623efcb20fe259e07bab653317e7e19",
+    "bytes": 912656
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-29/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-29/cover.png",
+    "sha256": "9afaa36fd154c0818f3c3da92b675dd135be0bacffe686f6338a289c2f5ff644",
+    "bytes": 32228
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-29/modulo-29.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-29/modulo-29.pdf",
+    "sha256": "1e0244c3a29df40758587e8ce875524b5200886fe2ebf68043a9c82c39c50fee",
+    "bytes": 381955
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-30/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-30/audio/blocchi.mp3",
+    "sha256": "dffd938b3c5c370f5f548602bc4a1bf9525d328dc253c895116ba012137072bc",
+    "bytes": 366803
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-30/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-30/audio/missione.mp3",
+    "sha256": "c4935fa23259c2869c11ec5afe8de017b5d5fe5c14ac0da63f4ef5127094d463",
+    "bytes": 118325
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-30/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-30/audio/palestra.mp3",
+    "sha256": "1904bb7c199c7fa371de9b4282e5e0be5ede733c3787b5c9ceb61178ea67f003",
+    "bytes": 313513
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-30/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-30/audio/storia.mp3",
+    "sha256": "9a0ed6d239faa031b76bf33733ae7c1d4510c3fb9cc520a84cff5b013d9adb50",
+    "bytes": 946720
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-30/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-30/cover.png",
+    "sha256": "c67ed089919f8867587d72716702831f9ca32db0fc04ef48b6cb2a8e61ba2678",
+    "bytes": 23816
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-30/modulo-30.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-30/modulo-30.pdf",
+    "sha256": "905ebed7c44caba2537657ecfe56dc2ca8907cae102ef6ba0dc595d11510fe3b",
+    "bytes": 284010
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-31/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-31/audio/blocchi.mp3",
+    "sha256": "87450678eaf706aa33c5b9f72d1de37d50d506fa92919f9f5b5148e975122e7a",
+    "bytes": 332635
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-31/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-31/audio/missione.mp3",
+    "sha256": "83045718b828a247c50519d87f994b2ff6618537bab21c4a5a3d182e005ab44f",
+    "bytes": 95337
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-31/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-31/audio/palestra.mp3",
+    "sha256": "16f3f11d8eacc17c99e0ff5e22a48832c0a4af4af74e869fda1386c29775fba0",
+    "bytes": 285614
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-31/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-31/audio/storia.mp3",
+    "sha256": "f74897b9d3f39be3796ec07952236bf9323ec6217231faaf3ff2f5472b060dec",
+    "bytes": 1009205
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-31/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-31/cover.png",
+    "sha256": "e4883fb671e1c93f8a583b7bb87ccca9fddb8b84027f83e97c1c2c117e56e6b2",
+    "bytes": 43841
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-31/modulo-31.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-31/modulo-31.pdf",
+    "sha256": "49fe9310c8d2451b5ed7f0711b5993b3d496ffb47c63f0e0a173246e4421f2dc",
+    "bytes": 522697
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-32/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-32/audio/blocchi.mp3",
+    "sha256": "f1f8dd978f1eb35a6c92f3ced6ebd172e94e937940ed21f3b5cffed606f5cea0",
+    "bytes": 290943
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-32/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-32/audio/missione.mp3",
+    "sha256": "733875758709d4b1330d6170505e752a4c65910872d9eaf3d8789a8b643d72b1",
+    "bytes": 84888
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-32/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-32/audio/palestra.mp3",
+    "sha256": "89992e32a71c28e8465fc27ccd14ff47d06be632064ef5aacff4755c70cacd0b",
+    "bytes": 251759
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-32/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-32/audio/storia.mp3",
+    "sha256": "d3f8f426c90b22bc9825fbdf0292450eb3e4765dda0c91221a23ad8851d4a1d4",
+    "bytes": 938988
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-32/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-32/cover.png",
+    "sha256": "23e37ce091a786060f0f9a2d69af9f473b193ee6fd82a9b74a76dfffc13e8df1",
+    "bytes": 20816
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-32/modulo-32.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-32/modulo-32.pdf",
+    "sha256": "fe666de0513e7d49362afa6d0550b05cbcec28467c7959a6eeede2dd8751dca2",
+    "bytes": 257399
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-33/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-33/audio/blocchi.mp3",
+    "sha256": "ec571998c7a1fd5ba9be5a55776327d90ee01e871f016cf52c561d8985b41559",
+    "bytes": 326365
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-33/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-33/audio/missione.mp3",
+    "sha256": "42ab11d572bfa1a783514cf323b9d9ba3c78a889d9d6f3e0d7e4edb272e97892",
+    "bytes": 98890
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-33/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-33/audio/palestra.mp3",
+    "sha256": "892382429bfcb06fe355e3513704e1899c5bb9d024685ae1d75302d781f3676e",
+    "bytes": 273075
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-33/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-33/audio/storia.mp3",
+    "sha256": "7af9b8a1533cfd3603d19cec25b20cb3a26aededa6aca002f12eb278d67fd313",
+    "bytes": 1000010
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-33/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-33/cover.png",
+    "sha256": "5c99cab2e1aa3437194dcbcfe08350457ff327cc21838672a974c697cc632ea0",
+    "bytes": 42066
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-33/modulo-33.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-33/modulo-33.pdf",
+    "sha256": "d5f42bb943833728584adb330297587f589a2bf1e23e216a4ebab4efdc60e8f6",
+    "bytes": 480946
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-34/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-34/audio/blocchi.mp3",
+    "sha256": "1da182ff1ce5813076e54f57846321660ec62a1d476154ea30ce4f15ee258217",
+    "bytes": 338277
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-34/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-34/audio/missione.mp3",
+    "sha256": "28c032b508539522e73132850202700d600f567d539acb14962d9d7a7b7866bf",
+    "bytes": 102234
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-34/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-34/audio/palestra.mp3",
+    "sha256": "e94fa0b2b3ca834f963a1522439cc822ed576d7e2c62fe6484537911eeece988",
+    "bytes": 287182
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-34/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-34/audio/storia.mp3",
+    "sha256": "de9f3efc317bafb551d10910b997dfcf8116677a35af0a0571f0e8aa56d71b2f",
+    "bytes": 968245
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-34/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-34/cover.png",
+    "sha256": "8235914af3ce731ec8054480ce8f1fdbc3c536a8b476b27ba86c0db6373815d8",
+    "bytes": 39867
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-34/modulo-34.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-34/modulo-34.pdf",
+    "sha256": "16d64662f89d699eaff71fd90dcb4e938824e5471ea81926a0ccf722eb640712",
+    "bytes": 536178
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-35/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-35/audio/blocchi.mp3",
+    "sha256": "4b22a9869134e56e8dba7d8c8d16b223f8a60d49331638e64bb513518187d40e",
+    "bytes": 313826
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-35/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-35/audio/missione.mp3",
+    "sha256": "93cfcba5d0b8115d15152485f4c80396ec7353318c97b0c972623b0fa0478faf",
+    "bytes": 99099
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-35/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-35/audio/palestra.mp3",
+    "sha256": "3fc4fa5bb6d2f8f41a0f85a473678a5b82cf7af699fbff48e6e64b47b25eb70c",
+    "bytes": 270568
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-35/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-35/audio/storia.mp3",
+    "sha256": "e22bb5c8ceb10f012faad34e2784899643a10a82219e6cc9b4536aecbddff9dd",
+    "bytes": 1013803
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-35/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-35/cover.png",
+    "sha256": "82d255005578a2986eddf15ece85aa7cc099b820a2fa9adf6525ce55433ddc94",
+    "bytes": 18099
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-35/modulo-35.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-35/modulo-35.pdf",
+    "sha256": "ccf55ccd7cb7dfd3f08c2dacdeafbe9ee7c85c31178986680a4078d008f402e5",
+    "bytes": 220386
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-36/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-36/audio/blocchi.mp3",
+    "sha256": "d14d859458149f9e7ef9777458c25dd0f2f3da74ea8b66233b41f67779692655",
+    "bytes": 321663
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-36/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-36/audio/missione.mp3",
+    "sha256": "b27ac8a0e0463cfc6ee3ab9cf7bc34ef356d68dd122b83ef27378f18e7bbcb66",
+    "bytes": 95546
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-36/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-36/audio/palestra.mp3",
+    "sha256": "d7cf984710e0d6a435bace082e4d9451923c7cc5e158010fdf1cfa534fbf6d15",
+    "bytes": 269941
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-36/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-36/audio/storia.mp3",
+    "sha256": "5eb2bbd108d223b344cff1d4606a6ba0da69b08c703ad74dc45c6ed41c4cbc34",
+    "bytes": 990815
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-36/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-36/cover.png",
+    "sha256": "f1efbf553848202c3661d679cdf876e1fe4f24f9c17c6ddc96e26ecec161f6fc",
+    "bytes": 19726
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-36/modulo-36.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-36/modulo-36.pdf",
+    "sha256": "3013a93d0027061d6ac33fd7d99095ea66557b75af4395d9a330eff3b660c0c2",
+    "bytes": 244173
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-37/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-37/audio/blocchi.mp3",
+    "sha256": "56ab82d1e85d803d300bbdecf786f30a9dfd569bbca608537e89448274ebee53",
+    "bytes": 315394
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-37/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-37/audio/missione.mp3",
+    "sha256": "fb5a5edc0f9abd6514b8d77b7478e29ffd1f0f293126a4df32037315653cdf09",
+    "bytes": 98890
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-37/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-37/audio/palestra.mp3",
+    "sha256": "0665be765b2e857f6217d6876ea399304b171ef23e5f996ceb6af6be203d8b82",
+    "bytes": 269314
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-37/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-37/audio/storia.mp3",
+    "sha256": "68366e6d7840f8d9db964c1c2f2ce6dabd1179941cd665f9b853fc6cd4062eb8",
+    "bytes": 920598
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-37/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-37/cover.png",
+    "sha256": "63f6d30a754fca0e6164494a2c3e3bdacaab9b46148fb01fd56ae29937d6b66e",
+    "bytes": 37087
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-37/modulo-37.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-37/modulo-37.pdf",
+    "sha256": "482f1749ed63d5a62161cd39f20e7f9b389cb581bd8ba72abf8a4a8330643191",
+    "bytes": 466847
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-38/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-38/audio/blocchi.mp3",
+    "sha256": "a2a084da5dc6a00c734fcb5603ddcf17895cf0b3f423e6e3351595947c35b14f",
+    "bytes": 313513
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-38/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-38/audio/missione.mp3",
+    "sha256": "41e4662ca595065d841e21d4024e3ff8e36c489883df3de96b91bc5e33498cae",
+    "bytes": 96800
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-38/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-38/audio/palestra.mp3",
+    "sha256": "f67974183b3ebea9d8124505b00b4c6680d944c2532d9df5a8b860b5b0a352aa",
+    "bytes": 264612
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-38/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-38/audio/storia.mp3",
+    "sha256": "6233428415083c6c825aeaea2cb8facc90c00af2d3540a6166849eda98e935cd",
+    "bytes": 974514
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-38/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-38/cover.png",
+    "sha256": "1b4bb0d17e18f883c4f43c1dd42469772e55e2a125a41712e715f3e846bf14b4",
+    "bytes": 19442
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-38/modulo-38.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-38/modulo-38.pdf",
+    "sha256": "af4b7ab5d7b07c0f308b9edf0d761ca5397e83780493126d913fc36c02f438b0",
+    "bytes": 251945
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-39/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-39/audio/blocchi.mp3",
+    "sha256": "5d209a9c75f81383e31a14ae5fde35efd2da5981fcfa724ad052f2d3579f8178",
+    "bytes": 318842
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-39/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-39/audio/missione.mp3",
+    "sha256": "a5e92dc1811ca5733dacbcffd0f91b293a93ec80a7c049428da19546a3002ee7",
+    "bytes": 97636
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-39/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-39/audio/palestra.mp3",
+    "sha256": "1895653953db4f39248a3df5c3ad421f563017d7e1fa6bd7ce60c66dcf2caa02",
+    "bytes": 274329
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-39/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-39/audio/storia.mp3",
+    "sha256": "3d184e711a1ade3ffe31806aa08415a1281da3c26b7329833e042d40990c3f46",
+    "bytes": 957587
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-39/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-39/cover.png",
+    "sha256": "64f3bbe59baef24b9382690ddd5483b60cec159ed87d5d642d05f5121197838e",
+    "bytes": 19619
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-39/modulo-39.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-39/modulo-39.pdf",
+    "sha256": "e50ddecb0a5ba3f37851d2bd51531d977ce54ce010e98ff2f55d567fba9fddf5",
+    "bytes": 256909
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-40/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-40/audio/blocchi.mp3",
+    "sha256": "40ffe2b3b2f6561dc425cfd93d83d9309044a6ee2fa2e3e9a7ab3f5c1f84261e",
+    "bytes": 333888
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-40/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-40/audio/missione.mp3",
+    "sha256": "5b9faa52134c85ca2aa86733c1ec0851115ccc66f754bed6ec5b0c0fd9162e26",
+    "bytes": 91158
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-40/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-40/audio/palestra.mp3",
+    "sha256": "5197890beced68323bef9096bf8f53bc46b9aa14b2cb2ea3cb35c1de35bddb20",
+    "bytes": 295332
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-40/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-40/audio/storia.mp3",
+    "sha256": "3f2241f249eb8849d94016a16875349ad25af0dab032e5d34371bf0cdf2b15e3",
+    "bytes": 987471
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-40/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-40/cover.png",
+    "sha256": "67d0c10359436c5be66d63c24f8cc34841717f6df6867270ac51610a7f27fe6d",
+    "bytes": 25848
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-40/modulo-40.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-40/modulo-40.pdf",
+    "sha256": "9cea780a04c1526e0236d9d2bdbb974d84bd6e8272f1f1fd558a96453a45823e",
+    "bytes": 286311
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-41/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-41/audio/blocchi.mp3",
+    "sha256": "6a39d89556197e77166a3486975f9f9f5b2a7250344b720ac87f5a0fdd4eb02a",
+    "bytes": 325425
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-41/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-41/audio/missione.mp3",
+    "sha256": "19cbecb7ff62fbd181705fc2003805cfa4433b0756a3241234888990edeae052",
+    "bytes": 87814
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-41/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-41/audio/palestra.mp3",
+    "sha256": "0a9b4a0d36d0769463bb192d77f9ba5fcc7bf245865887fd063dc3cf0016ae3c",
+    "bytes": 284047
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-41/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-41/audio/storia.mp3",
+    "sha256": "3c3d96ef5facc061b80adb89681778a70ab8ef492a4eafc5cd61922a6d47fd98",
+    "bytes": 877757
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-41/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-41/cover.png",
+    "sha256": "93dd97f0c3d252f3f444a0b84f7cfbd33b45475c42d6ed0eda2684f455fc604a",
+    "bytes": 29880
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-41/modulo-41.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-41/modulo-41.pdf",
+    "sha256": "9b011b8306a3519a61c2233bccb9e26779138aa5af283fa21db84596022c8253",
+    "bytes": 350204
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-42/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-42/audio/blocchi.mp3",
+    "sha256": "1b6cf9a697218a673c5b7015b50fc8681cae376ddfb1c8ec2faa432188c0b9f7",
+    "bytes": 363668
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-42/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-42/audio/missione.mp3",
+    "sha256": "c850a39a664558d64a9e2c2e671bcc5d06fb944fd67c2722edde0a3d2372e472",
+    "bytes": 100980
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-42/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-42/audio/palestra.mp3",
+    "sha256": "63162f2b352f01e0ba7eb165aeba20baf537f9b1c48911d3d5690cd39eb93534",
+    "bytes": 320409
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-42/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-42/audio/storia.mp3",
+    "sha256": "4f5b9347277582878243ace45be5b01e49ad6255779d1f3e6ab98f56c820d4db",
+    "bytes": 833035
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-42/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-42/cover.png",
+    "sha256": "4e94549b25ad94f076e742bd5a18a127a5f108d86e64e04ecfc840ffb790e473",
+    "bytes": 23707
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-42/modulo-42.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-42/modulo-42.pdf",
+    "sha256": "83f2b66bec91056e7855c46bf40c311771d72f32ad0f59ea297cd3442ba87fdd",
+    "bytes": 293300
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-43/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-43/audio/blocchi.mp3",
+    "sha256": "0bf937a8212357823c4f358688b9bbbf28c55c63d55504a99ed1723f1052fde5",
+    "bytes": 342666
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-43/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-43/audio/missione.mp3",
+    "sha256": "bbb56e9432c6220b871ec00f6dfb18b8e8ea766f5d680ee7c3a72abe63b035d3",
+    "bytes": 91158
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-43/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-43/audio/palestra.mp3",
+    "sha256": "9cfb243f8547c74b30e35c90d223b802c55e57506b587ff732caf059cb3f76b4",
+    "bytes": 305676
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-43/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-43/audio/storia.mp3",
+    "sha256": "15b630ac61effea3813883e2beecf3c0448c850f45ad2147f19bd0ba146ca52e",
+    "bytes": 915791
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-43/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-43/cover.png",
+    "sha256": "97b27eb06b999ad045dd0ff1ae2f3e7e37daba72af54f074b1d8fa375023b089",
+    "bytes": 18949
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-43/modulo-43.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-43/modulo-43.pdf",
+    "sha256": "05812c69556ab500ea599024f3885b0f28a982da6cb598986a4df39bbb982f7e",
+    "bytes": 225936
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-44/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-44/audio/blocchi.mp3",
+    "sha256": "26a0c5c90e21a4aed231389b248d3417ee4006fe3cf4845b6fa53cbe0cbb2de6",
+    "bytes": 346427
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-44/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-44/audio/missione.mp3",
+    "sha256": "3306c09cc23b450582e976874c1d22ac568e3d47ffc834bb3b108453ace18246",
+    "bytes": 100144
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-44/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-44/audio/palestra.mp3",
+    "sha256": "26495be091660f587cdcba9f14eb07bf2d39b50fc3dd94a3df2c6137a149cd6e",
+    "bytes": 305363
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-44/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-44/audio/storia.mp3",
+    "sha256": "c28ca53454516cb903b38b665683dbdc647e29bfac8835a4180d32572fbe7d7b",
+    "bytes": 887370
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-44/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-44/cover.png",
+    "sha256": "0e1e05ab3ae48284cfdf89b1178a489a8dc99d1f1d3f52f0e7c28c83d702b45b",
+    "bytes": 27375
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-44/modulo-44.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-44/modulo-44.pdf",
+    "sha256": "6fd098ec59dec5076efe37f8a18dedca5e6565c76dc9127a3d086b79375a8c92",
+    "bytes": 332606
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-45/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-45/audio/blocchi.mp3",
+    "sha256": "b0c27a2ab323cadba3fff953ec0bcfefba21dd085d795dee8e4fe73c2ff0fbc3",
+    "bytes": 343606
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-45/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-45/audio/missione.mp3",
+    "sha256": "b5dbe55d529c6b57d016ce0652f515d82a7bb88c58ada5dc92b73d9b6206d368",
+    "bytes": 90531
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-45/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-45/audio/palestra.mp3",
+    "sha256": "1271a11d184ed443d26b4d0bd04e2f6a858f8d21930ece60d1e66979f25fcd5d",
+    "bytes": 299407
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-45/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-45/audio/storia.mp3",
+    "sha256": "684ebd0a1da6d793285cfd2a82703dbafd98d4a7b528074670932d221d80fc16",
+    "bytes": 921434
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-45/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-45/cover.png",
+    "sha256": "b20f2af5f4be25b96d6a3bc0b168b96109ef60f743eb2e0a26828e22ed1248d5",
+    "bytes": 26726
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-45/modulo-45.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-45/modulo-45.pdf",
+    "sha256": "b2563352db508260d74c39cb7521fd06242226f04e689a062c4fb527f781f25e",
+    "bytes": 319124
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-46/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-46/audio/blocchi.mp3",
+    "sha256": "a9b6ffd6446c46bcaea73032d517b34a04dc992fe4b5f7c55671121f5b68a274",
+    "bytes": 354891
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-46/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-46/audio/missione.mp3",
+    "sha256": "c8a0f9495c0754ecaaf2e19291842aaa2ecbdfa25baea199c8c74c8ca1c44141",
+    "bytes": 100144
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-46/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-46/audio/palestra.mp3",
+    "sha256": "4665924f50a7a44db903e585d79a98b6f43853ee31692c2a8c1680c7cefc82e9",
+    "bytes": 303795
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-46/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-46/audio/storia.mp3",
+    "sha256": "efcc700ab933fb22a6513e88e5c7b69b846c4e29df8823a53317a588bb46ea8f",
+    "bytes": 927494
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-46/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-46/cover.png",
+    "sha256": "96907d0e3f2f5296746339934c11f07dcf9323d2c07f1df6a1fc376046151b83",
+    "bytes": 40958
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-46/modulo-46.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-46/modulo-46.pdf",
+    "sha256": "26267f4a93c710a71651e8714feb08328229a198feaf8d608f06244969021425",
+    "bytes": 500517
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-47/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-47/audio/blocchi.mp3",
+    "sha256": "51c99558c9c8e6d92f055dda59df1f94df56031f7669ff612dbc4ce914cb2583",
+    "bytes": 331694
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-47/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-47/audio/missione.mp3",
+    "sha256": "c852028c5c334dc08e01a6f5510129547d12f91b2b674b95a28463cfa5ee37c7",
+    "bytes": 94501
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-47/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-47/audio/palestra.mp3",
+    "sha256": "41af3e9f5b6288ca31fa887af0bb61e4d772534168747d051efe0b3b9783c94c",
+    "bytes": 295018
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-47/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-47/audio/storia.mp3",
+    "sha256": "01dd097d066dc9cf76724417a88b7bf8027779f351ad716912af07061efe8943",
+    "bytes": 886325
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-47/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-47/cover.png",
+    "sha256": "bbf60edfaa550e40e963ccf6dce509785e30ddbe8e8d5bb6bdabbab90660402f",
+    "bytes": 19131
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-47/modulo-47.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-47/modulo-47.pdf",
+    "sha256": "bc276fc7abc772195b71a5477bc4d6bb977ed3bb23696622c474b3abf1eb00b2",
+    "bytes": 241292
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-48/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-48/audio/blocchi.mp3",
+    "sha256": "98e3005314f1eccc4157aed23fe15a872e120a8252b67042b61bb8c97346ffd5",
+    "bytes": 287182
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-48/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-48/audio/missione.mp3",
+    "sha256": "8ac694e90c181b2beee19f2b1a595837ff3457eb95946935c3089271b461bd20",
+    "bytes": 85724
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-48/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-48/audio/palestra.mp3",
+    "sha256": "ae4c6aa88c6c45b397a4a0dc89ea856dd4adadb523e0446a09945a2e418cb8d1",
+    "bytes": 246744
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-48/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-48/audio/storia.mp3",
+    "sha256": "493ef4b907507948d6417862555ed30bd114e04730f781864c8052237069116e",
+    "bytes": 879638
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-48/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-48/cover.png",
+    "sha256": "56537b3377cb6bbfaefad7ca7371adf1016fd5167f8b02761b9606fc4d1b88f1",
+    "bytes": 24510
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-48/modulo-48.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-48/modulo-48.pdf",
+    "sha256": "3bc85ca47302c22d735321675a0d4175458abb774bfbdf15d824689ea4107ebd",
+    "bytes": 284025
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-49/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-49/audio/blocchi.mp3",
+    "sha256": "1742adcd31b1b128880405f6c6df1c2f661f608162299d7ea1b31f2abdb9584a",
+    "bytes": 342979
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-49/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-49/audio/missione.mp3",
+    "sha256": "a3a4d0b6d9e1abe8c6898db4263407cecfee4bafb1450195a6ff5c8ddac129a0",
+    "bytes": 94919
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-49/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-49/audio/palestra.mp3",
+    "sha256": "e61bf7848e971c1aa6621ddaf23551fcd22005d2511ba7575bf15d404e311496",
+    "bytes": 304109
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-49/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-49/audio/storia.mp3",
+    "sha256": "188ff9977c8e651761ace1d1819a8db4cfad8472470a1f2050ff1baf59aa79ab",
+    "bytes": 982665
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-49/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-49/cover.png",
+    "sha256": "4be55c10b2b025586f23b9bd53cfe53c3cb764ac53b1ea9b145b599b7d4246e5",
+    "bytes": 29640
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-49/modulo-49.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-49/modulo-49.pdf",
+    "sha256": "38eb7b14fa6cd719b15529fd0544b53852da30a4c23a45a1b72b79df6ee08868",
+    "bytes": 303560
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-50/audio/blocchi.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-50/audio/blocchi.mp3",
+    "sha256": "2f42bca153b128d6801336363a61850568f706ceed8c80d159c7c35b3e959f07",
+    "bytes": 366803
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-50/audio/missione.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-50/audio/missione.mp3",
+    "sha256": "4aafb970b7be7b07f98aa70c4618093d63faac58e21d78f00f4429bac3c80678",
+    "bytes": 110175
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-50/audio/palestra.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-50/audio/palestra.mp3",
+    "sha256": "c398b8b785b9a4aab38a9d5bd2019d3dddfd773c270723430719190df161d875",
+    "bytes": 308497
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-50/audio/storia.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-50/audio/storia.mp3",
+    "sha256": "1755796d6a98cad5835dc6f3c3213ea9c4a4e1e4eb33faa74b34a0ddd3110bb9",
+    "bytes": 1006279
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-50/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-50/cover.png",
+    "sha256": "4c17ab48de0b35aba3d988715d9c843c49a392cc5302034baaf3596af5d90b25",
+    "bytes": 30834
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-50/modulo-50.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-50/modulo-50.pdf",
+    "sha256": "fd0c19b1aec7fdebe16afce664cc8f734519f439ac53da72c7eff7f4a860c522",
+    "bytes": 393827
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-51/cover.png": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-51/cover.png",
+    "sha256": "09ad7b0440da493c371902c551ab9fed26a715ae3e99b38bb5db8359d63f4a74",
+    "bytes": 35599
+  },
+  "/Languages/russian/il-concerto-proibito/modulo-51/modulo-51.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/modulo-51/modulo-51.pdf",
+    "sha256": "20f3b7121ad674865fe9e5536382adba4949706099c8481898271892be84b9ad",
+    "bytes": 1814636
+  },
+  "/Languages/russian/il-concerto-proibito/pdf/verifica-01-05.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/pdf/verifica-01-05.pdf",
+    "sha256": "8dc71b5f34b595b23282730616bad74d0eabced28eb56e0771fcd4e983053975",
+    "bytes": 70694
+  },
+  "/Languages/russian/il-concerto-proibito/pdf/verifica-06-10.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/pdf/verifica-06-10.pdf",
+    "sha256": "56d30dece8852520cdf6f45408be5fc211887642cd84f220989180102382dbb5",
+    "bytes": 69337
+  },
+  "/Languages/russian/il-concerto-proibito/pdf/verifica-11-15.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/pdf/verifica-11-15.pdf",
+    "sha256": "ee42ac1a29904c6dedf46b537f634008ca11a07ad6bfcef24342d51807ef0808",
+    "bytes": 68649
+  },
+  "/Languages/russian/il-concerto-proibito/pdf/verifica-16-20.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/pdf/verifica-16-20.pdf",
+    "sha256": "1f77ae4596c040787cb304c8ffd1751ae325d9bf3299efc6d212f70f0882aa31",
+    "bytes": 69084
+  },
+  "/Languages/russian/il-concerto-proibito/pdf/verifica-21-25.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/pdf/verifica-21-25.pdf",
+    "sha256": "b12cb5ad4bd06431b3b7d28c4bf89551fc9a84b21d652a8db02d4a57b04777ed",
+    "bytes": 68780
+  },
+  "/Languages/russian/il-concerto-proibito/pdf/verifica-26-30.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/pdf/verifica-26-30.pdf",
+    "sha256": "25a87ebecad9246807620e767432f8a32544d4ed2a25f64b35f3529279fc65a5",
+    "bytes": 67680
+  },
+  "/Languages/russian/il-concerto-proibito/pdf/verifica-31-35.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/pdf/verifica-31-35.pdf",
+    "sha256": "7cb8eaf6900ce22f882e187c3813d1fc061bf806207dccf4b7f41589e38c92e3",
+    "bytes": 68013
+  },
+  "/Languages/russian/il-concerto-proibito/pdf/verifica-36-40.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/pdf/verifica-36-40.pdf",
+    "sha256": "97144068de2d5bd0ca06104220823aa79d440e1b5118b4ad1549ca9982c6968f",
+    "bytes": 68430
+  },
+  "/Languages/russian/il-concerto-proibito/pdf/verifica-41-45.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/pdf/verifica-41-45.pdf",
+    "sha256": "7301b316ed6eebef4c61464259b2c8f6ed66446e83470c10ad63549da9df41af",
+    "bytes": 68301
+  },
+  "/Languages/russian/il-concerto-proibito/pdf/verifica-46-50.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/pdf/verifica-46-50.pdf",
+    "sha256": "e30fc00431289cdc05fc1dc2dc1248d471dacf480e0b4d4b6943bd385d14c871",
+    "bytes": 68031
+  },
+  "/Languages/russian/il-concerto-proibito/verifica-finale/ascolto-a.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/verifica-finale/ascolto-a.mp3",
+    "sha256": "59e1b4290b7ccd807b675aa7d3c66967d4284e9495da410551eb9fa5d17f0a9f",
+    "bytes": 278091
+  },
+  "/Languages/russian/il-concerto-proibito/verifica-finale/ascolto-b.mp3": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/verifica-finale/ascolto-b.mp3",
+    "sha256": "c3554d2a61a69af6d435abf25e83495949e2943af2a4bb69feb2754c125bae08",
+    "bytes": 433572
+  },
+  "/Languages/russian/il-concerto-proibito/verifica-finale/verifica-finale-a2.pdf": {
+    "url": "/Languages-Media-Russian/v1/il-concerto-proibito/verifica-finale/verifica-finale-a2.pdf",
+    "sha256": "ad7e9cc64d183c981bb27d2e5ce95f6cb772652d0dbf3285cfd4b383a886d182",
+    "bytes": 75439
+  }
+}

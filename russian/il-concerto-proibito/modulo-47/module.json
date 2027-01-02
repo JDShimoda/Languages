@@ -1,0 +1,12 @@
+{
+  "title_native": "Можно снова играть",
+  "title_it": "Si Può Suonare Di Nuovo",
+  "level": "A2",
+  "module": 47,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

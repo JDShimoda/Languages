@@ -1,0 +1,12 @@
+{
+  "title_native": "Закрытый зал",
+  "title_it": "La Sala Chiusa",
+  "level": "A2",
+  "module": 8,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

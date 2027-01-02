@@ -1,0 +1,12 @@
+{
+  "title_native": "Обещание ученику",
+  "title_it": "Una Promessa All'Allievo",
+  "level": "A2",
+  "module": 16,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}

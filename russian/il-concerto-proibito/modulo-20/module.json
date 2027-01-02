@@ -1,0 +1,12 @@
+{
+  "title_native": "Решение компании",
+  "title_it": "La Decisione Della Compagnia",
+  "level": "A2",
+  "module": 20,
+  "audio": {
+    "storia": true,
+    "blocchi": true,
+    "palestra": true,
+    "missione": true
+  }
+}
